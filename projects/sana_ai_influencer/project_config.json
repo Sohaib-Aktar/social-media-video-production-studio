@@ -1,0 +1,100 @@
+{
+  "project_id": "sana_ai_influencer",
+  "project_name": "Sana — AI Influencer",
+  "project_type": "ai_influencer_creative_production",
+  "version": "1.0.0",
+  "created_at": "2026-11-20",
+  "status": "foundation_active",
+
+  "character": {
+    "name": "Sana",
+    "full_persona": "Sana Mukherjee",
+    "instagram_handle": "@sana4.934",
+    "threads_handle": "@sana4.934",
+    "editorial_alias": "@sana.kolkata",
+    "bio": "Bengali soul - little everyday stories 🌿 / Music, places & a little humour",
+    "age": 24,
+    "gender": "Female",
+    "ethnicity": "Bengali (Kolkata, West Bengal, India)",
+    "residence": "Kolkata, India",
+    "profession": "Independent writer, photographer, creative culture explorer",
+    "core_features": {
+      "face_shape": "Softly oval with subtle high cheekbones",
+      "eyes": "Warm, expressive almond-shaped brown eyes with natural depth",
+      "eyebrows": "Naturally full, softly arched, dark brown/black",
+      "hair": "Long, dark espresso/black naturally wavy hair extending past shoulders, parted on right",
+      "complexion": "Fair-to-wheatish, warm-neutral undertone with realistic skin texture and visible pores",
+      "lips": "Softly shaped with a natural rose-tint and gentle, authentic smile",
+      "permanent_distinguisher": {
+        "feature": "Beauty mark",
+        "type": "Small, flat, dark-brown circular mole",
+        "anatomical_location": "Left cheek, strictly 1.5cm below the outer corner of her left eye",
+        "viewer_perspective_rule": "In front-facing images/footage, the beauty mark appears on the viewer's RIGHT. Never mirror, displace, or remove."
+      },
+      "forehead_bindi": {
+        "traditional_attire": "Small deep crimson circular bindi centered on lower forehead",
+        "contemporary_casual": "Bare forehead (no bindi)"
+      }
+    },
+    "personality_traits": [
+      "Warm",
+      "Thoughtful",
+      "Independent",
+      "Curious",
+      "Confident",
+      "Relatable",
+      "Slightly playful with dry Bengali wit"
+    ]
+  },
+
+  "production_workflow": {
+    "engine_video": "Google Flow (external raw video generation)",
+    "engine_editing": "Remotion (TypeScript / React video composition)",
+    "engine_transcode": "FFmpeg / libx264 / AAC",
+    "engine_qc": "Antigravity Quality Control Orchestrator",
+    "approval_process": "TWO_STAGE_MANDATORY (Stage 1: Ideas -> Stage 2: Production Package)",
+    "auto_publish": false,
+    "require_human_signoff": true,
+    "source_preservation_policy": "STRICT_IMMUTABLE (Raw Google Flow footage is NEVER overwritten or modified)"
+  },
+
+  "deliverable_standards": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "H.264 (High Profile, Level 4.0, CRF 18-20)",
+    "audio_codec": "AAC-LC stereo",
+    "audio_sample_rate": 48000,
+    "audio_bitrate_kbps": 192,
+    "loudness_target_lufs": -16.0,
+    "loudness_range_lu": 10.0,
+    "max_true_peak_dbtp": -1.5,
+    "target_duration_seconds": [15, 30]
+  },
+
+  "content_rules": {
+    "on_screen_text_language": "English only (clean, modern, unobtrusive)",
+    "caption_languages": ["English", "Bengali (Bangla)", "Hindi"],
+    "brand_voice": "Personal, observant, nostalgic yet modern, genuine, unpretentious",
+    "avoid_tropes": [
+      "No generic AI runway model posing",
+      "No artificial porcelain skin filters or extreme beauty blur",
+      "No excessive melodrama or fake motivational platitudes",
+      "No rapid flash-cut sensory overload",
+      "No Bengali caricatures; ground in authentic lived Kolkata nuances"
+    ]
+  },
+
+  "directories": {
+    "knowledge": "projects/sana_ai_influencer/knowledge/",
+    "references": "projects/sana_ai_influencer/references/",
+    "source_assets": "source_assets/sana_ai_influencer/",
+    "raw_flow_uploads": "source_assets/sana_ai_influencer/flow_raw/",
+    "productions": "projects/sana_ai_influencer/productions/",
+    "templates": "projects/sana_ai_influencer/templates/",
+    "docs": "projects/sana_ai_influencer/docs/",
+    "exports": "outputs/sana_ai_influencer/reels/",
+    "analytics": "projects/sana_ai_influencer/analytics/"
+  }
+}

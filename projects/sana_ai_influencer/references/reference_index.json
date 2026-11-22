@@ -1,0 +1,293 @@
+{
+  "project": "sana_ai_influencer",
+  "character": "Sana Mukherjee (@sana4.934)",
+  "updated_at": "2026-11-20T15:47:00+05:30",
+  "authoritative_sources": {
+    "primary_character_image": {
+      "filename": "Woman_wearing_saree_portrait_13798ce2_2K.jpg",
+      "sha256": "77c807e5d155238704c06795c12cd262f517e0e105f69fdd23c27b455b389ea5",
+      "resolution": "2048x2048",
+      "aspect_ratio": "1:1",
+      "role": "Primary Ground Truth for Sana Facial & Stylistic Canon"
+    },
+    "standing_portrait_image": {
+      "filename": "Elegant_Portrait_in_an_Embroidered_7c5a0d1a.jpg",
+      "sha256": "be4e62c7b128232622a2999f7173768867c46eddf28f5f15b67e83bdbfe284ff",
+      "resolution": "941x1672",
+      "aspect_ratio": "~9:16 portrait",
+      "role": "Secondary Ground Truth for Full-Figure & Contemporary Kurti Styling"
+    },
+    "instagram_screenshot": {
+      "filename": "sana_insta.jpg",
+      "sha256": "527d6a04585bce0c07beb2dc6ae58813bccb1e8ca7b81379b8a48456ffa7a6df",
+      "resolution": "1080x2296",
+      "role": "Live Social Media Brand, Profile Positioning & Feed Aesthetic Reference"
+    },
+    "video_cafe": {
+      "filename": "Woman_drinking_coffee_in_caf\u00e9_21c4c93f_1080p.mp4",
+      "sha256": "6eb320023e43d8159e0658693ce9af5e9e28c0ee2894fda1576ec8c9ad9bfd95",
+      "duration_sec": 7.93,
+      "resolution": "1080x1920",
+      "fps": 24.0,
+      "role": "Vertical 9:16 Lifestyle Reference (Window lighting, seated posture, coffee sipping)"
+    },
+    "video_festive_street": {
+      "filename": "Woman_walking_on_festive_street_693472a8_1080p.mp4",
+      "sha256": "769fce756a890e274c9a5f9c3823d17063e098137445323117c1b2b41780144b",
+      "duration_sec": 10.0,
+      "resolution": "1920x1080",
+      "fps": 24.0,
+      "role": "Horizontal 16:9 Cinematic Motion Reference (Walking, evening bokeh, festive heritage)"
+    }
+  },
+  "categories": {
+    "approved_examples\\contact_sheets": [
+      {
+        "filename": "contact_sheet_coffee_cafe.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\contact_sheets\\contact_sheet_coffee_cafe.jpg",
+        "size_bytes": 670796,
+        "sha256": "a6b254fb9f4bfc976a3acf5029d60a685e280e7ba4f8bf1fddf718ac777385da"
+      },
+      {
+        "filename": "contact_sheet_festive_street.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\contact_sheets\\contact_sheet_festive_street.jpg",
+        "size_bytes": 521512,
+        "sha256": "38fd98de6ed2d5125361f1c9a3c6479d3413defb1a578d95b657728ee050ee6c"
+      }
+    ],
+    "approved_examples\\google_flow_videos\\coffee_cafe_frames": [
+      {
+        "filename": "coffee_ts_00.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_00.5s.jpg",
+        "size_bytes": 278452,
+        "sha256": "fb42cfa2faac4cb3f477d6bd29422039f39e83118960299ab28b9d9711c823f0"
+      },
+      {
+        "filename": "coffee_ts_01.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_01.5s.jpg",
+        "size_bytes": 282294,
+        "sha256": "301a95d54fa2a6ba9a437bb737e10d0fbc70e44aab0ad4eaaec6790d52701980"
+      },
+      {
+        "filename": "coffee_ts_02.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_02.5s.jpg",
+        "size_bytes": 272586,
+        "sha256": "1058fcfcf7d9adb492a1527b4c9364cffc5abb2bff0926ca07fe46e5f5d78d8e"
+      },
+      {
+        "filename": "coffee_ts_03.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_03.5s.jpg",
+        "size_bytes": 286698,
+        "sha256": "200408e9ddc4ee8bd8e07ceb5f2a6e3cbe88ea46572863cce4ba61b37b8c68d7"
+      },
+      {
+        "filename": "coffee_ts_04.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_04.5s.jpg",
+        "size_bytes": 266926,
+        "sha256": "1cecbde944ebfdee4d1a9b7ed802e1074a1402a268851fd213555916f6aa0fa1"
+      },
+      {
+        "filename": "coffee_ts_05.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_05.5s.jpg",
+        "size_bytes": 271530,
+        "sha256": "bedc4d5a5e67abcb99eef22570db49ed63853265d927a884565216da289b93a5"
+      },
+      {
+        "filename": "coffee_ts_06.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_06.5s.jpg",
+        "size_bytes": 263021,
+        "sha256": "6ccc7e9feb9da41d99cce16351c1df5abd28906ad67f5c0cd482a6ca11c42072"
+      },
+      {
+        "filename": "coffee_ts_07.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\coffee_cafe_frames\\coffee_ts_07.5s.jpg",
+        "size_bytes": 277503,
+        "sha256": "9c4aaa0ab82e616415f100320fc8a07ad24d30c7efa66791da663f05184e4a68"
+      }
+    ],
+    "approved_examples\\google_flow_videos\\festive_street_frames": [
+      {
+        "filename": "festive_ts_00.8s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_00.8s.jpg",
+        "size_bytes": 186496,
+        "sha256": "24ed09177e31d402a54ad9ab2eba47479e2db61830a5e47c974ed9be0593ddb2"
+      },
+      {
+        "filename": "festive_ts_02.0s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_02.0s.jpg",
+        "size_bytes": 185979,
+        "sha256": "4f9a326a2359a9c872a8b97501839fa312cb6a6481d41a312287d45e126fc431"
+      },
+      {
+        "filename": "festive_ts_03.2s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_03.2s.jpg",
+        "size_bytes": 194305,
+        "sha256": "66cd6664581bdfb2040b864d598639f815608d1097b68c3c1f34200131648ab4"
+      },
+      {
+        "filename": "festive_ts_04.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_04.5s.jpg",
+        "size_bytes": 197262,
+        "sha256": "b75898c115d8692c9c82bea80fe1c15e11a57571cffadd29b6bfc965a1ffcbb7"
+      },
+      {
+        "filename": "festive_ts_05.8s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_05.8s.jpg",
+        "size_bytes": 187089,
+        "sha256": "a90039fc0c154ce2978296c17f4d060d826d917fbc353b5853843ccb674401b0"
+      },
+      {
+        "filename": "festive_ts_07.0s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_07.0s.jpg",
+        "size_bytes": 184336,
+        "sha256": "5128b5bdb5007abffd62b538da550bcb8f7d87d6461c227eb91beba663674384"
+      },
+      {
+        "filename": "festive_ts_08.2s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_08.2s.jpg",
+        "size_bytes": 186822,
+        "sha256": "04c529475e300fb5ca3d026fae3687c06aeb5ee78f6c2a72edcafadc7e067905"
+      },
+      {
+        "filename": "festive_ts_09.4s.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\google_flow_videos\\festive_street_frames\\festive_ts_09.4s.jpg",
+        "size_bytes": 183856,
+        "sha256": "8556bab1df596d5064ee27c4b5d6fa4eef82e4bfbf4c7b7ae82e19eeb8ad8051"
+      }
+    ],
+    "approved_examples\\instagram_brand": [
+      {
+        "filename": "sana_instagram_profile_screenshot.jpg",
+        "path": "projects/sana_ai_influencer/references\\approved_examples\\instagram_brand\\sana_instagram_profile_screenshot.jpg",
+        "size_bytes": 462558,
+        "sha256": "527d6a04585bce0c07beb2dc6ae58813bccb1e8ca7b81379b8a48456ffa7a6df"
+      }
+    ],
+    "character\\expressions": [
+      {
+        "filename": "expression_contemplative_window_gaze.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\expressions\\expression_contemplative_window_gaze.jpg",
+        "size_bytes": 282294,
+        "sha256": "301a95d54fa2a6ba9a437bb737e10d0fbc70e44aab0ad4eaaec6790d52701980"
+      },
+      {
+        "filename": "expression_radiant_smile_festive.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\expressions\\expression_radiant_smile_festive.jpg",
+        "size_bytes": 183856,
+        "sha256": "8556bab1df596d5064ee27c4b5d6fa4eef82e4bfbf4c7b7ae82e19eeb8ad8051"
+      },
+      {
+        "filename": "expression_serene_content_cafe.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\expressions\\expression_serene_content_cafe.jpg",
+        "size_bytes": 263021,
+        "sha256": "6ccc7e9feb9da41d99cce16351c1df5abd28906ad67f5c0cd482a6ca11c42072"
+      }
+    ],
+    "character\\facial": [
+      {
+        "filename": "coffee_upper_body.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\facial\\coffee_upper_body.jpg",
+        "size_bytes": 96900,
+        "sha256": "2fea8c7e692e7cb4b3109a5c15d6df77619a0293ea5e46e73489900278be46cb"
+      },
+      {
+        "filename": "face_crop_coffee_cafe.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\facial\\face_crop_coffee_cafe.jpg",
+        "size_bytes": 44169,
+        "sha256": "c879fa3b5039f646600acbcb7062c0ea773a1d76c493aab4d8263b8731a62fcc"
+      },
+      {
+        "filename": "face_crop_coffee_cafe_06.5s.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\facial\\face_crop_coffee_cafe_06.5s.jpg",
+        "size_bytes": 18980,
+        "sha256": "a5c20510310641801eb55316311e3ba69356b9996e43796228a7629753a95cd7"
+      },
+      {
+        "filename": "face_crop_festive_street_09.4s.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\facial\\face_crop_festive_street_09.4s.jpg",
+        "size_bytes": 27123,
+        "sha256": "b0627dd1624a16f1ee0b43b9f2ec7897e29f501a132ab8bb0f6c512bcb583af4"
+      },
+      {
+        "filename": "face_crop_official_kurti.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\facial\\face_crop_official_kurti.jpg",
+        "size_bytes": 65575,
+        "sha256": "25aaa28c0b8a4d91d80f3845a3bcfa369aea03458c9dbd348772699fcdb95370"
+      },
+      {
+        "filename": "face_crop_official_saree_2K.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\facial\\face_crop_official_saree_2K.jpg",
+        "size_bytes": 254178,
+        "sha256": "2752992bc20c22a22df787d67642f5ee01a974c4d7a8c0d0e331a726cfd0a57a"
+      }
+    ],
+    "character\\identity": [
+      {
+        "filename": "official_sana_kurti_standing.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\identity\\official_sana_kurti_standing.jpg",
+        "size_bytes": 481795,
+        "sha256": "be4e62c7b128232622a2999f7173768867c46eddf28f5f15b67e83bdbfe284ff"
+      },
+      {
+        "filename": "official_sana_saree_portrait_2K.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\identity\\official_sana_saree_portrait_2K.jpg",
+        "size_bytes": 597724,
+        "sha256": "77c807e5d155238704c06795c12cd262f517e0e105f69fdd23c27b455b389ea5"
+      }
+    ],
+    "character\\poses_and_movements": [
+      {
+        "filename": "movement_walking_festive_street.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\poses_and_movements\\movement_walking_festive_street.jpg",
+        "size_bytes": 197262,
+        "sha256": "b75898c115d8692c9c82bea80fe1c15e11a57571cffadd29b6bfc965a1ffcbb7"
+      },
+      {
+        "filename": "pose_seated_coffee_sipping.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\poses_and_movements\\pose_seated_coffee_sipping.jpg",
+        "size_bytes": 271530,
+        "sha256": "bedc4d5a5e67abcb99eef22570db49ed63853265d927a884565216da289b93a5"
+      },
+      {
+        "filename": "pose_standing_relaxed_kurti.jpg",
+        "path": "projects/sana_ai_influencer/references\\character\\poses_and_movements\\pose_standing_relaxed_kurti.jpg",
+        "size_bytes": 481795,
+        "sha256": "be4e62c7b128232622a2999f7173768867c46eddf28f5f15b67e83bdbfe284ff"
+      }
+    ],
+    "locations": [
+      {
+        "filename": "env_01_kolkata_festive_residential_street.jpg",
+        "path": "projects/sana_ai_influencer/references\\locations\\env_01_kolkata_festive_residential_street.jpg",
+        "size_bytes": 185979,
+        "sha256": "4f9a326a2359a9c872a8b97501839fa312cb6a6481d41a312287d45e126fc431"
+      },
+      {
+        "filename": "env_02_kolkata_urban_cafe_window.jpg",
+        "path": "projects/sana_ai_influencer/references\\locations\\env_02_kolkata_urban_cafe_window.jpg",
+        "size_bytes": 278452,
+        "sha256": "fb42cfa2faac4cb3f477d6bd29422039f39e83118960299ab28b9d9711c823f0"
+      }
+    ],
+    "outfits": [
+      {
+        "filename": "outfit_01_bengali_handloom_saree_maroon.jpg",
+        "path": "projects/sana_ai_influencer/references\\outfits\\outfit_01_bengali_handloom_saree_maroon.jpg",
+        "size_bytes": 583130,
+        "sha256": "3d79d61ccf0097dab9aecdb8b51dca12a5918b899efdb50609839c59f12019f9"
+      },
+      {
+        "filename": "outfit_02_chikankari_kurti_denim.jpg",
+        "path": "projects/sana_ai_influencer/references\\outfits\\outfit_02_chikankari_kurti_denim.jpg",
+        "size_bytes": 227350,
+        "sha256": "d1460d1af4d9cfc278bd8f688ccea8253f56020ff348527d1792d6445ccc067b"
+      },
+      {
+        "filename": "outfit_03_khadi_kurta_cafe.jpg",
+        "path": "projects/sana_ai_influencer/references\\outfits\\outfit_03_khadi_kurta_cafe.jpg",
+        "size_bytes": 267207,
+        "sha256": "6b056ff6ffb75083a0ba201f9a73944dc5273374846035eed119683c1bb9b7b4"
+      }
+    ]
+  }
+}

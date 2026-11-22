@@ -25,6 +25,12 @@
       "sfx_volume": 0.60,
       "vo_volume": 1.0,
       "preferred_moods": ["corporate", "modern", "tech", "efficient"]
+    },
+    "sana_ai_influencer": {
+      "bgm_volume": 0.22,
+      "sfx_volume": 0.50,
+      "vo_volume": 1.0,
+      "preferred_moods": ["acoustic", "ambient", "indie", "warm", "nostalgic", "lofi"]
     }
   }
 }
