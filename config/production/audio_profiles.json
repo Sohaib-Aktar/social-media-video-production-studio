@@ -31,6 +31,12 @@
       "sfx_volume": 0.50,
       "vo_volume": 1.0,
       "preferred_moods": ["acoustic", "ambient", "indie", "warm", "nostalgic", "lofi"]
+    },
+    "tutorial_video_studio": {
+      "bgm_volume": 0.14,
+      "sfx_volume": 0.45,
+      "vo_volume": 1.0,
+      "preferred_moods": ["tech_ambient", "synth_minimal", "educational", "focused"]
     }
   }
 }

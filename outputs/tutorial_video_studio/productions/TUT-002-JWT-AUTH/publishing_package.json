@@ -1,0 +1,54 @@
+{
+  "production_id": "TUT-002-JWT-AUTH",
+  "status": "READY_FOR_MANUAL_REVIEW",
+  "publishing_mode": "MANUAL_ONLY",
+  "platforms": {
+    "youtube_longform": {
+      "platform": "YouTube",
+      "aspect_ratio": "16:9",
+      "recommended_file": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_16x9_2min.mp4",
+      "title": "How JWT Authentication Works Under the Hood (Full Visual Guide)",
+      "description": "How JWT Authentication Works Under the Hood\n\nIn this comprehensive visual architecture guide, we break down how the system operates under the hood.\n\n\u23f1\ufe0f CHAPTER TIMESTAMPS:\n00:00 - Why Stateful Sessions Fail at Scale\n00:23 - The Three Pieces of a JSON Web Token\n00:43 - Header & Payload Structure\n01:08 - Cryptographic Signing & Login Issuance\n01:34 - Stateless Local Verification Without Database\n02:00 - Security Architecture & Best Practices\n\n\ud83d\udcda Series: SYSTEM DESIGN & BACKEND ARCHITECTURE\n\ud83c\udfaf Target Audience: Software Engineers, Backend Developers, Full-Stack Architects\n\n#SystemDesign #SoftwareEngineering #WebDevelopment #Backend #DevOps",
+      "tags": [
+        "system design",
+        "software architecture",
+        "backend development",
+        "full stack",
+        "distributed systems",
+        "web development",
+        "tutorial"
+      ],
+      "category_id": "28",
+      "privacy_status": "private",
+      "thumbnail_path": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_thumbnail_16x9.jpg"
+    },
+    "youtube_shorts": {
+      "platform": "YouTube Shorts",
+      "aspect_ratio": "9:16",
+      "recommended_file": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_2min.mp4",
+      "title": "How JWT Authentication Works Under the Hood in 2 Minutes #Shorts",
+      "description": "How it works under the hood! Complete visual breakdown. #Shorts #SystemDesign #Coding #Programming",
+      "tags": [
+        "Shorts",
+        "SystemDesign",
+        "Programming",
+        "Coding",
+        "Tech"
+      ],
+      "privacy_status": "private"
+    },
+    "instagram_reels": {
+      "platform": "Instagram Reels",
+      "aspect_ratio": "9:16",
+      "recommended_file": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_2min.mp4",
+      "caption": "Ever wondered how this works under the hood? \ud83e\udd14\ud83d\udca1\n\nHere is the complete visual architecture breakdown!\n\nKey takeaways:\n\ud83d\udd39 High performance architecture\n\ud83d\udd39 Scalable distributed design\n\ud83d\udd39 Zero bottleneck engineering\n\nSave this for your next system design interview! \ud83d\ude80\n\n#systemdesign #softwareengineer #coding #backend #webdeveloper #programming #developer",
+      "cover_image_path": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_thumbnail_9x16.jpg"
+    },
+    "facebook_reels": {
+      "platform": "Facebook Reels",
+      "aspect_ratio": "9:16",
+      "recommended_file": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_2min.mp4",
+      "caption": "How JWT Authentication Works Under the Hood \u2014 Complete visual breakdown for software engineers. #Tech #SystemDesign #Programming"
+    }
+  }
+}

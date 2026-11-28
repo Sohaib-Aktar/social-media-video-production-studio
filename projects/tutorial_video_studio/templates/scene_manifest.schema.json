@@ -1,0 +1,115 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TutorialSceneManifest",
+  "description": "Declarative scene manifest contract governing AI-Powered Tutorial Video generation.",
+  "type": "object",
+  "required": [
+    "manifest_version",
+    "tutorial_id",
+    "title",
+    "aspect_ratio",
+    "fps",
+    "total_duration_frames",
+    "chapters",
+    "scenes"
+  ],
+  "properties": {
+    "manifest_version": { "type": "string", "enum": ["1.0.0"] },
+    "tutorial_id": { "type": "string" },
+    "title": { "type": "string" },
+    "series_tag": { "type": "string" },
+    "aspect_ratio": { "type": "string", "enum": ["9:16", "16:9", "1:1"] },
+    "fps": { "type": "integer", "enum": [30, 60] },
+    "total_duration_frames": { "type": "integer", "minimum": 30 },
+    "canvas": {
+      "type": "object",
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer" },
+        "height": { "type": "integer" }
+      }
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "start_frame", "duration_frames"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "start_frame": { "type": "integer" },
+          "duration_frames": { "type": "integer" }
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "voiceover_src": { "type": "string" },
+        "bgm_src": { "type": "string" },
+        "bgm_volume": { "type": "number", "default": 0.15 },
+        "vo_volume": { "type": "number", "default": 1.0 }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "scene_id",
+          "chapter_id",
+          "start_frame",
+          "duration_frames",
+          "header",
+          "diagram_type"
+        ],
+        "properties": {
+          "scene_id": { "type": "string" },
+          "chapter_id": { "type": "string" },
+          "start_frame": { "type": "integer" },
+          "duration_frames": { "type": "integer" },
+          "header": {
+            "type": "object",
+            "required": ["title"],
+            "properties": {
+              "series_tag": { "type": "string" },
+              "title": { "type": "string" },
+              "accent_keyword": { "type": "string" },
+              "accent_color": { "type": "string" }
+            }
+          },
+          "diagram_type": {
+            "type": "string",
+            "enum": [
+              "client_server_flow",
+              "database_tables",
+              "btree_disk_pages",
+              "replication_flow",
+              "failover_flow",
+              "code_walkthrough",
+              "custom_isometric"
+            ]
+          },
+          "narration_text": { "type": "string" },
+          "subtitles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["text", "start_frame", "duration_frames"],
+              "properties": {
+                "text": { "type": "string" },
+                "start_frame": { "type": "integer" },
+                "duration_frames": { "type": "integer" },
+                "emphasis": { "type": "string" }
+              }
+            }
+          },
+          "diagram_params": {
+            "type": "object",
+            "description": "Component-specific dynamic properties (nodes, connections, packet flows)."
+          }
+        }
+      }
+    }
+  }
+}

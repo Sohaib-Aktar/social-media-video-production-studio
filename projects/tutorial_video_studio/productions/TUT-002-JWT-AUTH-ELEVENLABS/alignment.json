@@ -1,0 +1,1439 @@
+{
+  "production_id": "TUT-002-JWT-AUTH",
+  "audio_source_file": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH-ELEVENLABS\\audio\\processed\\narration_master.wav",
+  "total_audio_duration_seconds": 136.063,
+  "total_audio_frames": 4082,
+  "fps": 30,
+  "alignment_confidence_pct": 91,
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "chapter_id": "chap_01",
+      "chapter_title": "The Problem with Sessions",
+      "title": "Why Stateful Sessions Fail at Scale",
+      "start_time": 0.0,
+      "end_time": 23.806,
+      "duration_seconds": 23.806,
+      "start_frame": 0,
+      "end_frame": 714,
+      "duration_frames": 714,
+      "diagram_component": "ClientServerFlow",
+      "diagram_props": {
+        "activeRoute": "db_bottleneck",
+        "status": "warning"
+      },
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "text": "In traditional web architecture, authenticating users requires stateful sessions.",
+          "text_bn": "\u0990\u09a4\u09bf\u09b9\u09cd\u09af\u09ac\u09be\u09b9\u09c0 \u0993\u09af\u09bc\u09c7\u09ac \u0986\u09b0\u09cd\u0995\u09bf\u099f\u09c7\u0995\u099a\u09be\u09b0\u09c7 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u0995\u09be\u09b0\u09c0 \u09af\u09be\u099a\u09be\u0987 \u0995\u09b0\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u09b8\u09c7\u09b6\u09a8 \u09a1\u09c7\u099f\u09be \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c\u09c7 \u09b8\u0982\u09b0\u0995\u09cd\u09b7\u09a3 \u0995\u09b0\u09a4\u09c7 \u09b9\u09af\u09bc\u0964 \u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09bf \u09b0\u09bf\u0995\u09cb\u09af\u09bc\u09c7\u09b8\u09cd\u099f\u09c7 \u09b8\u09be\u09b0\u09cd\u09ad\u09be\u09b0\u0995\u09c7 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c \u0995\u09cb\u09af\u09bc\u09c7\u09b0\u09bf \u0995\u09b0\u09a4\u09c7 \u09b9\u09af\u09bc, \u09af\u09be \u09b8\u09bf\u09b8\u09cd\u099f\u09c7\u09ae\u09c7 \u09ac\u09a1\u09bc \u09a7\u09b0\u09a8\u09c7\u09b0 \u099f\u09cd\u09b0\u09cd\u09af\u09be\u09ab\u09bf\u0995 \u09ac\u09be\u09a7\u09be\u09b0 \u09b8\u09c3\u09b7\u09cd\u099f\u09bf \u0995\u09b0\u09c7\u0964",
+          "start": 0.0,
+          "end": 4.983,
+          "duration": 4.983,
+          "word_cues": [
+            {
+              "word": "In",
+              "start": 0.0,
+              "end": 0.554
+            },
+            {
+              "word": "traditional",
+              "start": 0.554,
+              "end": 1.108
+            },
+            {
+              "word": "web",
+              "start": 1.108,
+              "end": 1.662
+            },
+            {
+              "word": "architecture,",
+              "start": 1.662,
+              "end": 2.216
+            },
+            {
+              "word": "authenticating",
+              "start": 2.216,
+              "end": 2.77
+            },
+            {
+              "word": "users",
+              "start": 2.77,
+              "end": 3.324
+            },
+            {
+              "word": "requires",
+              "start": 3.324,
+              "end": 3.878
+            },
+            {
+              "word": "stateful",
+              "start": 3.878,
+              "end": 4.432
+            },
+            {
+              "word": "sessions.",
+              "start": 4.432,
+              "end": 4.986
+            }
+          ]
+        },
+        {
+          "sentence_index": 2,
+          "text": "Every time a user sends a request, your application servers must query a centralized database or shared Redis cache to verify the session ID.",
+          "text_bn": "",
+          "start": 4.983,
+          "end": 18.27,
+          "duration": 13.287,
+          "word_cues": [
+            {
+              "word": "Every",
+              "start": 4.983,
+              "end": 5.537
+            },
+            {
+              "word": "time",
+              "start": 5.537,
+              "end": 6.091
+            },
+            {
+              "word": "a",
+              "start": 6.091,
+              "end": 6.645
+            },
+            {
+              "word": "user",
+              "start": 6.645,
+              "end": 7.199
+            },
+            {
+              "word": "sends",
+              "start": 7.199,
+              "end": 7.753
+            },
+            {
+              "word": "a",
+              "start": 7.753,
+              "end": 8.307
+            },
+            {
+              "word": "request,",
+              "start": 8.307,
+              "end": 8.861
+            },
+            {
+              "word": "your",
+              "start": 8.861,
+              "end": 9.415
+            },
+            {
+              "word": "application",
+              "start": 9.415,
+              "end": 9.969
+            },
+            {
+              "word": "servers",
+              "start": 9.969,
+              "end": 10.523
+            },
+            {
+              "word": "must",
+              "start": 10.523,
+              "end": 11.077
+            },
+            {
+              "word": "query",
+              "start": 11.077,
+              "end": 11.631
+            },
+            {
+              "word": "a",
+              "start": 11.631,
+              "end": 12.185
+            },
+            {
+              "word": "centralized",
+              "start": 12.185,
+              "end": 12.739
+            },
+            {
+              "word": "database",
+              "start": 12.739,
+              "end": 13.293
+            },
+            {
+              "word": "or",
+              "start": 13.293,
+              "end": 13.847
+            },
+            {
+              "word": "shared",
+              "start": 13.847,
+              "end": 14.401
+            },
+            {
+              "word": "Redis",
+              "start": 14.401,
+              "end": 14.955
+            },
+            {
+              "word": "cache",
+              "start": 14.955,
+              "end": 15.509
+            },
+            {
+              "word": "to",
+              "start": 15.509,
+              "end": 16.063
+            },
+            {
+              "word": "verify",
+              "start": 16.063,
+              "end": 16.617
+            },
+            {
+              "word": "the",
+              "start": 16.617,
+              "end": 17.171
+            },
+            {
+              "word": "session",
+              "start": 17.171,
+              "end": 17.725
+            },
+            {
+              "word": "ID.",
+              "start": 17.725,
+              "end": 18.279
+            }
+          ]
+        },
+        {
+          "sentence_index": 3,
+          "text": "As traffic grows, this database becomes a massive scaling bottleneck.",
+          "text_bn": "",
+          "start": 18.27,
+          "end": 23.806,
+          "duration": 5.536,
+          "word_cues": [
+            {
+              "word": "As",
+              "start": 18.27,
+              "end": 18.824
+            },
+            {
+              "word": "traffic",
+              "start": 18.824,
+              "end": 19.378
+            },
+            {
+              "word": "grows,",
+              "start": 19.378,
+              "end": 19.932
+            },
+            {
+              "word": "this",
+              "start": 19.932,
+              "end": 20.486
+            },
+            {
+              "word": "database",
+              "start": 20.486,
+              "end": 21.04
+            },
+            {
+              "word": "becomes",
+              "start": 21.04,
+              "end": 21.594
+            },
+            {
+              "word": "a",
+              "start": 21.594,
+              "end": 22.148
+            },
+            {
+              "word": "massive",
+              "start": 22.148,
+              "end": 22.702
+            },
+            {
+              "word": "scaling",
+              "start": 22.702,
+              "end": 23.256
+            },
+            {
+              "word": "bottleneck.",
+              "start": 23.256,
+              "end": 23.81
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "chapter_id": "chap_02",
+      "chapter_title": "Anatomy of a JWT",
+      "title": "The Three Pieces of a JSON Web Token",
+      "start_time": 23.806,
+      "end_time": 43.689,
+      "duration_seconds": 19.883,
+      "start_frame": 714,
+      "end_frame": 1311,
+      "duration_frames": 596,
+      "diagram_component": "JwtTokenFlow",
+      "diagram_props": {
+        "mode": "breakdown",
+        "highlight": "all"
+      },
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "text": "JSON Web Tokens solve this problem by making authentication completely stateless.",
+          "text_bn": "JSON Web Token \u09ac\u09be JWT \u098f\u0987 \u09b8\u09ae\u09b8\u09cd\u09af\u09be\u09b0 \u09b8\u09ae\u09be\u09a7\u09be\u09a8 \u0995\u09b0\u09c7 \u09aa\u09cd\u09b0\u09ae\u09be\u09a3\u09c0\u0995\u09b0\u09a3\u0995\u09c7 \u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09cd\u09a3 \u09b8\u09cd\u099f\u09c7\u099f\u09b2\u09c7\u09b8 \u0995\u09b0\u09c7 \u09a4\u09cb\u09b2\u09c7\u0964 \u098f\u0995\u099f\u09bf JWT \u09a4\u09bf\u09a8\u099f\u09bf \u0985\u0982\u09b6 \u09a8\u09bf\u09af\u09bc\u09c7 \u0997\u09a0\u09bf\u09a4: \u09b9\u09c7\u09a1\u09be\u09b0, \u09aa\u09c7-\u09b2\u09cb\u09a1 \u098f\u09ac\u0982 \u0995\u09cd\u09b0\u09bf\u09aa\u09cd\u099f\u09cb\u0997\u09cd\u09b0\u09be\u09ab\u09bf\u0995 \u09b8\u09bf\u0997\u09a8\u09c7\u099a\u09be\u09b0\u0964",
+          "start": 23.806,
+          "end": 30.434,
+          "duration": 6.628,
+          "word_cues": [
+            {
+              "word": "JSON",
+              "start": 23.806,
+              "end": 24.409
+            },
+            {
+              "word": "Web",
+              "start": 24.409,
+              "end": 25.012
+            },
+            {
+              "word": "Tokens",
+              "start": 25.012,
+              "end": 25.615
+            },
+            {
+              "word": "solve",
+              "start": 25.615,
+              "end": 26.218
+            },
+            {
+              "word": "this",
+              "start": 26.218,
+              "end": 26.821
+            },
+            {
+              "word": "problem",
+              "start": 26.821,
+              "end": 27.424
+            },
+            {
+              "word": "by",
+              "start": 27.424,
+              "end": 28.027
+            },
+            {
+              "word": "making",
+              "start": 28.027,
+              "end": 28.63
+            },
+            {
+              "word": "authentication",
+              "start": 28.63,
+              "end": 29.233
+            },
+            {
+              "word": "completely",
+              "start": 29.233,
+              "end": 29.836
+            },
+            {
+              "word": "stateless.",
+              "start": 29.836,
+              "end": 30.439
+            }
+          ]
+        },
+        {
+          "sentence_index": 2,
+          "text": "A JWT is a single string composed of three distinct parts separated by dots: the Header, the Payload, and the Cryptographic Signature.",
+          "text_bn": "",
+          "start": 30.434,
+          "end": 43.689,
+          "duration": 13.255,
+          "word_cues": [
+            {
+              "word": "A",
+              "start": 30.434,
+              "end": 31.037
+            },
+            {
+              "word": "JWT",
+              "start": 31.037,
+              "end": 31.64
+            },
+            {
+              "word": "is",
+              "start": 31.64,
+              "end": 32.243
+            },
+            {
+              "word": "a",
+              "start": 32.243,
+              "end": 32.846
+            },
+            {
+              "word": "single",
+              "start": 32.846,
+              "end": 33.449
+            },
+            {
+              "word": "string",
+              "start": 33.449,
+              "end": 34.052
+            },
+            {
+              "word": "composed",
+              "start": 34.052,
+              "end": 34.655
+            },
+            {
+              "word": "of",
+              "start": 34.655,
+              "end": 35.258
+            },
+            {
+              "word": "three",
+              "start": 35.258,
+              "end": 35.861
+            },
+            {
+              "word": "distinct",
+              "start": 35.861,
+              "end": 36.464
+            },
+            {
+              "word": "parts",
+              "start": 36.464,
+              "end": 37.067
+            },
+            {
+              "word": "separated",
+              "start": 37.067,
+              "end": 37.67
+            },
+            {
+              "word": "by",
+              "start": 37.67,
+              "end": 38.273
+            },
+            {
+              "word": "dots:",
+              "start": 38.273,
+              "end": 38.876
+            },
+            {
+              "word": "the",
+              "start": 38.876,
+              "end": 39.479
+            },
+            {
+              "word": "Header,",
+              "start": 39.479,
+              "end": 40.082
+            },
+            {
+              "word": "the",
+              "start": 40.082,
+              "end": 40.685
+            },
+            {
+              "word": "Payload,",
+              "start": 40.685,
+              "end": 41.288
+            },
+            {
+              "word": "and",
+              "start": 41.288,
+              "end": 41.891
+            },
+            {
+              "word": "the",
+              "start": 41.891,
+              "end": 42.494
+            },
+            {
+              "word": "Cryptographic",
+              "start": 42.494,
+              "end": 43.097
+            },
+            {
+              "word": "Signature.",
+              "start": 43.097,
+              "end": 43.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "chapter_id": "chap_02",
+      "chapter_title": "Anatomy of a JWT",
+      "title": "Header & Payload Structure",
+      "start_time": 43.689,
+      "end_time": 68.111,
+      "duration_seconds": 24.422,
+      "start_frame": 1311,
+      "end_frame": 2043,
+      "duration_frames": 733,
+      "diagram_component": "JwtTokenFlow",
+      "diagram_props": {
+        "mode": "decoded_json",
+        "highlight": "payload"
+      },
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "text": "The Header specifies the hashing algorithm, like HMAC-SHA256.",
+          "text_bn": "\u09b9\u09c7\u09a1\u09be\u09b0\u09c7 \u09b9\u09cd\u09af\u09be\u09b6\u09bf\u0982 \u0985\u09cd\u09af\u09be\u09b2\u0997\u09b0\u09bf\u09a6\u09ae \u0989\u09b2\u09cd\u09b2\u09c7\u0996 \u09a5\u09be\u0995\u09c7 \u09af\u09c7\u09ae\u09a8 HMAC-SHA256\u0964 \u09aa\u09c7-\u09b2\u09cb\u09a1\u09c7 \u09a5\u09be\u0995\u09c7 \u0987\u0989\u099c\u09be\u09b0\u09c7\u09b0 \u09aa\u09b0\u09bf\u099a\u09af\u09bc, \u09b0\u09cb\u09b2 \u098f\u09ac\u0982 \u09ae\u09c7\u09af\u09bc\u09be\u09a6\u09c7\u09b0 \u09a4\u09a5\u09cd\u09af\u0964 \u0989\u09ad\u09af\u09bc \u0985\u0982\u09b6\u0987 \u09ac\u09c7\u09b8-\u09b8\u09bf\u0995\u09cd\u09b8\u099f\u09bf-\u09ab\u09cb\u09b0 \u098f\u09a8\u0995\u09cb\u09a1\u09c7\u09a1, \u0985\u09b0\u09cd\u09a5\u09be\u09ce \u09af\u09c7 \u0995\u09c7\u0989 \u098f\u0997\u09c1\u09b2\u09cb \u09aa\u09a1\u09bc\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u0964",
+          "start": 43.689,
+          "end": 49.271,
+          "duration": 5.582,
+          "word_cues": [
+            {
+              "word": "The",
+              "start": 43.689,
+              "end": 44.387
+            },
+            {
+              "word": "Header",
+              "start": 44.387,
+              "end": 45.085
+            },
+            {
+              "word": "specifies",
+              "start": 45.085,
+              "end": 45.783
+            },
+            {
+              "word": "the",
+              "start": 45.783,
+              "end": 46.481
+            },
+            {
+              "word": "hashing",
+              "start": 46.481,
+              "end": 47.179
+            },
+            {
+              "word": "algorithm,",
+              "start": 47.179,
+              "end": 47.877
+            },
+            {
+              "word": "like",
+              "start": 47.877,
+              "end": 48.575
+            },
+            {
+              "word": "HMAC-SHA256.",
+              "start": 48.575,
+              "end": 49.273
+            }
+          ]
+        },
+        {
+          "sentence_index": 2,
+          "text": "The Payload contains identity claims such as the user ID, role, and expiration timestamp.",
+          "text_bn": "",
+          "start": 49.271,
+          "end": 59.04,
+          "duration": 9.769,
+          "word_cues": [
+            {
+              "word": "The",
+              "start": 49.271,
+              "end": 49.969
+            },
+            {
+              "word": "Payload",
+              "start": 49.969,
+              "end": 50.667
+            },
+            {
+              "word": "contains",
+              "start": 50.667,
+              "end": 51.365
+            },
+            {
+              "word": "identity",
+              "start": 51.365,
+              "end": 52.063
+            },
+            {
+              "word": "claims",
+              "start": 52.063,
+              "end": 52.761
+            },
+            {
+              "word": "such",
+              "start": 52.761,
+              "end": 53.459
+            },
+            {
+              "word": "as",
+              "start": 53.459,
+              "end": 54.157
+            },
+            {
+              "word": "the",
+              "start": 54.157,
+              "end": 54.855
+            },
+            {
+              "word": "user",
+              "start": 54.855,
+              "end": 55.553
+            },
+            {
+              "word": "ID,",
+              "start": 55.553,
+              "end": 56.251
+            },
+            {
+              "word": "role,",
+              "start": 56.251,
+              "end": 56.949
+            },
+            {
+              "word": "and",
+              "start": 56.949,
+              "end": 57.647
+            },
+            {
+              "word": "expiration",
+              "start": 57.647,
+              "end": 58.345
+            },
+            {
+              "word": "timestamp.",
+              "start": 58.345,
+              "end": 59.043
+            }
+          ]
+        },
+        {
+          "sentence_index": 3,
+          "text": "Both sections are simply Base64Url encoded, meaning anyone can decode and read them.",
+          "text_bn": "",
+          "start": 59.04,
+          "end": 68.111,
+          "duration": 9.071,
+          "word_cues": [
+            {
+              "word": "Both",
+              "start": 59.04,
+              "end": 59.738
+            },
+            {
+              "word": "sections",
+              "start": 59.738,
+              "end": 60.436
+            },
+            {
+              "word": "are",
+              "start": 60.436,
+              "end": 61.134
+            },
+            {
+              "word": "simply",
+              "start": 61.134,
+              "end": 61.832
+            },
+            {
+              "word": "Base64Url",
+              "start": 61.832,
+              "end": 62.53
+            },
+            {
+              "word": "encoded,",
+              "start": 62.53,
+              "end": 63.228
+            },
+            {
+              "word": "meaning",
+              "start": 63.228,
+              "end": 63.926
+            },
+            {
+              "word": "anyone",
+              "start": 63.926,
+              "end": 64.624
+            },
+            {
+              "word": "can",
+              "start": 64.624,
+              "end": 65.322
+            },
+            {
+              "word": "decode",
+              "start": 65.322,
+              "end": 66.02
+            },
+            {
+              "word": "and",
+              "start": 66.02,
+              "end": 66.718
+            },
+            {
+              "word": "read",
+              "start": 66.718,
+              "end": 67.416
+            },
+            {
+              "word": "them.",
+              "start": 67.416,
+              "end": 68.114
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "chapter_id": "chap_03",
+      "chapter_title": "Token Issuance & Login Flow",
+      "title": "Cryptographic Signing & Login Issuance",
+      "start_time": 68.111,
+      "end_time": 94.118,
+      "duration_seconds": 26.007,
+      "start_frame": 2043,
+      "end_frame": 2824,
+      "duration_frames": 780,
+      "diagram_component": "ApiExchangeFlow",
+      "diagram_props": {
+        "step": "login_issuance",
+        "highlightKey": true
+      },
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "text": "To guarantee that the data cannot be forged, the server creates a Cryptographic Signature.",
+          "text_bn": "\u09a1\u09c7\u099f\u09be \u09af\u09be\u09a4\u09c7 \u0995\u09c7\u0989 \u09aa\u09b0\u09bf\u09ac\u09b0\u09cd\u09a4\u09a8 \u0995\u09b0\u09a4\u09c7 \u09a8\u09be \u09aa\u09be\u09b0\u09c7 \u09b8\u09c7\u099c\u09a8\u09cd\u09af \u09b8\u09be\u09b0\u09cd\u09ad\u09be\u09b0 \u098f\u0995\u099f\u09bf \u0995\u09cd\u09b0\u09bf\u09aa\u09cd\u099f\u09cb\u0997\u09cd\u09b0\u09be\u09ab\u09bf\u0995 \u09b8\u09bf\u0997\u09a8\u09c7\u099a\u09be\u09b0 \u09a4\u09c8\u09b0\u09bf \u0995\u09b0\u09c7\u0964 \u09ac\u09cd\u09af\u09be\u0995\u098f\u09a8\u09cd\u09a1\u09c7\u09b0 \u09b8\u09bf\u0995\u09cd\u09b0\u09c7\u099f \u0995\u09c0 \u09a6\u09bf\u09af\u09bc\u09c7 \u09b9\u09c7\u09a1\u09be\u09b0 \u0993 \u09aa\u09c7-\u09b2\u09cb\u09a1 \u09b9\u09cd\u09af\u09be\u09b6 \u0995\u09b0\u09c7 \u0995\u09cd\u09b2\u09be\u09af\u09bc\u09c7\u09a8\u09cd\u099f\u0995\u09c7 \u099f\u09cb\u0995\u09c7\u09a8 \u09aa\u09cd\u09b0\u09a6\u09be\u09a8 \u0995\u09b0\u09be \u09b9\u09af\u09bc\u0964",
+          "start": 68.111,
+          "end": 76.578,
+          "duration": 8.467,
+          "word_cues": [
+            {
+              "word": "To",
+              "start": 68.111,
+              "end": 68.716
+            },
+            {
+              "word": "guarantee",
+              "start": 68.716,
+              "end": 69.321
+            },
+            {
+              "word": "that",
+              "start": 69.321,
+              "end": 69.926
+            },
+            {
+              "word": "the",
+              "start": 69.926,
+              "end": 70.531
+            },
+            {
+              "word": "data",
+              "start": 70.531,
+              "end": 71.136
+            },
+            {
+              "word": "cannot",
+              "start": 71.136,
+              "end": 71.741
+            },
+            {
+              "word": "be",
+              "start": 71.741,
+              "end": 72.346
+            },
+            {
+              "word": "forged,",
+              "start": 72.346,
+              "end": 72.951
+            },
+            {
+              "word": "the",
+              "start": 72.951,
+              "end": 73.556
+            },
+            {
+              "word": "server",
+              "start": 73.556,
+              "end": 74.161
+            },
+            {
+              "word": "creates",
+              "start": 74.161,
+              "end": 74.766
+            },
+            {
+              "word": "a",
+              "start": 74.766,
+              "end": 75.371
+            },
+            {
+              "word": "Cryptographic",
+              "start": 75.371,
+              "end": 75.976
+            },
+            {
+              "word": "Signature.",
+              "start": 75.976,
+              "end": 76.581
+            }
+          ]
+        },
+        {
+          "sentence_index": 2,
+          "text": "It takes the encoded header, the encoded payload, and hashes them together using a secret key known only to the backend.",
+          "text_bn": "",
+          "start": 76.578,
+          "end": 89.279,
+          "duration": 12.701,
+          "word_cues": [
+            {
+              "word": "It",
+              "start": 76.578,
+              "end": 77.183
+            },
+            {
+              "word": "takes",
+              "start": 77.183,
+              "end": 77.788
+            },
+            {
+              "word": "the",
+              "start": 77.788,
+              "end": 78.393
+            },
+            {
+              "word": "encoded",
+              "start": 78.393,
+              "end": 78.998
+            },
+            {
+              "word": "header,",
+              "start": 78.998,
+              "end": 79.603
+            },
+            {
+              "word": "the",
+              "start": 79.603,
+              "end": 80.208
+            },
+            {
+              "word": "encoded",
+              "start": 80.208,
+              "end": 80.813
+            },
+            {
+              "word": "payload,",
+              "start": 80.813,
+              "end": 81.418
+            },
+            {
+              "word": "and",
+              "start": 81.418,
+              "end": 82.023
+            },
+            {
+              "word": "hashes",
+              "start": 82.023,
+              "end": 82.628
+            },
+            {
+              "word": "them",
+              "start": 82.628,
+              "end": 83.233
+            },
+            {
+              "word": "together",
+              "start": 83.233,
+              "end": 83.838
+            },
+            {
+              "word": "using",
+              "start": 83.838,
+              "end": 84.443
+            },
+            {
+              "word": "a",
+              "start": 84.443,
+              "end": 85.048
+            },
+            {
+              "word": "secret",
+              "start": 85.048,
+              "end": 85.653
+            },
+            {
+              "word": "key",
+              "start": 85.653,
+              "end": 86.258
+            },
+            {
+              "word": "known",
+              "start": 86.258,
+              "end": 86.863
+            },
+            {
+              "word": "only",
+              "start": 86.863,
+              "end": 87.468
+            },
+            {
+              "word": "to",
+              "start": 87.468,
+              "end": 88.073
+            },
+            {
+              "word": "the",
+              "start": 88.073,
+              "end": 88.678
+            },
+            {
+              "word": "backend.",
+              "start": 88.678,
+              "end": 89.283
+            }
+          ]
+        },
+        {
+          "sentence_index": 3,
+          "text": "The resulting token is returned to the client.",
+          "text_bn": "",
+          "start": 89.279,
+          "end": 94.118,
+          "duration": 4.839,
+          "word_cues": [
+            {
+              "word": "The",
+              "start": 89.279,
+              "end": 89.884
+            },
+            {
+              "word": "resulting",
+              "start": 89.884,
+              "end": 90.489
+            },
+            {
+              "word": "token",
+              "start": 90.489,
+              "end": 91.094
+            },
+            {
+              "word": "is",
+              "start": 91.094,
+              "end": 91.699
+            },
+            {
+              "word": "returned",
+              "start": 91.699,
+              "end": 92.304
+            },
+            {
+              "word": "to",
+              "start": 92.304,
+              "end": 92.909
+            },
+            {
+              "word": "the",
+              "start": 92.909,
+              "end": 93.514
+            },
+            {
+              "word": "client.",
+              "start": 93.514,
+              "end": 94.119
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "chapter_id": "chap_04",
+      "chapter_title": "Stateless Verification & API Requests",
+      "title": "Stateless Local Verification Without Database",
+      "start_time": 94.118,
+      "end_time": 120.096,
+      "duration_seconds": 25.978,
+      "start_frame": 2824,
+      "end_frame": 3603,
+      "duration_frames": 779,
+      "diagram_component": "ApiExchangeFlow",
+      "diagram_props": {
+        "step": "stateless_verification",
+        "dbLookupRequired": false
+      },
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "text": "On subsequent requests, the client sends the token in the Authorization header.",
+          "text_bn": "\u09aa\u09b0\u09ac\u09b0\u09cd\u09a4\u09c0 \u09b0\u09bf\u0995\u09cb\u09af\u09bc\u09c7\u09b8\u09cd\u099f\u09c7 \u0995\u09cd\u09b2\u09be\u09af\u09bc\u09c7\u09a8\u09cd\u099f \u0985\u09a5\u09b0\u09be\u0987\u099c\u09c7\u09b6\u09a8 \u09b9\u09c7\u09a1\u09be\u09b0\u09c7 \u099f\u09cb\u0995\u09c7\u09a8 \u09aa\u09be\u09a0\u09be\u09af\u09bc\u0964 \u09b8\u09be\u09b0\u09cd\u09ad\u09be\u09b0 \u0995\u09cb\u09a8\u09cb \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c \u0995\u09cb\u09af\u09bc\u09c7\u09b0\u09bf \u099b\u09be\u09a1\u09bc\u09be\u0987 \u09b6\u09c1\u09a7\u09c1 \u09b8\u09bf\u0995\u09cd\u09b0\u09c7\u099f \u0995\u09c0 \u09a6\u09bf\u09af\u09bc\u09c7 \u09b8\u09bf\u0997\u09a8\u09c7\u099a\u09be\u09b0 \u09af\u09be\u099a\u09be\u0987 \u0995\u09b0\u09c7 \u09ae\u09c7\u09ae\u09b0\u09bf\u09a4\u09c7 \u09a6\u09cd\u09b0\u09c1\u09a4 \u09b0\u09bf\u0995\u09cb\u09af\u09bc\u09c7\u09b8\u09cd\u099f \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09a8 \u0995\u09b0\u09c7\u0964",
+          "start": 94.118,
+          "end": 101.368,
+          "duration": 7.25,
+          "word_cues": [
+            {
+              "word": "On",
+              "start": 94.118,
+              "end": 94.722
+            },
+            {
+              "word": "subsequent",
+              "start": 94.722,
+              "end": 95.326
+            },
+            {
+              "word": "requests,",
+              "start": 95.326,
+              "end": 95.93
+            },
+            {
+              "word": "the",
+              "start": 95.93,
+              "end": 96.534
+            },
+            {
+              "word": "client",
+              "start": 96.534,
+              "end": 97.138
+            },
+            {
+              "word": "sends",
+              "start": 97.138,
+              "end": 97.742
+            },
+            {
+              "word": "the",
+              "start": 97.742,
+              "end": 98.346
+            },
+            {
+              "word": "token",
+              "start": 98.346,
+              "end": 98.95
+            },
+            {
+              "word": "in",
+              "start": 98.95,
+              "end": 99.554
+            },
+            {
+              "word": "the",
+              "start": 99.554,
+              "end": 100.158
+            },
+            {
+              "word": "Authorization",
+              "start": 100.158,
+              "end": 100.762
+            },
+            {
+              "word": "header.",
+              "start": 100.762,
+              "end": 101.366
+            }
+          ]
+        },
+        {
+          "sentence_index": 2,
+          "text": "Now comes the magic: the server does not query the database.",
+          "text_bn": "",
+          "start": 101.368,
+          "end": 108.014,
+          "duration": 6.646,
+          "word_cues": [
+            {
+              "word": "Now",
+              "start": 101.368,
+              "end": 101.972
+            },
+            {
+              "word": "comes",
+              "start": 101.972,
+              "end": 102.576
+            },
+            {
+              "word": "the",
+              "start": 102.576,
+              "end": 103.18
+            },
+            {
+              "word": "magic:",
+              "start": 103.18,
+              "end": 103.784
+            },
+            {
+              "word": "the",
+              "start": 103.784,
+              "end": 104.388
+            },
+            {
+              "word": "server",
+              "start": 104.388,
+              "end": 104.992
+            },
+            {
+              "word": "does",
+              "start": 104.992,
+              "end": 105.596
+            },
+            {
+              "word": "not",
+              "start": 105.596,
+              "end": 106.2
+            },
+            {
+              "word": "query",
+              "start": 106.2,
+              "end": 106.804
+            },
+            {
+              "word": "the",
+              "start": 106.804,
+              "end": 107.408
+            },
+            {
+              "word": "database.",
+              "start": 107.408,
+              "end": 108.012
+            }
+          ]
+        },
+        {
+          "sentence_index": 3,
+          "text": "It simply re-computes the signature using its secret key.",
+          "text_bn": "",
+          "start": 108.014,
+          "end": 113.451,
+          "duration": 5.437,
+          "word_cues": [
+            {
+              "word": "It",
+              "start": 108.014,
+              "end": 108.618
+            },
+            {
+              "word": "simply",
+              "start": 108.618,
+              "end": 109.222
+            },
+            {
+              "word": "re-computes",
+              "start": 109.222,
+              "end": 109.826
+            },
+            {
+              "word": "the",
+              "start": 109.826,
+              "end": 110.43
+            },
+            {
+              "word": "signature",
+              "start": 110.43,
+              "end": 111.034
+            },
+            {
+              "word": "using",
+              "start": 111.034,
+              "end": 111.638
+            },
+            {
+              "word": "its",
+              "start": 111.638,
+              "end": 112.242
+            },
+            {
+              "word": "secret",
+              "start": 112.242,
+              "end": 112.846
+            },
+            {
+              "word": "key.",
+              "start": 112.846,
+              "end": 113.45
+            }
+          ]
+        },
+        {
+          "sentence_index": 4,
+          "text": "If the signature matches, the token is verified instantly in memory.",
+          "text_bn": "",
+          "start": 113.451,
+          "end": 120.096,
+          "duration": 6.645,
+          "word_cues": [
+            {
+              "word": "If",
+              "start": 113.451,
+              "end": 114.055
+            },
+            {
+              "word": "the",
+              "start": 114.055,
+              "end": 114.659
+            },
+            {
+              "word": "signature",
+              "start": 114.659,
+              "end": 115.263
+            },
+            {
+              "word": "matches,",
+              "start": 115.263,
+              "end": 115.867
+            },
+            {
+              "word": "the",
+              "start": 115.867,
+              "end": 116.471
+            },
+            {
+              "word": "token",
+              "start": 116.471,
+              "end": 117.075
+            },
+            {
+              "word": "is",
+              "start": 117.075,
+              "end": 117.679
+            },
+            {
+              "word": "verified",
+              "start": 117.679,
+              "end": 118.283
+            },
+            {
+              "word": "instantly",
+              "start": 118.283,
+              "end": 118.887
+            },
+            {
+              "word": "in",
+              "start": 118.887,
+              "end": 119.491
+            },
+            {
+              "word": "memory.",
+              "start": 119.491,
+              "end": 120.095
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_06",
+      "chapter_id": "chap_05",
+      "chapter_title": "Security Best Practices",
+      "title": "Security Architecture & Best Practices",
+      "start_time": 120.096,
+      "end_time": 136.063,
+      "duration_seconds": 15.967,
+      "start_frame": 3603,
+      "end_frame": 4082,
+      "duration_frames": 479,
+      "diagram_component": "JwtTokenFlow",
+      "diagram_props": {
+        "mode": "security_checklist",
+        "highlight": "security"
+      },
+      "sentences": [
+        {
+          "sentence_index": 1,
+          "text": "Because JWTs are self-contained and stateless, remember these golden rules: never store sensitive data like passwords inside the payload, always enforce short expiration times, use refresh token rotation, and transmit tokens strictly over HTTPS.",
+          "text_bn": "\u09af\u09c7\u09b9\u09c7\u09a4\u09c1 JWT \u09b8\u09ae\u09cd\u09aa\u09c2\u09b0\u09cd\u09a3 \u09b8\u09c7\u09b2\u09ab-\u0995\u09a8\u09cd\u099f\u09c7\u0987\u09a8\u09cd\u09a1, \u09a4\u09be\u0987 \u0995\u09bf\u099b\u09c1 \u09a8\u09bf\u09b0\u09be\u09aa\u09a4\u09cd\u09a4\u09be \u09a8\u09bf\u09af\u09bc\u09ae \u09ae\u09be\u09a8\u09be \u099c\u09b0\u09c1\u09b0\u09bf: \u09aa\u09c7-\u09b2\u09cb\u09a1\u09c7 \u0995\u0996\u09a8\u09cb\u0987 \u09aa\u09be\u09b8\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09a1 \u09b0\u09be\u0996\u09ac\u09c7\u09a8 \u09a8\u09be, \u09b8\u0982\u0995\u09cd\u09b7\u09bf\u09aa\u09cd\u09a4 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09c1\u09a8 \u098f\u09ac\u0982 \u09b8\u09b0\u09cd\u09ac\u09a6\u09be HTTPS \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09c1\u09a8\u0964",
+          "start": 120.096,
+          "end": 136.063,
+          "duration": 15.967,
+          "word_cues": [
+            {
+              "word": "Because",
+              "start": 120.096,
+              "end": 120.566
+            },
+            {
+              "word": "JWTs",
+              "start": 120.566,
+              "end": 121.036
+            },
+            {
+              "word": "are",
+              "start": 121.036,
+              "end": 121.506
+            },
+            {
+              "word": "self-contained",
+              "start": 121.506,
+              "end": 121.976
+            },
+            {
+              "word": "and",
+              "start": 121.976,
+              "end": 122.446
+            },
+            {
+              "word": "stateless,",
+              "start": 122.446,
+              "end": 122.916
+            },
+            {
+              "word": "remember",
+              "start": 122.916,
+              "end": 123.386
+            },
+            {
+              "word": "these",
+              "start": 123.386,
+              "end": 123.856
+            },
+            {
+              "word": "golden",
+              "start": 123.856,
+              "end": 124.326
+            },
+            {
+              "word": "rules:",
+              "start": 124.326,
+              "end": 124.796
+            },
+            {
+              "word": "never",
+              "start": 124.796,
+              "end": 125.266
+            },
+            {
+              "word": "store",
+              "start": 125.266,
+              "end": 125.736
+            },
+            {
+              "word": "sensitive",
+              "start": 125.736,
+              "end": 126.206
+            },
+            {
+              "word": "data",
+              "start": 126.206,
+              "end": 126.676
+            },
+            {
+              "word": "like",
+              "start": 126.676,
+              "end": 127.146
+            },
+            {
+              "word": "passwords",
+              "start": 127.146,
+              "end": 127.616
+            },
+            {
+              "word": "inside",
+              "start": 127.616,
+              "end": 128.086
+            },
+            {
+              "word": "the",
+              "start": 128.086,
+              "end": 128.556
+            },
+            {
+              "word": "payload,",
+              "start": 128.556,
+              "end": 129.026
+            },
+            {
+              "word": "always",
+              "start": 129.026,
+              "end": 129.496
+            },
+            {
+              "word": "enforce",
+              "start": 129.496,
+              "end": 129.966
+            },
+            {
+              "word": "short",
+              "start": 129.966,
+              "end": 130.436
+            },
+            {
+              "word": "expiration",
+              "start": 130.436,
+              "end": 130.906
+            },
+            {
+              "word": "times,",
+              "start": 130.906,
+              "end": 131.376
+            },
+            {
+              "word": "use",
+              "start": 131.376,
+              "end": 131.846
+            },
+            {
+              "word": "refresh",
+              "start": 131.846,
+              "end": 132.316
+            },
+            {
+              "word": "token",
+              "start": 132.316,
+              "end": 132.786
+            },
+            {
+              "word": "rotation,",
+              "start": 132.786,
+              "end": 133.256
+            },
+            {
+              "word": "and",
+              "start": 133.256,
+              "end": 133.726
+            },
+            {
+              "word": "transmit",
+              "start": 133.726,
+              "end": 134.196
+            },
+            {
+              "word": "tokens",
+              "start": 134.196,
+              "end": 134.666
+            },
+            {
+              "word": "strictly",
+              "start": 134.666,
+              "end": 135.136
+            },
+            {
+              "word": "over",
+              "start": 135.136,
+              "end": 135.606
+            },
+            {
+              "word": "HTTPS.",
+              "start": 135.606,
+              "end": 136.076
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

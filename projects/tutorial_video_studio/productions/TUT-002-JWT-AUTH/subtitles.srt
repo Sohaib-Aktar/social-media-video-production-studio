@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:04,983
+In traditional web architecture, authenticating users requires stateful sessions.
+
+2
+00:00:04,983 --> 00:00:18,270
+Every time a user sends a request, your application servers must query a centralized database or shared Redis cache to verify the session ID.
+
+3
+00:00:18,270 --> 00:00:23,806
+As traffic grows, this database becomes a massive scaling bottleneck.
+
+4
+00:00:23,806 --> 00:00:30,434
+JSON Web Tokens solve this problem by making authentication completely stateless.
+
+5
+00:00:30,434 --> 00:00:43,689
+A JWT is a single string composed of three distinct parts separated by dots: the Header, the Payload, and the Cryptographic Signature.
+
+6
+00:00:43,689 --> 00:00:49,272
+The Header specifies the hashing algorithm, like HMAC-SHA256.
+
+7
+00:00:49,272 --> 00:00:59,043
+The Payload contains identity claims such as the user ID, role, and expiration timestamp.
+
+8
+00:00:59,043 --> 00:01:08,116
+Both sections are simply Base64Url encoded, meaning anyone can decode and read them.
+
+9
+00:01:08,116 --> 00:01:16,582
+To guarantee that the data cannot be forged, the server creates a Cryptographic Signature.
+
+10
+00:01:16,582 --> 00:01:29,281
+It takes the encoded header, the encoded payload, and hashes them together using a secret key known only to the backend.
+
+11
+00:01:29,281 --> 00:01:34,118
+The resulting token is returned to the client.
+
+12
+00:01:34,118 --> 00:01:41,368
+On subsequent requests, the client sends the token in the Authorization header.
+
+13
+00:01:41,368 --> 00:01:48,014
+Now comes the magic: the server does not query the database.
+
+14
+00:01:48,014 --> 00:01:53,451
+It simply re-computes the signature using its secret key.
+
+15
+00:01:53,451 --> 00:02:00,096
+If the signature matches, the token is verified instantly in memory.
+
+16
+00:02:00,096 --> 00:02:16,063
+Because JWTs are self-contained and stateless, remember these golden rules: never store sensitive data like passwords inside the payload, always enforce short expiration times, use refresh token rotation, and transmit tokens strictly over HTTPS.

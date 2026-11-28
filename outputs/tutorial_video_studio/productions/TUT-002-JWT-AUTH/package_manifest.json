@@ -1,0 +1,25 @@
+{
+  "production_id": "TUT-002-JWT-AUTH",
+  "title": "How JWT Authentication Works Under the Hood",
+  "files": {
+    "video_vertical_9x16": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_2min.mp4",
+    "video_landscape_16x9": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_16x9_2min.mp4",
+    "thumbnail_16x9": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_thumbnail_16x9.jpg",
+    "thumbnail_9x16": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_thumbnail_9x16.jpg",
+    "contact_sheet_vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_contact_sheet.jpg",
+    "contact_sheet_landscape": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_contact_sheet_16x9.jpg",
+    "subtitles_en": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\subtitles.srt",
+    "subtitles_bn": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\subtitles_bn.srt",
+    "subtitles_json": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\subtitles.json",
+    "script_json": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\script.json",
+    "script_md": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\script.md",
+    "storyboard_md": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\storyboard.md",
+    "manifest_json": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\manifest.json",
+    "alignment_json": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\alignment.json",
+    "audio_sync_report": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\audio_sync_report.md",
+    "qc_report_vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\qc_report.md",
+    "qc_report_landscape": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\qc_report_16x9.md",
+    "raw_narration": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\audio\\raw",
+    "processed_narration": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\audio\\processed\\narration_master.wav"
+  }
+}

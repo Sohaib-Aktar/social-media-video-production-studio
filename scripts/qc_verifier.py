@@ -47,8 +47,8 @@ def verify_content(
     # Check 1: Dimensions
     res_pass = (media_info["width"] == expected_w and media_info["height"] == expected_h)
     
-    # Check 2: Duration
-    dur_pass = (duration_limits["min_seconds"] <= media_info["duration_seconds"] <= duration_limits["max_seconds"])
+    # Check 2: Duration (with 0.25s audio frame container packet tolerance)
+    dur_pass = (duration_limits["min_seconds"] - 0.25 <= media_info["duration_seconds"] <= duration_limits["max_seconds"] + 0.25)
     
     # Check 3: Codecs
     vcodec_pass = (media_info["video_codec"] in ["h264", "libx264"])

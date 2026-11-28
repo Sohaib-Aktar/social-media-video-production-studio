@@ -1,0 +1,127 @@
+{
+  "production_id": "TUT-003-DB-INDEXING",
+  "title": "How Database Indexing Works: B-Tree vs Hash",
+  "series": "DATABASE INTERNALS & PERFORMANCE",
+  "target_audience": "Backend Developers, Database Architects, Software Engineers",
+  "target_duration_seconds": 60,
+  "estimated_total_duration_seconds": 95.41,
+  "status": "APPROVED",
+  "created_at": "2026-11-22T13:00:46.611099",
+  "language": "en",
+  "chapters": [
+    {
+      "id": "chap_01",
+      "title": "Full Table Scan Bottleneck",
+      "summary": "Why unindexed database queries degrade performance as data grows."
+    },
+    {
+      "id": "chap_02",
+      "title": "B-Tree Index Architecture",
+      "summary": "Anatomy of a B-Tree: Root node, branch pages, and leaf record pointers."
+    },
+    {
+      "id": "chap_03",
+      "title": "Traversing the B-Tree",
+      "summary": "Logarithmic O(log N) lookup path versus linear O(N) page reads."
+    },
+    {
+      "id": "chap_04",
+      "title": "B-Tree vs Hash Index",
+      "summary": "Comparing point query performance with range scans and ordering."
+    },
+    {
+      "id": "chap_05",
+      "title": "Write Overhead & Best Practices",
+      "summary": "Index write penalty on INSERT/UPDATE and indexing strategies."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "chapter_id": "chap_01",
+      "chapter_title": "Full Table Scan Bottleneck",
+      "title": "Why Unindexed Queries Cripple Databases",
+      "description": "Explains how searching an unindexed table forces sequential page reads from disk into memory.",
+      "visual_instruction": "Display an IsometricTable representing the users table, with an active scanner sequentially checking rows 1 by 1 across disk blocks with disk I/O warning indicator.",
+      "diagram_component": "IsometricTable",
+      "diagram_props": {
+        "mode": "scan",
+        "activeRowIndex": 2
+      },
+      "narration": "When you execute a query on an unindexed table, the database must perform a full table scan. It sequentially reads every single page from disk into memory, checking each row one by one. On large tables with millions of records, this causes disk I/O saturation and unbearable latency.",
+      "narration_bn": "\u098f\u0995\u099f\u09bf \u0987\u09a8\u09a1\u09c7\u0995\u09cd\u09b8\u09ac\u09bf\u09b9\u09c0\u09a8 \u099f\u09c7\u09ac\u09bf\u09b2\u09c7 \u0995\u09cb\u09af\u09bc\u09c7\u09b0\u09bf \u099a\u09be\u09b2\u09be\u09b2\u09c7 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c\u0995\u09c7 \u09ab\u09c1\u09b2 \u099f\u09c7\u09ac\u09bf\u09b2 \u09b8\u09cd\u0995\u09cd\u09af\u09be\u09a8 \u0995\u09b0\u09a4\u09c7 \u09b9\u09af\u09bc\u0964 \u098f\u099f\u09bf \u09a1\u09bf\u09b8\u09cd\u0995 \u09a5\u09c7\u0995\u09c7 \u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09bf \u09aa\u09c7\u099c \u09ae\u09c7\u09ae\u09b0\u09bf\u09a4\u09c7 \u09aa\u09a1\u09bc\u09c7 \u098f\u0995\u099f\u09bf \u098f\u0995\u099f\u09bf \u0995\u09b0\u09c7 \u09b0\u09cb \u099a\u09c7\u0995 \u0995\u09b0\u09c7, \u09af\u09be \u09b8\u09bf\u09b8\u09cd\u099f\u09c7\u09ae\u09c7 \u099a\u09b0\u09ae \u09a1\u09bf\u09b8\u09cd\u0995 \u0986\u0987-\u0993 \u098f\u09ac\u0982 \u09b2\u09c7\u099f\u09c7\u09a8\u09cd\u09b8\u09bf \u09a4\u09c8\u09b0\u09bf \u0995\u09b0\u09c7\u0964",
+      "min_duration": 12.0,
+      "estimated_duration_seconds": 21.4
+    },
+    {
+      "scene_id": "scene_02",
+      "chapter_id": "chap_02",
+      "chapter_title": "B-Tree Index Architecture",
+      "title": "Anatomy of a Balanced Search Tree",
+      "description": "Shows the hierarchical structure of a B-Tree: Root node, branch pages, and sorted leaf pointers.",
+      "visual_instruction": "Render an animated 3D DiskPageGrid showing balanced B-Tree tiers: Root block at top, branch nodes in middle, and leaf pages pointing to data rows.",
+      "diagram_component": "DiskPageGrid",
+      "diagram_props": {
+        "gridSize": 4,
+        "activePageIndex": 5,
+        "mode": "btree_levels"
+      },
+      "narration": "To eliminate full table scans, relational databases use B-Tree indexes. A B-Tree is a self-balancing search tree consisting of a root node, intermediate branch nodes, and leaf pages. The leaf pages store sorted index keys and pointers pointing directly to the exact disk location of the row.",
+      "narration_bn": "\u09ab\u09c1\u09b2 \u099f\u09c7\u09ac\u09bf\u09b2 \u09b8\u09cd\u0995\u09cd\u09af\u09be\u09a8 \u098f\u09a1\u09bc\u09be\u09a4\u09c7 \u09b0\u09bf\u09b2\u09c7\u09b6\u09a8\u09be\u09b2 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c \u09ac\u09bf-\u099f\u09cd\u09b0\u09bf \u0987\u09a8\u09a1\u09c7\u0995\u09cd\u09b8 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09c7\u0964 \u09ac\u09bf-\u099f\u09cd\u09b0\u09bf \u098f\u0995\u099f\u09bf \u09b8\u09c7\u09b2\u09ab-\u09ac\u09cd\u09af\u09be\u09b2\u09c7\u09a8\u09cd\u09b8\u09bf\u0982 \u09b8\u09be\u09b0\u09cd\u099a \u099f\u09cd\u09b0\u09bf \u09af\u09be\u09a4\u09c7 \u09b0\u09c1\u099f \u09a8\u09cb\u09a1, \u09ac\u09cd\u09b0\u09be\u099e\u09cd\u099a \u09a8\u09cb\u09a1 \u098f\u09ac\u0982 \u09b2\u09bf\u09ab \u09aa\u09c7\u099c \u09a5\u09be\u0995\u09c7\u0964 \u09b2\u09bf\u09ab \u09aa\u09c7\u099c\u09c7 \u09b8\u09be\u099c\u09be\u09a8\u09cb \u0995\u09bf \u098f\u09ac\u0982 \u09a1\u09bf\u09b8\u09cd\u0995 \u09b2\u09cb\u0995\u09c7\u09b6\u09a8 \u09aa\u09af\u09bc\u09c7\u09a8\u09cd\u099f\u09be\u09b0 \u09a5\u09be\u0995\u09c7\u0964",
+      "min_duration": 13.0,
+      "estimated_duration_seconds": 20.97
+    },
+    {
+      "scene_id": "scene_03",
+      "chapter_id": "chap_03",
+      "chapter_title": "Traversing the B-Tree",
+      "title": "O(log N) Traversal Path to Disk Pages",
+      "description": "Demonstrates binary search traversal through nodes reaching the exact page in 3-4 I/O reads.",
+      "visual_instruction": "Animated data packet descends from root node through matching branch node directly hitting the target leaf page on DiskPageGrid.",
+      "diagram_component": "DiskPageGrid",
+      "diagram_props": {
+        "gridSize": 4,
+        "activePageIndex": 10,
+        "mode": "direct_hit"
+      },
+      "narration": "When searching for an indexed record, the engine performs binary search at the root, follows the branch pointers, and lands on the exact leaf page in just three or four disk reads. This turns an O(N) sequential scan into lightning-fast O(log N) logarithmic lookup.",
+      "narration_bn": "\u0987\u09a8\u09a1\u09c7\u0995\u09cd\u09b8 \u0995\u09b0\u09be \u09b0\u09c7\u0995\u09b0\u09cd\u09a1\u09c7 \u09b8\u09be\u09b0\u09cd\u099a \u0995\u09b0\u09be\u09b0 \u09b8\u09ae\u09af\u09bc \u0987\u099e\u09cd\u099c\u09bf\u09a8 \u09b0\u09c1\u099f\u09c7 \u09ac\u09be\u0987\u09a8\u09be\u09b0\u09bf \u09b8\u09be\u09b0\u09cd\u099a \u0995\u09b0\u09c7 \u09ac\u09cd\u09b0\u09be\u099e\u09cd\u099a \u09aa\u09af\u09bc\u09c7\u09a8\u09cd\u099f\u09be\u09b0 \u09a7\u09b0\u09c7 \u09ae\u09be\u09a4\u09cd\u09b0 \u09a4\u09bf\u09a8-\u099a\u09be\u09b0\u099f\u09bf \u09b0\u09bf\u09a1\u09c7 \u09a8\u09bf\u09b0\u09cd\u09a6\u09bf\u09b7\u09cd\u099f \u09b2\u09bf\u09ab \u09aa\u09c7\u099c\u09c7 \u09aa\u09cc\u0981\u099b\u09be\u09af\u09bc\u0964 \u09ab\u09b2\u09c7 O(N) \u09b8\u09cd\u0995\u09cd\u09af\u09be\u09a8 \u09b0\u09c2\u09aa\u09be\u09a8\u09cd\u09a4\u09b0\u09bf\u09a4 \u09b9\u09af\u09bc \u0985\u09a4\u09bf \u09a6\u09cd\u09b0\u09c1\u09a4 O(log N) \u09b2\u09c1\u0995\u09c7\u0986\u09aa\u09c7\u0964",
+      "min_duration": 12.0,
+      "estimated_duration_seconds": 19.68
+    },
+    {
+      "scene_id": "scene_04",
+      "chapter_id": "chap_04",
+      "chapter_title": "B-Tree vs Hash Index",
+      "title": "Range Scans vs Instant Point Lookups",
+      "description": "Compares Hash Index O(1) equality lookup limitations with B-Tree sorted range capabilities.",
+      "visual_instruction": "Split visual comparing Hash Index key bucket mapping with B-Tree ordered range interval highlighting BETWEEN queries.",
+      "diagram_component": "IsometricTable",
+      "diagram_props": {
+        "mode": "comparison",
+        "activeRowIndex": 1
+      },
+      "narration": "While Hash indexes offer instant O(1) point lookups for exact equality, they cannot support range queries or ordering. B-Trees keep data sorted, making them the universal choice for range queries like BETWEEN, inequalities, and ORDER BY clauses.",
+      "narration_bn": "\u09b9\u09cd\u09af\u09be\u09b6 \u0987\u09a8\u09a1\u09c7\u0995\u09cd\u09b8 \u09b9\u09c1\u09ac\u09b9\u09c1 \u09ae\u09bf\u09b2\u09c7\u09b0 \u099c\u09a8\u09cd\u09af O(1) \u09aa\u09af\u09bc\u09c7\u09a8\u09cd\u099f \u09b2\u09c1\u0995\u09c7\u0986\u09aa \u09a6\u09bf\u09b2\u09c7\u0993 \u09b0\u09c7\u099e\u09cd\u099c \u0995\u09cb\u09af\u09bc\u09c7\u09b0\u09bf \u09b8\u09ae\u09b0\u09cd\u09a5\u09a8 \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7 \u09a8\u09be\u0964 \u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u09ac\u09bf-\u099f\u09cd\u09b0\u09bf \u09a1\u09be\u099f\u09be \u09b8\u09be\u099c\u09bf\u09af\u09bc\u09c7 \u09b0\u09be\u0996\u09c7, \u09a4\u09be\u0987 BETWEEN \u0993 ORDER BY \u098f\u09b0 \u09ae\u09a4\u09cb \u09b0\u09c7\u099e\u09cd\u099c \u0995\u09cb\u09af\u09bc\u09c7\u09b0\u09bf\u09a4\u09c7 \u098f\u099f\u09bf \u0986\u09a6\u09b0\u09cd\u09b6\u0964",
+      "min_duration": 12.0,
+      "estimated_duration_seconds": 16.68
+    },
+    {
+      "scene_id": "scene_05",
+      "chapter_id": "chap_05",
+      "chapter_title": "Write Overhead & Best Practices",
+      "title": "Indexing Best Practices & Write Overhead",
+      "description": "Covers write penalties during page splits and rules for indexing high-cardinality search columns.",
+      "visual_instruction": "DatabaseCylinder pulses orange showing write penalty overhead during INSERTs, paired with best practice guidelines.",
+      "diagram_component": "DatabaseCylinder",
+      "diagram_props": {
+        "status": "write",
+        "diskCount": 3
+      },
+      "narration": "However, indexes are not free. Every INSERT, UPDATE, or DELETE requires updating the tree and may trigger costly page splits. Index columns frequently used in WHERE clauses and foreign keys, but avoid indexing high-churn or low-cardinality columns.",
+      "narration_bn": "\u09a4\u09ac\u09c7 \u0987\u09a8\u09a1\u09c7\u0995\u09cd\u09b8 \u09ac\u09bf\u09a8\u09be\u09ae\u09c2\u09b2\u09cd\u09af\u09c7 \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09af\u09bc \u09a8\u09be\u0964 \u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09bf INSERT \u09ac\u09be UPDATE-\u098f \u099f\u09cd\u09b0\u09bf \u0986\u09aa\u09a1\u09c7\u099f \u0993 \u09aa\u09c7\u099c \u09b8\u09cd\u09aa\u09cd\u09b2\u09bf\u099f \u09b9\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u0964 \u09a4\u09be\u0987 \u0998\u09a8 \u0998\u09a8 \u09ac\u09cd\u09af\u09ac\u09b9\u09c3\u09a4 WHERE \u0995\u09cd\u09b2\u099c \u0993 \u09ab\u09b0\u09c7\u09a8 \u0995\u09bf-\u09a4\u09c7 \u0987\u09a8\u09a1\u09c7\u0995\u09cd\u09b8 \u0995\u09b0\u09c1\u09a8, \u0985\u09aa\u09cd\u09b0\u09af\u09bc\u09cb\u099c\u09a8\u09c0\u09af\u09bc \u0995\u09b2\u09be\u09ae \u09aa\u09b0\u09bf\u09b9\u09be\u09b0 \u0995\u09b0\u09c1\u09a8\u0964",
+      "min_duration": 11.0,
+      "estimated_duration_seconds": 16.68
+    }
+  ]
+}

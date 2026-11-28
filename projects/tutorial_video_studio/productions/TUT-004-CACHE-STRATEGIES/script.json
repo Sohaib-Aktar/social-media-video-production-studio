@@ -1,0 +1,125 @@
+{
+  "production_id": "TUT-004-CACHE-STRATEGIES",
+  "title": "Distributed Caching Strategies: Cache-Aside vs Write-Through",
+  "series": "DISTRIBUTED SYSTEMS & PERFORMANCE",
+  "target_audience": "Cloud Architects, Backend Engineers, Distributed Systems Designers",
+  "target_duration_seconds": 60,
+  "estimated_total_duration_seconds": 78.67,
+  "status": "APPROVED",
+  "created_at": "2026-11-22T13:00:46.760382",
+  "language": "en",
+  "chapters": [
+    {
+      "id": "chap_01",
+      "title": "Database Overload Problem",
+      "summary": "Why repeated read queries saturate database connections and disk I/O."
+    },
+    {
+      "id": "chap_02",
+      "title": "Cache-Aside Pattern",
+      "summary": "Application-managed lazy caching with cache hits and misses."
+    },
+    {
+      "id": "chap_03",
+      "title": "Write-Through & Write-Back",
+      "summary": "Synchronous versus asynchronous write cache synchronization."
+    },
+    {
+      "id": "chap_04",
+      "title": "Cache Invalidation & TTL",
+      "summary": "Preventing stale data with TTL expiration and LRU memory eviction."
+    },
+    {
+      "id": "chap_05",
+      "title": "Production Caching Architecture",
+      "summary": "In-memory caching tiers delivering sub-millisecond responses at scale."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "chapter_id": "chap_01",
+      "chapter_title": "Database Overload Problem",
+      "title": "The Database Overload Problem",
+      "description": "Shows read-heavy traffic saturating the primary relational database.",
+      "visual_instruction": "ClientServerFlow shows incoming client traffic flooding the primary DatabaseCylinder triggering red warning alerts.",
+      "diagram_component": "DatabaseCylinder",
+      "diagram_props": {
+        "status": "failed",
+        "diskCount": 3
+      },
+      "narration": "In high-traffic systems, repeated read queries for the same data can easily overwhelm relational databases. Disk I/O bottlenecks and connection limits degrade response times and threaten complete system downtime.",
+      "narration_bn": "\u0989\u099a\u09cd\u099a \u099f\u09cd\u09b0\u09cd\u09af\u09be\u09ab\u09bf\u0995\u09c7\u09b0 \u09b8\u09bf\u09b8\u09cd\u099f\u09c7\u09ae\u09c7 \u09ac\u09be\u09b0\u09ac\u09be\u09b0 \u098f\u0995\u0987 \u09a1\u09c7\u099f\u09be \u0995\u09cb\u09af\u09bc\u09c7\u09b0\u09bf \u0995\u09b0\u09b2\u09c7 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c \u09b8\u09cd\u09af\u09be\u099a\u09c1\u09b0\u09c7\u099f \u09b9\u09af\u09bc\u09c7 \u09af\u09be\u09af\u09bc\u0964 \u09a1\u09bf\u09b8\u09cd\u0995 \u0986\u0987-\u0993 \u09b8\u09ae\u09b8\u09cd\u09af\u09be \u098f\u09ac\u0982 \u0995\u09be\u09a8\u09c7\u0995\u09b6\u09a8 \u09b2\u09bf\u09ae\u09bf\u099f \u09aa\u09c1\u09b0\u09cb \u09b8\u09bf\u09b8\u09cd\u099f\u09c7\u09ae\u0995\u09c7 \u09a7\u09c0\u09b0 \u0995\u09b0\u09c7 \u09a1\u09be\u0989\u09a8\u099f\u09be\u0987\u09ae\u09c7\u09b0 \u099d\u09c1\u0981\u0995\u09bf \u09a4\u09c8\u09b0\u09bf \u0995\u09b0\u09c7\u0964",
+      "min_duration": 11.0,
+      "estimated_duration_seconds": 13.25
+    },
+    {
+      "scene_id": "scene_02",
+      "chapter_id": "chap_02",
+      "chapter_title": "Cache-Aside Pattern",
+      "title": "Cache-Aside (Lazy Loading) Architecture",
+      "description": "App checks cache first: on hit returns instantly; on miss queries DB and writes to cache.",
+      "visual_instruction": "Render CacheBox in center: Client queries CacheBox, green checkmark glow on hit, or red miss path querying DatabaseCylinder.",
+      "diagram_component": "CacheBox",
+      "diagram_props": {
+        "status": "hit",
+        "width": 120
+      },
+      "narration": "The most popular strategy is Cache-Aside. The application first checks an in-memory cache like Redis. On a cache hit, data returns in sub-milliseconds. On a cache miss, the application reads from the database, writes the data to the cache, and returns it to the user.",
+      "narration_bn": "\u09b8\u09ac\u099a\u09c7\u09af\u09bc\u09c7 \u099c\u09a8\u09aa\u09cd\u09b0\u09bf\u09af\u09bc \u0995\u09cc\u09b6\u09b2 \u09b9\u09b2\u09cb \u0995\u09cd\u09af\u09be\u09b6-\u0985\u09cd\u09af\u09be\u09b8\u09be\u0987\u09a1\u0964 \u0985\u09cd\u09af\u09be\u09aa\u09cd\u09b2\u09bf\u0995\u09c7\u09b6\u09a8 \u09aa\u09cd\u09b0\u09a5\u09ae\u09c7 \u09b0\u09c7\u09a1\u09bf\u09b8\u09c7\u09b0 \u09ae\u09a4\u09cb \u0987\u09a8-\u09ae\u09c7\u09ae\u09b0\u09bf \u0995\u09cd\u09af\u09be\u09b6 \u099a\u09c7\u0995 \u0995\u09b0\u09c7\u0964 \u0995\u09cd\u09af\u09be\u09b6 \u09b9\u09bf\u099f \u09b9\u09b2\u09c7 \u09ae\u09bf\u09b2\u09bf-\u09b8\u09c7\u0995\u09c7\u09a8\u09cd\u09a1\u09c7 \u0989\u09a4\u09cd\u09a4\u09b0 \u09ab\u09c7\u09b0\u09c7; \u09ae\u09bf\u09b8 \u09b9\u09b2\u09c7 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c \u09a5\u09c7\u0995\u09c7 \u09aa\u09a1\u09bc\u09c7 \u0995\u09cd\u09af\u09be\u09b6\u09c7 \u09b8\u0982\u09b0\u0995\u09cd\u09b7\u09a3 \u0995\u09b0\u09c7\u0964",
+      "min_duration": 14.0,
+      "estimated_duration_seconds": 20.11
+    },
+    {
+      "scene_id": "scene_03",
+      "chapter_id": "chap_03",
+      "chapter_title": "Write-Through & Write-Back",
+      "title": "Write-Through vs Write-Back Strategies",
+      "description": "Explains synchronous dual write versus asynchronous delayed write-back to persistent storage.",
+      "visual_instruction": "ClientServerFlow renders write stream passing through CacheBox to DatabaseCylinder with synchronized pulse lines.",
+      "diagram_component": "ClientServerFlow",
+      "diagram_props": {
+        "mode": "write",
+        "activeRoute": "write_through"
+      },
+      "narration": "For write operations, Write-Through updates both the cache and the database synchronously, ensuring immediate consistency. In contrast, Write-Back writes only to the cache first and asynchronously syncs to the database in batches, maximizing write performance.",
+      "narration_bn": "\u09b0\u09be\u0987\u099f \u0985\u09aa\u09be\u09b0\u09c7\u09b6\u09a8\u09c7 \u09b0\u09be\u0987\u099f-\u09a5\u09cd\u09b0\u09c1 \u0995\u09cc\u09b6\u09b2 \u098f\u0995\u0987 \u09b8\u09be\u09a5\u09c7 \u0995\u09cd\u09af\u09be\u09b6 \u0993 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c\u09c7 \u09a1\u09be\u099f\u09be \u09b2\u09c7\u0996\u09c7 \u09a4\u09be\u09ce\u0995\u09cd\u09b7\u09a3\u09bf\u0995 \u09a7\u09be\u09b0\u09be\u09ac\u09be\u09b9\u09bf\u0995\u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09c7\u0964 \u0986\u09b0 \u09b0\u09be\u0987\u099f-\u09ac\u09cd\u09af\u09be\u0995 \u09aa\u09cd\u09b0\u09a5\u09ae\u09c7 \u0995\u09c7\u09ac\u09b2 \u0995\u09cd\u09af\u09be\u09b6\u09c7 \u09b2\u09bf\u0996\u09c7 \u09aa\u09b0\u09c7 \u09ac\u09cd\u09af\u09be\u099a \u0986\u0995\u09be\u09b0\u09c7 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c\u09c7 \u09aa\u09be\u09a0\u09be\u09af\u09bc\u0964",
+      "min_duration": 14.0,
+      "estimated_duration_seconds": 15.82
+    },
+    {
+      "scene_id": "scene_04",
+      "chapter_id": "chap_04",
+      "chapter_title": "Cache Invalidation & TTL",
+      "title": "Cache Invalidation & TTL Eviction",
+      "description": "Shows handling stale data with Time-To-Live timeouts and LRU eviction policies.",
+      "visual_instruction": "CacheBox displays ticking TTL timer bar and LRU queue evicting expired cache blocks.",
+      "diagram_component": "CacheBox",
+      "diagram_props": {
+        "status": "miss",
+        "width": 120
+      },
+      "narration": "Cache invalidation remains one of the hardest problems in computer science. Always configure Time-To-Live expiration headers and Least-Recently-Used eviction policies to guarantee stale data is cleaned up and memory never exhausts.",
+      "narration_bn": "\u0995\u09cd\u09af\u09be\u09b6 \u0987\u09a8\u09ad\u09cd\u09af\u09be\u09b2\u09bf\u09a1\u09c7\u09b6\u09a8 \u0995\u09ae\u09cd\u09aa\u09bf\u0989\u099f\u09be\u09b0 \u09b8\u09be\u09af\u09bc\u09c7\u09a8\u09cd\u09b8\u09c7\u09b0 \u09b8\u09ac\u099a\u09c7\u09af\u09bc\u09c7 \u099c\u099f\u09bf\u09b2 \u09ac\u09bf\u09b7\u09af\u09bc\u0997\u09c1\u09b2\u09cb\u09b0 \u098f\u0995\u099f\u09bf\u0964 \u09ac\u09be\u09b8\u09bf \u09a1\u09be\u099f\u09be \u09a6\u09c2\u09b0 \u0995\u09b0\u09a4\u09c7 \u098f\u09ac\u0982 \u09ae\u09c7\u09ae\u09b0\u09bf \u09aa\u09c2\u09b0\u09cd\u09a3 \u09b9\u0993\u09af\u09bc\u09be \u09b0\u09cb\u09a7 \u0995\u09b0\u09a4\u09c7 \u09b8\u09b0\u09cd\u09ac\u09a6\u09be TTL \u098f\u0995\u09cd\u09b8\u09aa\u09be\u09af\u09bc\u09be\u09b0\u09c7\u09b6\u09a8 \u098f\u09ac\u0982 LRU \u09aa\u09b2\u09bf\u09b8\u09bf \u0995\u09a8\u09ab\u09bf\u0997\u09be\u09b0 \u0995\u09b0\u09c1\u09a8\u0964",
+      "min_duration": 12.0,
+      "estimated_duration_seconds": 14.1
+    },
+    {
+      "scene_id": "scene_05",
+      "chapter_id": "chap_05",
+      "chapter_title": "Production Caching Architecture",
+      "title": "Production Distributed Caching Summary",
+      "description": "Summarizes the speedup and durability achieved by shielding databases with a distributed cache.",
+      "visual_instruction": "ClientServerFlow renders complete architecture: App clients -> Redis Cluster -> Database with lightning badges and zero DB bottleneck.",
+      "diagram_component": "ClientServerFlow",
+      "diagram_props": {
+        "mode": "cached_read",
+        "activeRoute": "redis_cluster"
+      },
+      "narration": "By pairing an in-memory caching tier with robust invalidation strategies, your backend can effortlessly handle millions of requests per second while keeping database load near zero. Design smart, cache wisely, and keep latency low.",
+      "narration_bn": "\u0987\u09a8-\u09ae\u09c7\u09ae\u09b0\u09bf \u0995\u09cd\u09af\u09be\u09b6\u09bf\u0982 \u099f\u09bf\u09af\u09bc\u09be\u09b0\u09c7\u09b0 \u09b8\u09be\u09a5\u09c7 \u09a8\u09bf\u09b0\u09cd\u09ad\u09b0\u09af\u09cb\u0997\u09cd\u09af \u0987\u09a8\u09ad\u09cd\u09af\u09be\u09b2\u09bf\u09a1\u09c7\u09b6\u09a8 \u09af\u09c1\u0995\u09cd\u09a4 \u0995\u09b0\u09c7 \u0986\u09aa\u09a8\u09be\u09b0 \u09ac\u09cd\u09af\u09be\u0995\u098f\u09a8\u09cd\u09a1 \u09a1\u09be\u099f\u09be\u09ac\u09c7\u099c\u09c7\u09b0 \u0993\u09aa\u09b0 \u099a\u09be\u09aa \u09a8\u09be \u09ab\u09c7\u09b2\u09c7 \u09aa\u09cd\u09b0\u09a4\u09bf \u09b8\u09c7\u0995\u09c7\u09a8\u09cd\u09a1\u09c7 \u09b2\u09be\u0996 \u09b2\u09be\u0996 \u09b0\u09bf\u0995\u09cb\u09af\u09bc\u09c7\u09b8\u09cd\u099f \u09b8\u09be\u09ae\u09b2\u09be\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u0964",
+      "min_duration": 11.0,
+      "estimated_duration_seconds": 15.39
+    }
+  ]
+}

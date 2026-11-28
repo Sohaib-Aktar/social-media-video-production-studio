@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:09,644
+When you execute a query on an unindexed table, the database must perform a full table scan.
+
+2
+00:00:09,644 --> 00:00:18,720
+It sequentially reads every single page from disk into memory, checking each row one by one.
+
+3
+00:00:18,720 --> 00:00:27,229
+On large tables with millions of records, this causes disk I/O saturation and unbearable latency.
+
+4
+00:00:27,229 --> 00:00:32,659
+To eliminate full table scans, relational databases use B-Tree indexes.
+
+5
+00:00:32,659 --> 00:00:42,432
+A B-Tree is a self-balancing search tree consisting of a root node, intermediate branch nodes, and leaf pages.
+
+6
+00:00:42,432 --> 00:00:52,748
+The leaf pages store sorted index keys and pointers pointing directly to the exact disk location of the row.
+
+7
+00:00:52,748 --> 00:01:10,430
+When searching for an indexed record, the engine performs binary search at the root, follows the branch pointers, and lands on the exact leaf page in just three or four disk reads.
+
+8
+00:01:10,430 --> 00:01:17,061
+This turns an O(N) sequential scan into lightning-fast O(log N) logarithmic lookup.
+
+9
+00:01:17,061 --> 00:01:27,468
+While Hash indexes offer instant O(1) point lookups for exact equality, they cannot support range queries or ordering.
+
+10
+00:01:27,468 --> 00:01:38,453
+B-Trees keep data sorted, making them the universal choice for range queries like BETWEEN, inequalities, and ORDER BY clauses.
+
+11
+00:01:38,453 --> 00:01:41,027
+However, indexes are not free.
+
+12
+00:01:41,027 --> 00:01:48,748
+Every INSERT, UPDATE, or DELETE requires updating the tree and may trigger costly page splits.
+
+13
+00:01:48,748 --> 00:01:57,498
+Index columns frequently used in WHERE clauses and foreign keys, but avoid indexing high-churn or low-cardinality columns.

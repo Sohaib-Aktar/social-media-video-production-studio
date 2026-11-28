@@ -1,0 +1,150 @@
+{
+  "status": "IMPORTED",
+  "raw_file": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\audio\\raw\\uploaded_synthesized_master_narration.wav",
+  "processed_file": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\audio\\processed\\narration_master.wav",
+  "raw_metadata": {
+    "filepath": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\audio\\raw\\uploaded_synthesized_master_narration.wav",
+    "filename": "uploaded_synthesized_master_narration.wav",
+    "duration_seconds": 102.207,
+    "sample_rate": 22050,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "bitrate": 352806,
+    "file_size_bytes": 4507426,
+    "format": "wav"
+  },
+  "processed_metadata": {
+    "filepath": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\audio\\processed\\narration_master.wav",
+    "filename": "narration_master.wav",
+    "duration_seconds": 102.207,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "pcm_s16le",
+    "bitrate": 1536006,
+    "file_size_bytes": 19623906,
+    "format": "wav"
+  },
+  "silence_intervals_count": 24,
+  "silence_intervals": [
+    {
+      "start": 1.577,
+      "end": 2.087,
+      "duration": 0.51
+    },
+    {
+      "start": 6.984,
+      "end": 7.994,
+      "duration": 1.01
+    },
+    {
+      "start": 14.136,
+      "end": 18.644,
+      "duration": 4.509
+    },
+    {
+      "start": 21.328,
+      "end": 22.343,
+      "duration": 1.016
+    },
+    {
+      "start": 25.839,
+      "end": 26.839,
+      "duration": 1.0
+    },
+    {
+      "start": 27.705,
+      "end": 28.254,
+      "duration": 0.549
+    },
+    {
+      "start": 30.404,
+      "end": 31.406,
+      "duration": 1.002
+    },
+    {
+      "start": 32.35,
+      "end": 32.86,
+      "duration": 0.511
+    },
+    {
+      "start": 35.087,
+      "end": 35.58,
+      "duration": 0.493
+    },
+    {
+      "start": 37.125,
+      "end": 37.607,
+      "duration": 0.481
+    },
+    {
+      "start": 39.062,
+      "end": 43.562,
+      "duration": 4.501
+    },
+    {
+      "start": 44.839,
+      "end": 45.337,
+      "duration": 0.498
+    },
+    {
+      "start": 48.844,
+      "end": 49.329,
+      "duration": 0.485
+    },
+    {
+      "start": 51.291,
+      "end": 52.291,
+      "duration": 1.0
+    },
+    {
+      "start": 53.308,
+      "end": 53.796,
+      "duration": 0.488
+    },
+    {
+      "start": 59.132,
+      "end": 59.629,
+      "duration": 0.497
+    },
+    {
+      "start": 61.521,
+      "end": 65.994,
+      "duration": 4.473
+    },
+    {
+      "start": 70.481,
+      "end": 71.474,
+      "duration": 0.993
+    },
+    {
+      "start": 80.61,
+      "end": 85.104,
+      "duration": 4.494
+    },
+    {
+      "start": 89.512,
+      "end": 90.029,
+      "duration": 0.517
+    },
+    {
+      "start": 96.226,
+      "end": 97.229,
+      "duration": 1.003
+    },
+    {
+      "start": 98.111,
+      "end": 98.66,
+      "duration": 0.548
+    },
+    {
+      "start": 99.584,
+      "end": 100.07,
+      "duration": 0.486
+    },
+    {
+      "start": 101.348,
+      "end": 102.207,
+      "duration": 0.86
+    }
+  ]
+}

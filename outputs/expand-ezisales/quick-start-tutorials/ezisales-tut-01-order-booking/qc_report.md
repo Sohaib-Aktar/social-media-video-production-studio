@@ -4,7 +4,7 @@
 **Project:** `expand-ezisales`  
 **Preset Evaluated:** `youtube_tutorial`  
 **File:** `software_tutorial_vertical.mp4` (1.35 MB)  
-**Date:** 2026-11-18 12:22:38  
+**Date:** 2026-11-22 13:18:07  
 
 ## 1. Automated Verification Checks
 

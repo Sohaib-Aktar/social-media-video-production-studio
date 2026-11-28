@@ -1,0 +1,61 @@
+{
+  "project_id": "tutorial_video_studio",
+  "project_name": "AI-Powered Tutorial Video Production Studio",
+  "project_type": "technical_tutorial_animation",
+  "version": "1.0.0",
+  "created_at": "2026-11-22",
+  "status": "active_development",
+
+  "production_workflow": {
+    "engine_animation": "Remotion (TypeScript / React SVG Engine)",
+    "engine_transcode": "FFmpeg (H.264 / AAC / libx264)",
+    "engine_qc": "Automated Studio QC Verifier",
+    "scene_manifest_version": "1.0.0",
+    "google_flow_integration": "OPTIONAL_CINEMATIC_ONLY",
+    "duration_control": "DATA_DRIVEN_BY_MANIFEST_AND_NARRATION"
+  },
+
+  "visual_design": {
+    "theme": "technical_dark_mode",
+    "primary_background": "#080D1A",
+    "surface_color": "#0E1726",
+    "card_background": "#131F37",
+    "accent_primary": "#00F2FE",
+    "accent_secondary": "#FF6B35",
+    "accent_success": "#10B981",
+    "accent_danger": "#EF4444",
+    "typography": {
+      "headings": "'Plus Jakarta Sans', 'Inter', system-ui, sans-serif",
+      "monospace": "'JetBrains Mono', 'Fira Code', monospace",
+      "bengali_unicode": "'Noto Sans Bengali', 'Hind Siliguri', sans-serif"
+    }
+  },
+
+  "deliverable_standards": {
+    "supported_aspect_ratios": ["9:16", "16:9", "1:1"],
+    "resolutions": {
+      "9:16": { "width": 1080, "height": 1920 },
+      "16:9": { "width": 1920, "height": 1080 },
+      "1:1": { "width": 1080, "height": 1080 }
+    },
+    "supported_durations_seconds": [60, 120, 300, 600, 1200],
+    "fps": 30,
+    "video_codec": "H.264 (High Profile, Level 4.1, CRF 18)",
+    "audio_codec": "AAC-LC stereo",
+    "audio_sample_rate": 48000,
+    "audio_bitrate_kbps": 192,
+    "loudness_target_lufs": -16.0,
+    "loudness_range_lu": 8.0,
+    "max_true_peak_dbtp": -1.5
+  },
+
+  "directories": {
+    "knowledge": "projects/tutorial_video_studio/knowledge/",
+    "templates": "projects/tutorial_video_studio/templates/",
+    "productions": "projects/tutorial_video_studio/productions/",
+    "docs": "projects/tutorial_video_studio/docs/",
+    "exports": "outputs/tutorial_video_studio/exports/",
+    "source_assets": "source_assets/tutorial_video_studio/",
+    "remotion_components": "my-video/src/tutorial/"
+  }
+}

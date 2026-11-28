@@ -1,0 +1,102 @@
+{
+  "manifest_version": "1.0.0",
+  "tutorial_id": "TUT-001-SYSTEM-DESIGN",
+  "title": "High-Availability Data Tier & Storage Internals",
+  "series_tag": "SYSTEM DESIGN • EPISODE 1",
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "total_duration_frames": 1800,
+  "canvas": {
+    "width": 1080,
+    "height": 1920
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "1. Architecture",
+      "start_frame": 0,
+      "duration_frames": 450
+    },
+    {
+      "id": "ch2",
+      "title": "2. SQL Tables",
+      "start_frame": 450,
+      "duration_frames": 450
+    },
+    {
+      "id": "ch3",
+      "title": "3. Disk Engine",
+      "start_frame": 900,
+      "duration_frames": 450
+    },
+    {
+      "id": "ch4",
+      "title": "4. Replication",
+      "start_frame": 1350,
+      "duration_frames": 450
+    }
+  ],
+  "audio": {
+    "bgm_src": "bgm_bored_lets_play.m4a",
+    "bgm_volume": 0.14,
+    "vo_volume": 1.0
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "chapter_id": "ch1",
+      "start_frame": 0,
+      "duration_frames": 450,
+      "header": {
+        "series_tag": "SYSTEM DESIGN • EPISODE 1",
+        "title": "Tier-1 Architecture & Client Flow",
+        "accent_keyword": "Architecture",
+        "accent_color": "#00F2FE"
+      },
+      "diagram_type": "client_server_flow",
+      "narration_text": "In a distributed system, client requests arrive at the load balancer, which distributes traffic across stateless API servers before querying cache and the primary database."
+    },
+    {
+      "scene_id": "scene_02",
+      "chapter_id": "ch2",
+      "start_frame": 450,
+      "duration_frames": 450,
+      "header": {
+        "series_tag": "PART 2 • STORAGE INTERNALS",
+        "title": "Tables, Keys & Query Paths",
+        "accent_keyword": "Query Paths",
+        "accent_color": "#FF6B35"
+      },
+      "diagram_type": "database_tables",
+      "narration_text": "Relational databases structure records into typed tables, using primary and foreign keys to enforce ACID relational integrity across queries."
+    },
+    {
+      "scene_id": "scene_03",
+      "chapter_id": "ch3",
+      "start_frame": 900,
+      "duration_frames": 450,
+      "header": {
+        "series_tag": "PART 3 • DISK STORAGE ENGINE",
+        "title": "B-Tree In-Place Mutation Penalty",
+        "accent_keyword": "Mutation",
+        "accent_color": "#FF6B35"
+      },
+      "diagram_type": "btree_disk_pages",
+      "narration_text": "Traditional B-Trees mutate disk pages in place, causing random I/O bottlenecks. Sequential write-ahead logging solves this by appending updates sequentially."
+    },
+    {
+      "scene_id": "scene_04",
+      "chapter_id": "ch4",
+      "start_frame": 1350,
+      "duration_frames": 450,
+      "header": {
+        "series_tag": "PART 4 • DISTRIBUTED SYSTEMS",
+        "title": "Leader-Follower Replication & Failover",
+        "accent_keyword": "Failover",
+        "accent_color": "#FF6B35"
+      },
+      "diagram_type": "replication_flow",
+      "narration_text": "To scale read throughput and ensure high availability, write operations are committed to the primary leader and asynchronously replicated to follower replicas."
+    }
+  ]
+}

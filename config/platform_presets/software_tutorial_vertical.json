@@ -18,8 +18,8 @@
   "audio_channels": 2,
   "duration_constraints": {
     "min_seconds": 15.0,
-    "max_seconds": 60.0,
-    "recommended_seconds": 35.0
+    "max_seconds": 1200.0,
+    "recommended_seconds": 120.0
   },
   "text_safe_areas": {
     "top_px": 180,

@@ -1,0 +1,128 @@
+{
+  "batch_id": "BATCH_20261122_130704",
+  "jobs": {
+    "TUT-002-JWT-AUTH": {
+      "production_id": "TUT-002-JWT-AUTH",
+      "title": "How JWT Authentication Works Under the Hood",
+      "series": "SYSTEM DESIGN & BACKEND ARCHITECTURE",
+      "target_duration": 136,
+      "comp_vertical": "JwtAuthTutorialVertical",
+      "comp_horizontal": "JwtAuthTutorialHorizontal",
+      "v_filename": "jwt_authentication_tutorial_2min.mp4",
+      "h_filename": "jwt_authentication_tutorial_16x9_2min.mp4",
+      "prefix": "jwt",
+      "status": "COMPLETED",
+      "stages": {
+        "script": "COMPLETED",
+        "audio": "COMPLETED",
+        "alignment": "COMPLETED",
+        "manifest": "COMPLETED",
+        "render_vertical": "COMPLETED",
+        "render_horizontal": "COMPLETED",
+        "thumbnails": "COMPLETED",
+        "contact_sheets": "COMPLETED",
+        "qc": "COMPLETED",
+        "packaging": "COMPLETED"
+      },
+      "outputs": {
+        "render_vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_2min.mp4",
+        "render_horizontal": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_authentication_tutorial_16x9_2min.mp4",
+        "thumbnails": {
+          "16x9": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_thumbnail_16x9.jpg",
+          "9x16": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_thumbnail_9x16.jpg"
+        },
+        "contact_sheets": {
+          "vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_contact_sheet.jpg",
+          "landscape": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\jwt_contact_sheet_16x9.jpg"
+        },
+        "qc": {
+          "vertical_qc": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\qc_report.md",
+          "landscape_qc": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\qc_report_16x9.md"
+        },
+        "packaging": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-002-JWT-AUTH\\package_manifest.json"
+      }
+    },
+    "TUT-003-DB-INDEXING": {
+      "production_id": "TUT-003-DB-INDEXING",
+      "title": "How Database Indexing Works: B-Tree vs Hash",
+      "series": "DATABASE INTERNALS & PERFORMANCE",
+      "target_duration": 117,
+      "comp_vertical": "DbIndexingTutorialVertical",
+      "comp_horizontal": "DbIndexingTutorialHorizontal",
+      "v_filename": "tut_003_db_indexing_vertical.mp4",
+      "h_filename": "tut_003_db_indexing_16x9.mp4",
+      "prefix": "tut_003_db_indexing",
+      "status": "COMPLETED",
+      "stages": {
+        "script": "COMPLETED",
+        "audio": "COMPLETED",
+        "alignment": "COMPLETED",
+        "manifest": "COMPLETED",
+        "render_vertical": "COMPLETED",
+        "render_horizontal": "COMPLETED",
+        "thumbnails": "COMPLETED",
+        "contact_sheets": "COMPLETED",
+        "qc": "COMPLETED",
+        "packaging": "COMPLETED"
+      },
+      "outputs": {
+        "render_vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\tut_003_db_indexing_vertical.mp4",
+        "render_horizontal": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\tut_003_db_indexing_16x9.mp4",
+        "thumbnails": {
+          "16x9": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\tut_003_db_indexing_thumbnail_16x9.jpg",
+          "9x16": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\tut_003_db_indexing_thumbnail_9x16.jpg"
+        },
+        "contact_sheets": {
+          "vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\tut_003_db_indexing_contact_sheet.jpg",
+          "landscape": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\tut_003_db_indexing_contact_sheet_16x9.jpg"
+        },
+        "qc": {
+          "vertical_qc": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\qc_report.md",
+          "landscape_qc": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\qc_report_16x9.md"
+        },
+        "packaging": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\package_manifest.json"
+      }
+    },
+    "TUT-004-CACHE-STRATEGIES": {
+      "production_id": "TUT-004-CACHE-STRATEGIES",
+      "title": "Distributed Caching Strategies: Cache-Aside vs Write-Through",
+      "series": "DISTRIBUTED SYSTEMS & PERFORMANCE",
+      "target_duration": 102,
+      "comp_vertical": "CacheStrategiesTutorialVertical",
+      "comp_horizontal": "CacheStrategiesTutorialHorizontal",
+      "v_filename": "tut_004_cache_strategies_vertical.mp4",
+      "h_filename": "tut_004_cache_strategies_16x9.mp4",
+      "prefix": "tut_004_cache_strategies",
+      "status": "COMPLETED",
+      "stages": {
+        "script": "COMPLETED",
+        "audio": "COMPLETED",
+        "alignment": "COMPLETED",
+        "manifest": "COMPLETED",
+        "render_vertical": "COMPLETED",
+        "render_horizontal": "COMPLETED",
+        "thumbnails": "COMPLETED",
+        "contact_sheets": "COMPLETED",
+        "qc": "COMPLETED",
+        "packaging": "COMPLETED"
+      },
+      "outputs": {
+        "render_vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\tut_004_cache_strategies_vertical.mp4",
+        "render_horizontal": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\tut_004_cache_strategies_16x9.mp4",
+        "thumbnails": {
+          "16x9": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\tut_004_cache_strategies_thumbnail_16x9.jpg",
+          "9x16": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\tut_004_cache_strategies_thumbnail_9x16.jpg"
+        },
+        "contact_sheets": {
+          "vertical": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\tut_004_cache_strategies_contact_sheet.jpg",
+          "landscape": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\tut_004_cache_strategies_contact_sheet_16x9.jpg"
+        },
+        "qc": {
+          "vertical_qc": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\qc_report.md",
+          "landscape_qc": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\qc_report_16x9.md"
+        },
+        "packaging": "C:\\Users\\Dell\\Downloads\\video gen\\outputs\\tutorial_video_studio\\productions\\TUT-004-CACHE-STRATEGIES\\package_manifest.json"
+      }
+    }
+  }
+}

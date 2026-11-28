@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:08,478
+In high-traffic systems, repeated read queries for the same data can easily overwhelm relational databases.
+
+2
+00:00:08,478 --> 00:00:16,390
+Disk I/O bottlenecks and connection limits degrade response times and threaten complete system downtime.
+
+3
+00:00:16,390 --> 00:00:19,713
+The most popular strategy is Cache-Aside.
+
+4
+00:00:19,713 --> 00:00:24,697
+The application first checks an in-memory cache like Redis.
+
+5
+00:00:24,697 --> 00:00:29,128
+On a cache hit, data returns in sub-milliseconds.
+
+6
+00:00:29,128 --> 00:00:41,312
+On a cache miss, the application reads from the database, writes the data to the cache, and returns it to the user.
+
+7
+00:00:41,312 --> 00:00:50,932
+For write operations, Write-Through updates both the cache and the database synchronously, ensuring immediate consistency.
+
+8
+00:00:50,932 --> 00:01:03,758
+In contrast, Write-Back writes only to the cache first and asynchronously syncs to the database in batches, maximizing write performance.
+
+9
+00:01:03,758 --> 00:01:10,535
+Cache invalidation remains one of the hardest problems in computer science.
+
+10
+00:01:10,535 --> 00:01:22,857
+Always configure Time-To-Live expiration headers and Least-Recently-Used eviction policies to guarantee stale data is cleaned up and memory never exhausts.
+
+11
+00:01:22,857 --> 00:01:37,654
+By pairing an in-memory caching tier with robust invalidation strategies, your backend can effortlessly handle millions of requests per second while keeping database load near zero.
+
+12
+00:01:37,654 --> 00:01:42,207
+Design smart, cache wisely, and keep latency low.

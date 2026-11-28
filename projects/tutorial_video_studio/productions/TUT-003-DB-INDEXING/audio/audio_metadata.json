@@ -1,0 +1,210 @@
+{
+  "status": "IMPORTED",
+  "raw_file": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\audio\\raw\\uploaded_synthesized_master_narration.wav",
+  "processed_file": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\audio\\processed\\narration_master.wav",
+  "raw_metadata": {
+    "filepath": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\audio\\raw\\uploaded_synthesized_master_narration.wav",
+    "filename": "uploaded_synthesized_master_narration.wav",
+    "duration_seconds": 117.498,
+    "sample_rate": 22050,
+    "channels": 1,
+    "codec": "pcm_s16le",
+    "bitrate": 352805,
+    "file_size_bytes": 5181732,
+    "format": "wav"
+  },
+  "processed_metadata": {
+    "filepath": "C:\\Users\\Dell\\Downloads\\video gen\\projects\\tutorial_video_studio\\productions\\TUT-003-DB-INDEXING\\audio\\processed\\narration_master.wav",
+    "filename": "narration_master.wav",
+    "duration_seconds": 117.498,
+    "sample_rate": 48000,
+    "channels": 2,
+    "codec": "pcm_s16le",
+    "bitrate": 1536005,
+    "file_size_bytes": 22559662,
+    "format": "wav"
+  },
+  "silence_intervals_count": 36,
+  "silence_intervals": [
+    {
+      "start": 3.033,
+      "end": 3.525,
+      "duration": 0.492
+    },
+    {
+      "start": 6.187,
+      "end": 7.212,
+      "duration": 1.025
+    },
+    {
+      "start": 10.854,
+      "end": 11.343,
+      "duration": 0.49
+    },
+    {
+      "start": 13.043,
+      "end": 14.066,
+      "duration": 1.023
+    },
+    {
+      "start": 16.451,
+      "end": 16.954,
+      "duration": 0.503
+    },
+    {
+      "start": 20.543,
+      "end": 25.029,
+      "duration": 4.486
+    },
+    {
+      "start": 26.981,
+      "end": 27.476,
+      "duration": 0.495
+    },
+    {
+      "start": 30.288,
+      "end": 31.284,
+      "duration": 0.996
+    },
+    {
+      "start": 35.15,
+      "end": 35.648,
+      "duration": 0.498
+    },
+    {
+      "start": 37.189,
+      "end": 37.683,
+      "duration": 0.494
+    },
+    {
+      "start": 38.712,
+      "end": 39.716,
+      "duration": 1.004
+    },
+    {
+      "start": 46.009,
+      "end": 50.496,
+      "duration": 4.487
+    },
+    {
+      "start": 52.504,
+      "end": 52.993,
+      "duration": 0.489
+    },
+    {
+      "start": 55.46,
+      "end": 56.0,
+      "duration": 0.539
+    },
+    {
+      "start": 57.504,
+      "end": 58.003,
+      "duration": 0.5
+    },
+    {
+      "start": 61.867,
+      "end": 62.876,
+      "duration": 1.01
+    },
+    {
+      "start": 63.818,
+      "end": 64.276,
+      "duration": 0.458
+    },
+    {
+      "start": 64.548,
+      "end": 65.05,
+      "duration": 0.502
+    },
+    {
+      "start": 67.427,
+      "end": 67.887,
+      "duration": 0.46
+    },
+    {
+      "start": 68.466,
+      "end": 68.956,
+      "duration": 0.491
+    },
+    {
+      "start": 70.147,
+      "end": 74.652,
+      "duration": 4.505
+    },
+    {
+      "start": 76.829,
+      "end": 77.292,
+      "duration": 0.464
+    },
+    {
+      "start": 77.645,
+      "end": 78.167,
+      "duration": 0.521
+    },
+    {
+      "start": 80.247,
+      "end": 80.732,
+      "duration": 0.485
+    },
+    {
+      "start": 83.28,
+      "end": 84.315,
+      "duration": 1.035
+    },
+    {
+      "start": 85.945,
+      "end": 86.427,
+      "duration": 0.481
+    },
+    {
+      "start": 90.003,
+      "end": 90.476,
+      "duration": 0.473
+    },
+    {
+      "start": 91.355,
+      "end": 91.85,
+      "duration": 0.496
+    },
+    {
+      "start": 93.183,
+      "end": 97.686,
+      "duration": 4.503
+    },
+    {
+      "start": 98.219,
+      "end": 98.688,
+      "duration": 0.469
+    },
+    {
+      "start": 100.064,
+      "end": 101.061,
+      "duration": 0.998
+    },
+    {
+      "start": 101.877,
+      "end": 102.416,
+      "duration": 0.539
+    },
+    {
+      "start": 102.906,
+      "end": 103.423,
+      "duration": 0.516
+    },
+    {
+      "start": 107.85,
+      "end": 108.831,
+      "duration": 0.981
+    },
+    {
+      "start": 112.708,
+      "end": 113.241,
+      "duration": 0.533
+    },
+    {
+      "start": 116.619,
+      "end": 117.498,
+      "duration": 0.879
+    }
+  ]
+}
