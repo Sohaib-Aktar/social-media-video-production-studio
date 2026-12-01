@@ -1,7 +1,28 @@
-node_modules
-dist
-.DS_Store
-.env
+# =============================================================================
+# REMOTION ENGINE (my-video/) — PROJECT .gitignore
+# =============================================================================
 
-# Ignore the output video from Git but not videos you import into src/.
-out
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+out/
+.remotion/
+
+# Temporary CLI frame renders
+out-*.png
+test-*.png
+
+# Environment & OS
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Reproducible Narration Audio Staged for Remotion Bundling
+# (Master sources reside in projects/tutorial_video_studio/productions/)
+public/*_narration.wav
+
+# Reproducible Extracted GIF Frame Sequences
+public/sana/follow_us_frames/

@@ -1,0 +1,35 @@
+# =============================================================================
+# STUDIO DELIVERABLES & OUTPUTS (outputs/) — .gitignore
+# =============================================================================
+# Ignores heavy rendered video/audio binaries and intermediate frame dumps
+# while explicitly preserving production manifests, QC reports, publishing
+# packages, briefs, approval records, and caption files.
+# =============================================================================
+
+# 1. Heavy Rendered Video & Audio Binaries (Archive Externally / Git LFS)
+**/*.mp4
+**/*.mov
+**/*.mkv
+**/*.avi
+**/*.wav
+**/*.mp3
+**/*.aac
+
+# 2. Intermediate Frame Sequences, Contact Sheet Grids & Preview Renders
+**/contact_sheet/**
+**/inspection_frames/**
+**/temp_frames/**
+**/intermediate/**
+**/previews/**
+**/artifacts/**
+**/logs/**
+**/export_logs/**
+**/*_contact_sheet*.jpg
+**/*_contact_sheet*.png
+
+# 3. Explicit Negation Rules — Preserve Essential Deliverable Records & Metadata
+!**/*.json
+!**/*.md
+!**/*.txt
+!**/*.srt
+!**/*.vtt

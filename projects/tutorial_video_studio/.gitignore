@@ -1,0 +1,40 @@
+# =============================================================================
+# TUTORIAL VIDEO STUDIO — PROJECT .gitignore
+# =============================================================================
+# Preserves all scripts, storyboards, manifests, alignments, subtitles, reports,
+# and uploaded raw voiceovers while ignoring reproducible intermediates.
+# =============================================================================
+
+# 1. Ephemeral Frame Extraction & Seek Inspection Directories
+inspection/
+productions/*/inspection_frames/
+productions/*/temp_frames/
+
+# 2. Reproducible Processed & Synthesized Fallback Audio
+# (48kHz stereo WAV normalized copies and offline SAPI5 fallback intermediates)
+productions/*/audio/processed/*.wav
+productions/*/audio/raw/temp_scene_*.wav
+productions/*/audio/raw/silence_pad.wav
+productions/*/audio/raw/concat_list.txt
+productions/*/audio/raw/synthesized_master_narration.wav
+productions/*/audio/raw/uploaded_synthesized_master_narration.wav
+
+# 3. Explicit Negation Rules — NEVER Ignore Essential Production Source Records
+!project_config.json
+!PROJECT_PROFILE.md
+!batch_state.json
+!docs/**
+!knowledge/**
+!templates/**
+!productions/*/script.json
+!productions/*/script.md
+!productions/*/storyboard.md
+!productions/*/manifest.json
+!productions/*/alignment.json
+!productions/*/subtitles.json
+!productions/*/subtitles.srt
+!productions/*/subtitles_bn.srt
+!productions/*/audio_sync_report.md
+!productions/*/audio/audio_metadata.json
+!productions/*/audio/raw/uploaded_elevenlabs_*.mp3
+!productions/*/audio/raw/uploaded_elevenlabs_*.wav

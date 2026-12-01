@@ -1,21 +1,81 @@
+# =============================================================================
+# SOCIAL MEDIA VIDEO PRODUCTION STUDIO — ROOT .gitignore
+# =============================================================================
+# Strategy: Classify by directory and lifecycle role (Source vs Raw vs
+# Reproducible Intermediate vs Final Deliverable), never by blanket extension.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 1. Node.js & Remotion Dependencies / Build Caches
+# -----------------------------------------------------------------------------
 node_modules/
 my-video/node_modules/
 my-video/out/
 my-video/build/
+my-video/.remotion/
 build/
 dist/
-*.log
-.DS_Store
-Thumbs.db
+.remotion/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Python
+# -----------------------------------------------------------------------------
+# 2. Python Bytecode, Caches & Virtual Environments
+# -----------------------------------------------------------------------------
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Temporary render frames
+# -----------------------------------------------------------------------------
+# 3. Temporary Render & FFmpeg Processing Artifacts
+# -----------------------------------------------------------------------------
+*.tmp
+*.temp
+*.concat_list.txt
+*.shot_*.mp4
+*.scaled.mp4
 my-video/out-*.png
 my-video/test-*.png
-*.tmp
+**/temp_frames/
+**/inspection_frames/
 
-# Editor
+# -----------------------------------------------------------------------------
+# 4. Workspace Scratch, Ephemeral QC Frame Dumps & Legacy Intermediate Exports
+# -----------------------------------------------------------------------------
+scratch/
+qc_frames/
+generated_outputs/
+
+# -----------------------------------------------------------------------------
+# 5. Logs & Runtime Diagnostics
+# -----------------------------------------------------------------------------
+*.log
+**/logs/
+**/export_logs/
+
+# -----------------------------------------------------------------------------
+# 6. Environment Variables, Credentials & Secrets
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secret*.json
+*.pem
+*.key
+
+# -----------------------------------------------------------------------------
+# 7. OS & Editor Metadata
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
 .vscode/
+.idea/
