@@ -1,0 +1,159 @@
+{
+  "content_id": "BPB_GROWTH_DAY_01",
+  "project": "block-puzzle-burst",
+  "campaign": "instagram-growth",
+  "title": "Day 1: Can You Solve This?",
+  "platform": "instagram",
+  "format": "reel",
+  "renderer": "remotion",
+  "composition_id": "BpbGrowthDay01Reel",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 23.0,
+    "aspect_ratio": "9:16"
+  },
+  "timeline": [
+    {
+      "shot_id": "scene_01_challenge_hook",
+      "scene_id": "scene_01",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 0.0,
+      "duration": 3.0,
+      "source_start": 72.8,
+      "source_duration": 0.0,
+      "playback_rate": 1.0,
+      "freeze": true,
+      "overlays": [
+        {
+          "title": "ONLY SMART PLAYERS CAN SOLVE THIS!",
+          "start_time": 0.0,
+          "end_time": 3.0,
+          "style": "hook_card",
+          "position_y": 1120
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_02_look_carefully",
+      "scene_id": "scene_02",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 3.0,
+      "duration": 4.0,
+      "source_start": 72.8,
+      "source_duration": 0.0,
+      "playback_rate": 1.0,
+      "freeze": true,
+      "overlays": [
+        {
+          "title": "Look at the blocks. What's your first move?",
+          "start_time": 0.2,
+          "end_time": 3.9,
+          "style": "instruction_card",
+          "position_y": 1120
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_03_thinking_countdown",
+      "scene_id": "scene_03",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 7.0,
+      "duration": 4.0,
+      "source_start": 72.8,
+      "source_duration": 0.0,
+      "playback_rate": 1.0,
+      "freeze": true,
+      "overlays": [
+        {
+          "title": "You have 3 seconds. Think fast!",
+          "start_time": 0.2,
+          "end_time": 3.8,
+          "style": "countdown_prompt",
+          "position_y": 1094
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_04_solution_reveal",
+      "scene_id": "scene_04",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 11.0,
+      "duration": 8.0,
+      "source_start": 72.8,
+      "source_duration": 8.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "Here's the move!",
+          "start_time": 0.2,
+          "end_time": 7.8,
+          "style": "reveal_pill",
+          "position_y": 224
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_05_final_cta",
+      "scene_id": "scene_05",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 19.0,
+      "duration": 4.0,
+      "source_start": 80.8,
+      "source_duration": 4.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "THINK YOU CAN BEAT IT?",
+          "subtitle": "PLAY BLOCK PUZZLE BURST Download from the link in bio.",
+          "start_time": 0.3,
+          "end_time": 3.9,
+          "style": "cta_card",
+          "position_y": 600
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "bgm_file": "source_assets/block-puzzle-burst/music/bgm_growth_day01_playful.wav",
+    "bgm_volume": 0.5,
+    "mute_source_audio": true,
+    "music": {
+      "asset_id": "AUDIO_BPB_GROWTH_D01",
+      "file_path": "source_assets/block-puzzle-burst/music/bgm_growth_day01_playful.wav",
+      "volume": 0.5,
+      "duck_during_reveal": 0.22
+    },
+    "sound_effects": [
+      {
+        "asset_id": "AUDIO_D1400206",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_ui_pop.wav",
+        "timestamps": [11.0, 11.4, 14.03, 15.7, 17.8]
+      },
+      {
+        "asset_id": "AUDIO_92744730",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_block_place.wav",
+        "timestamps": [12.8, 15.0, 16.5, 18.43]
+      },
+      {
+        "asset_id": "AUDIO_1C511C81",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_line_clear.wav",
+        "timestamps": [12.9, 15.1, 18.53]
+      },
+      {
+        "asset_id": "AUDIO_EDA98CD9",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_combo_burst.wav",
+        "timestamps": [13.07, 15.23]
+      }
+    ]
+  },
+  "output_target": "outputs/block-puzzle-burst/instagram-growth/day-01-can-you-solve-this/final/instagram_reel.mp4"
+}

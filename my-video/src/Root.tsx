@@ -6,6 +6,7 @@ import { SolveItReel } from "./SolveItReel";
 import { DayFourOfflineReel } from "./DayFourOfflineReel";
 import { DayFiveLifestyleReel } from "./DayFiveLifestyleReel";
 import { BoredLetsPlayReel } from "./BoredLetsPlayReel";
+import { BpbGrowthDay01Reel } from "./BpbGrowthDay01Reel";
 import {
   SanaFoundationTestReel,
   SanaRainBooksBedReel,
@@ -26,6 +27,7 @@ export const RemotionRoot: React.FC = () => {
       <DayFourOfflineReel />
       <DayFiveLifestyleReel />
       <BoredLetsPlayReel />
+      <BpbGrowthDay01Reel />
       <SanaFoundationTestReel />
       <SanaRainBooksBedReel />
       <SanaRainBooksBedReelClean />

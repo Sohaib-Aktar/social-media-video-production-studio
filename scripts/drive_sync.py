@@ -43,6 +43,10 @@ def sync_to_drive(
                 os.path.join(WORKSPACE_ROOT, "outputs", project_id, "lifestyle-reels", "bored-lets-play"),
                 os.path.join(WORKSPACE_ROOT, "generated_outputs", project_id, "bored-lets-play"),
             ])
+        elif "growth-day-01" in cid_lower or "day-01" in cid_lower or "day01" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-01-can-you-solve-this"),
+            ])
         candidates.extend([
             os.path.join(WORKSPACE_ROOT, "generated_outputs", project_id, content_id),
             os.path.join(WORKSPACE_ROOT, "outputs", project_id, content_id),
@@ -71,7 +75,7 @@ def sync_to_drive(
             # Special handling for final/ and contact_sheet/ to avoid copying hundreds of temporary diagnostic frames
             if item == "final":
                 for f in os.listdir(src_item):
-                    if f.endswith(".mp4"):
+                    if f.endswith((".mp4", ".txt", ".srt", ".md", ".json")):
                         shutil.copy2(os.path.join(src_item, f), os.path.join(dest_folder, f))
                         synced_files.append(f)
             elif item == "contact_sheet":
