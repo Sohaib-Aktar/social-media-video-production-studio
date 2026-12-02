@@ -1,0 +1,209 @@
+{
+  "content_id": "BPB_GROWTH_DAY_10",
+  "project": "block-puzzle-burst",
+  "studio": "Pyapiras Games",
+  "campaign": "instagram-growth",
+  "title": "Day 10: Think You're Good at Block Puzzles?",
+  "primary_platform": "instagram_reels",
+  "distribution": [
+    "instagram_reels",
+    "facebook_reels",
+    "youtube_shorts"
+  ],
+  "renderer": "remotion",
+  "composition_id": "BpbGrowthDay10Reel",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 27.0,
+    "aspect_ratio": "9:16"
+  },
+  "language": "en",
+  "timeline": [
+    {
+      "shot_id": "scene_01_powerful_challenge_hook",
+      "scene_id": "scene_01",
+      "source_file": "my-video/public/bpb_day10/day10_gen_splash.mp4",
+      "generated_lineage": [
+        "my-video/public/lifestyle_commute_cfr30.mp4 (7.53s-8.13s -> day10_gen_focus.mp4)",
+        "my-video/public/lifestyle_splash_cfr30.mp4 (0.25s-2.45s -> day10_gen_splash.mp4)"
+      ],
+      "start_time": 0.0,
+      "duration": 3.0,
+      "source_start": 0.0,
+      "source_duration": 3.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "THINK YOU'RE GOOD AT BLOCK PUZZLES?",
+          "start_time": 1.0,
+          "end_time": 2.0,
+          "style": "top_safe_pill",
+          "position_y": 234
+        },
+        {
+          "title": "PROVE IT!",
+          "start_time": 1.1,
+          "end_time": 2.0,
+          "style": "gold_badge",
+          "position_y": 342
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_02_show_the_challenge",
+      "scene_id": "scene_02",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 3.0,
+      "duration": 4.0,
+      "source_start": 65.0,
+      "source_duration": 4.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "LOOK CAREFULLY...",
+          "start_time": 0.0,
+          "end_time": 4.0,
+          "style": "top_safe_pill",
+          "position_y": 222
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_03_build_suspense",
+      "scene_id": "scene_03",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 7.0,
+      "duration": 5.0,
+      "source_start": 69.0,
+      "source_duration": 5.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "EVERY MOVE COUNTS.",
+          "start_time": 0.0,
+          "end_time": 5.0,
+          "style": "top_safe_pill",
+          "position_y": 222
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_04_main_gameplay_moment",
+      "scene_id": "scene_04",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 12.0,
+      "duration": 7.0,
+      "source_start": 74.0,
+      "source_duration": 7.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "CAN YOU HANDLE THE CHALLENGE?",
+          "start_time": 0.0,
+          "end_time": 7.0,
+          "style": "top_safe_pill",
+          "position_y": 222
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_05_audience_challenge",
+      "scene_id": "scene_05",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 19.0,
+      "duration": 4.0,
+      "source_start": 81.0,
+      "source_duration": 4.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "CHALLENGE YOUR FRIEND!",
+          "start_time": 0.0,
+          "end_time": 4.0,
+          "style": "top_safe_pill",
+          "position_y": 222
+        },
+        {
+          "title": "WHO'S THE BETTER PLAYER?",
+          "start_time": 0.0,
+          "end_time": 4.0,
+          "style": "lower_gap_challenge_card",
+          "position_y": 1118
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_06_branded_finish",
+      "scene_id": "scene_06",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 23.0,
+      "duration": 4.0,
+      "source_start": 85.0,
+      "source_duration": 4.0,
+      "playback_rate": 1.0,
+      "freeze": false,
+      "overlays": [
+        {
+          "title": "READY FOR YOUR NEXT PUZZLE?",
+          "subtitle": "PLAY BLOCK PUZZLE BURST",
+          "start_time": 0.5,
+          "end_time": 4.0,
+          "style": "brand_cta_card",
+          "position_y": 488
+        },
+        {
+          "title": "PLAY BLOCK PUZZLE BURST",
+          "start_time": 0.5,
+          "end_time": 4.0,
+          "style": "brand_cta_button",
+          "position_y": 820
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "bgm_file": "source_assets/block-puzzle-burst/music/bgm_growth_day10_milestone.wav",
+    "bgm_volume": 0.52,
+    "mute_source_audio": true,
+    "music": {
+      "asset_id": "AUDIO_BPB_GROWTH_D10",
+      "file_path": "source_assets/block-puzzle-burst/music/bgm_growth_day10_milestone.wav",
+      "volume": 0.52
+    },
+    "sound_effects": [
+      {
+        "asset_id": "AUDIO_D1400206",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_ui_pop.wav",
+        "timestamps": [0.07, 0.90, 3.07, 7.07, 12.07, 19.07, 23.10]
+      },
+      {
+        "asset_id": "AUDIO_92744730",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_block_place.wav",
+        "timestamps": [6.07, 12.53, 14.67, 16.93, 18.20, 19.27, 19.83, 22.00]
+      },
+      {
+        "asset_id": "AUDIO_1C511C81",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_line_clear.wav",
+        "timestamps": [12.63, 14.77, 18.30, 19.93]
+      },
+      {
+        "asset_id": "AUDIO_EDA98CD9",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_combo_burst.wav",
+        "timestamps": [12.77, 14.90, 18.43, 20.07]
+      }
+    ]
+  },
+  "output_target": "outputs/block-puzzle-burst/instagram-growth/day-10-prove-your-skills/final/master_reel.mp4"
+}

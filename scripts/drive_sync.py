@@ -28,7 +28,35 @@ def sync_to_drive(
     if not source_dir:
         cid_lower = content_id.lower().replace("_", "-")
         candidates = []
-        if "day-04" in cid_lower or "day04" in cid_lower:
+        if "growth-day-04" in cid_lower or "puzzle-break" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-04-puzzle-break"),
+            ])
+        elif "growth-day-05" in cid_lower or "three-blocks" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-05-three-blocks-challenge"),
+            ])
+        elif "growth-day-06" in cid_lower or "one-move-changes" in cid_lower or "day-06" in cid_lower or "day06" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-06-one-move-changes-everything"),
+            ])
+        elif "growth-day-07" in cid_lower or "perfect-combination" in cid_lower or "day-07" in cid_lower or "day07" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-07-perfect-combination"),
+            ])
+        elif "growth-day-08" in cid_lower or "beat-your-high-score" in cid_lower or "high-score" in cid_lower or "day-08" in cid_lower or "day08" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-08-beat-your-high-score"),
+            ])
+        elif "growth-day-09" in cid_lower or "favourite-break" in cid_lower or "favorite-break" in cid_lower or "day-09" in cid_lower or "day09" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-09-favourite-break"),
+            ])
+        elif "growth-day-10" in cid_lower or "prove-your-skills" in cid_lower or "day-10" in cid_lower or "day10" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-10-prove-your-skills"),
+            ])
+        elif "day-04" in cid_lower or "day04" in cid_lower:
             candidates.extend([
                 os.path.join(WORKSPACE_ROOT, "generated_outputs", project_id, "day-04"),
                 os.path.join(WORKSPACE_ROOT, "outputs", project_id, "30-day-challenge", "day-04-offline-proof"),
@@ -46,6 +74,14 @@ def sync_to_drive(
         elif "growth-day-01" in cid_lower or "day-01" in cid_lower or "day01" in cid_lower:
             candidates.extend([
                 os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-01-can-you-solve-this"),
+            ])
+        elif "growth-day-02" in cid_lower or "one-more-move" in cid_lower or "day-02" in cid_lower or "day02" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-02-one-more-move"),
+            ])
+        elif "growth-day-03" in cid_lower or "perfect-clear" in cid_lower or "day-03" in cid_lower or "day03" in cid_lower:
+            candidates.extend([
+                os.path.join(WORKSPACE_ROOT, "outputs", project_id, "instagram-growth", "day-03-perfect-clear"),
             ])
         candidates.extend([
             os.path.join(WORKSPACE_ROOT, "generated_outputs", project_id, content_id),

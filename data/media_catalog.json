@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-11-17T10:22:24.602534",
-  "total_assets": 18,
+  "total_assets": 20,
   "total_videos": 7,
-  "total_images": 11,
+  "total_images": 13,
   "duplicate_groups": 4,
   "assets": {
     "VID_2B4C0018": {
@@ -653,6 +653,64 @@
         "feature_evidence"
       ],
       "import_date": "2026-11-17T10:22:25.835012",
+      "analysis_status": "analyzed"
+    },
+    "IMG_BPB_D02_01": {
+      "asset_id": "IMG_BPB_D02_01",
+      "original_filename": "day02_01_sofa_hook.png",
+      "file_location": "source_assets/block-puzzle-burst/lifestyle-footage/day02_01_sofa_hook.png",
+      "project": "block-puzzle-burst",
+      "media_category": "lifestyle-footage",
+      "file_type": "image",
+      "file_size_bytes": 2612386,
+      "duration_seconds": null,
+      "resolution": "1080x1920",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "orientation": "portrait",
+      "format": "png",
+      "color_mode": "RGB",
+      "has_transparency": false,
+      "image_category": "lifestyle_keyframe",
+      "sha256": "e9fa0e409e2cf81f6de3a2b050b36d861e0d83770d13792382df51cd91ab5157",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "possible_use_cases": [
+        "lifestyle_storytelling",
+        "opening_hook",
+        "sofa_break"
+      ],
+      "import_date": "2026-12-01T15:03:17.726607",
+      "analysis_status": "analyzed"
+    },
+    "IMG_BPB_D02_03": {
+      "asset_id": "IMG_BPB_D02_03",
+      "original_filename": "day02_03_smile_reaction.png",
+      "file_location": "source_assets/block-puzzle-burst/lifestyle-footage/day02_03_smile_reaction.png",
+      "project": "block-puzzle-burst",
+      "media_category": "lifestyle-footage",
+      "file_type": "image",
+      "file_size_bytes": 2602248,
+      "duration_seconds": null,
+      "resolution": "1080x1920",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "orientation": "portrait",
+      "format": "png",
+      "color_mode": "RGB",
+      "has_transparency": false,
+      "image_category": "lifestyle_keyframe",
+      "sha256": "8c7b20462d1940f7c935c939c2c9bf25811e9f06fae0edf4ea26220e38069556",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "possible_use_cases": [
+        "lifestyle_storytelling",
+        "player_reaction",
+        "enjoyment"
+      ],
+      "import_date": "2026-12-01T15:03:17.741242",
       "analysis_status": "analyzed"
     }
   }

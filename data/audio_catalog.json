@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-17T10:15:48.550235",
-  "total_assets": 39,
+  "total_assets": 48,
   "duplicate_groups": 1,
   "assets": {
     "AUDIO_B07B2992": {
@@ -2781,6 +2781,420 @@
         "attribution_required": false
       },
       "analyzed_at": "2026-12-01T13:30:35.868084"
+    },
+    "AUDIO_BPB_GROWTH_D02": {
+      "asset_id": "AUDIO_BPB_GROWTH_D02",
+      "filename": "bgm_growth_day02_onemoremove.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day02_onemoremove.wav",
+      "sha256": "409c0b99bb876cf668d35336aee1999a050c64228c3987b42f3f933420419197",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 4416044,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "energy_level": "relaxed_to_upbeat",
+      "mood": [
+        "warm",
+        "relatable",
+        "cheerful",
+        "playful",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day02_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-01T15:03:17.707635"
+    },
+    "AUDIO_BPB_GROWTH_D03": {
+      "asset_id": "AUDIO_BPB_GROWTH_D03",
+      "filename": "bgm_growth_day03_perfectclear.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day03_perfectclear.wav",
+      "sha256": "a49f99627b83e996004726f990441f1c64f5d96576756e0fa21d95e442d05984",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 18.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 3456044,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "energy_level": "building_to_energetic",
+      "mood": [
+        "anticipation",
+        "satisfying",
+        "playful",
+        "cheerful",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day03_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-01T17:43:49.802482"
+    },
+    "AUDIO_BPB_GROWTH_D04": {
+      "asset_id": "AUDIO_BPB_GROWTH_D04",
+      "filename": "bgm_growth_day04_puzzlebreak.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day04_puzzlebreak.wav",
+      "sha256": "32ce15cf302fa501da5b537bd1ca8125e733cfc2fa5d374a8c71ffd9dc921b8e",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 26.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 4992044,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "energy_level": "reflective_to_cheerful",
+      "mood": [
+        "reflective",
+        "warm",
+        "relatable",
+        "cheerful",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day04_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-01T20:38:54.559630"
+    },
+    "AUDIO_BPB_GROWTH_D05": {
+      "asset_id": "AUDIO_BPB_GROWTH_D05",
+      "filename": "bgm_growth_day05_threeblocks.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day05_threeblocks.wav",
+      "sha256": "01e5e1d659e42544ce3efba34bd894959dcef31675ff2489ee553a683c26e082",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 4416044,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "energy_level": "suspense_to_payoff",
+      "mood": [
+        "suspenseful",
+        "curious",
+        "playful",
+        "satisfying",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day05_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-01T20:39:00.300945"
+    },
+    "AUDIO_BPB_GROWTH_D06": {
+      "asset_id": "AUDIO_BPB_GROWTH_D06",
+      "filename": "bgm_growth_day06_onemove.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day06_onemove.wav",
+      "sha256": "762f10d3554bf01b9a16a5ec79f54872eb0b27f57129b56842eeecd652908125",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 4416044,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "energy_level": "suspense_to_triumphant_payoff",
+      "mood": [
+        "suspenseful",
+        "cinematic",
+        "puzzle",
+        "satisfying",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day06_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-01T21:04:44.853360"
+    },
+    "AUDIO_BPB_GROWTH_D07": {
+      "asset_id": "AUDIO_BPB_GROWTH_D07",
+      "filename": "bgm_growth_day07_perfectcombo.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day07_perfectcombo.wav",
+      "sha256": "3a443f248bb16f24c8cbac028c9a7021ad5816d4076038bf6ef7bed424699a7c",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 4416044,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "energy_level": "curiosity_to_satisfying_payoff",
+      "mood": [
+        "curious",
+        "building",
+        "satisfying",
+        "triumphant",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day07_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-01T23:27:00.500377"
+    },
+    "AUDIO_BPB_GROWTH_D08": {
+      "asset_id": "AUDIO_BPB_GROWTH_D08",
+      "filename": "bgm_growth_day08_highscore.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day08_highscore.wav",
+      "sha256": "9d3b183feed812bc2fdac8cd5098652cc36fe82ce25bdc586254705014251cce",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 4416044,
+      "sound_classification": "instrumental_music",
+      "bpm": 124.0,
+      "energy_level": "energetic_motivational",
+      "mood": [
+        "energetic",
+        "motivational",
+        "competitive",
+        "upbeat",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day08_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-02T08:42:24.550244"
+    },
+    "AUDIO_BPB_GROWTH_D09": {
+      "asset_id": "AUDIO_BPB_GROWTH_D09",
+      "filename": "bgm_growth_day09_favbreak.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day09_favbreak.wav",
+      "sha256": "5a711afc65d939b5116ab78790b397021189c4ae7d4ab793b361eb9a696feadc",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 4416044,
+      "sound_classification": "instrumental_music",
+      "bpm": 114.0,
+      "energy_level": "relaxed_to_playful",
+      "mood": [
+        "relatable",
+        "warm",
+        "relaxed",
+        "playful",
+        "casual_gaming"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day09_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-02T08:55:16.114991"
+    },
+    "AUDIO_BPB_GROWTH_D10": {
+      "asset_id": "AUDIO_BPB_GROWTH_D10",
+      "filename": "bgm_growth_day10_milestone.wav",
+      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day10_milestone.wav",
+      "sha256": "c1c815738514cec5ae5f7dd1e173687b728a9798c7a1017f661dfa0d2a45341e",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 27.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536000,
+      "file_size_bytes": 5184044,
+      "sound_classification": "instrumental_music",
+      "bpm": 126.0,
+      "energy_level": "energetic_milestone",
+      "mood": [
+        "energetic",
+        "challenging",
+        "strategic",
+        "rewarding",
+        "milestone"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "source_type": "STUDIO_ORIGINAL",
+      "license_claim": "INTERNAL_CREATIVE_WORK",
+      "license_status": "VERIFIED_COMMERCIAL_USE",
+      "license_source": "Pyapiras Studio Production",
+      "commercial_use_allowed": true,
+      "attribution_required": false,
+      "provenance": {
+        "license_status": "VERIFIED_COMMERCIAL_USE",
+        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day10_assets.py)",
+        "commercial_use_allowed": true,
+        "attribution_required": false
+      },
+      "analyzed_at": "2026-12-02T09:07:27.293475"
     }
   },
   "updated_at": "2026-11-17T10:15:53.177162"

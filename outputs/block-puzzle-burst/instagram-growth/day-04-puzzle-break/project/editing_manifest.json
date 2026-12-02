@@ -1,0 +1,157 @@
+{
+  "content_id": "BPB_GROWTH_DAY_04",
+  "project": "block-puzzle-burst",
+  "campaign": "instagram-growth",
+  "title": "Day 4: Your Brain Needs This Break",
+  "primary_platform": "instagram_reels",
+  "distribution": ["instagram_reels", "facebook_reels", "youtube_shorts"],
+  "renderer": "remotion",
+  "composition_id": "BpbGrowthDay04Reel",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 26.0,
+    "aspect_ratio": "9:16"
+  },
+  "timeline": [
+    {
+      "shot_id": "scene_01_busy_day",
+      "scene_id": "scene_01",
+      "asset_id": "IMG_0F938759",
+      "source_file": "source_assets/block-puzzle-burst/lifestyle-footage/scene_01_office.jpg",
+      "start_time": 0.0,
+      "duration": 4.0,
+      "source_start": 0.0,
+      "source_duration": 4.0,
+      "playback_rate": 1.0,
+      "overlays": [
+        {
+          "title": "TOO MUCH WORK? GIVE YOUR MIND A LITTLE PUZZLE BREAK.",
+          "start_time": 0.0,
+          "end_time": 3.0,
+          "style": "hook_card",
+          "position_y": 245
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_02_time_to_relax",
+      "scene_id": "scene_02",
+      "asset_id": "IMG_7011BF83",
+      "source_file": "source_assets/block-puzzle-burst/lifestyle-footage/scene_03_home_sofa.jpg",
+      "start_time": 4.0,
+      "duration": 4.0,
+      "source_start": 0.0,
+      "source_duration": 4.0,
+      "playback_rate": 1.0,
+      "overlays": [
+        {
+          "title": "TIME FOR A LITTLE BREAK.",
+          "start_time": 0.2,
+          "end_time": 3.8,
+          "style": "top_safe_pill",
+          "position_y": 230
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_03_pick_up_phone",
+      "scene_id": "scene_03",
+      "asset_id": "IMG_B2DB0D90",
+      "source_file": "source_assets/block-puzzle-burst/lifestyle-footage/scene_04_phone_unlock.jpg",
+      "secondary_asset_id": "VID_2B4C0018_DUP1",
+      "secondary_source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "secondary_source_start": 135.5,
+      "secondary_source_duration": 2.0,
+      "start_time": 8.0,
+      "duration": 4.0,
+      "source_start": 0.0,
+      "source_duration": 2.33,
+      "playback_rate": 1.0,
+      "overlays": [
+        {
+          "title": "JUST A MOMENT FOR YOURSELF.",
+          "start_time": 0.2,
+          "end_time": 3.8,
+          "style": "top_safe_pill",
+          "position_y": 230
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_04_enjoy_puzzle",
+      "scene_id": "scene_04",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 12.0,
+      "duration": 9.0,
+      "source_start": 137.5,
+      "source_duration": 9.0,
+      "playback_rate": 1.0,
+      "overlays": [
+        {
+          "title": "PLAY. PLACE. ENJOY.",
+          "start_time": 0.2,
+          "end_time": 8.8,
+          "style": "top_safe_pill",
+          "position_y": 230
+        }
+      ]
+    },
+    {
+      "shot_id": "scene_05_final_cta",
+      "scene_id": "scene_05",
+      "asset_id": "VID_2B4C0018_DUP1",
+      "source_file": "source_assets/block-puzzle-burst/gameplay/recording_1.mp4",
+      "start_time": 21.0,
+      "duration": 5.0,
+      "source_start": 146.5,
+      "source_duration": 5.0,
+      "playback_rate": 1.0,
+      "overlays": [
+        {
+          "title": "YOUR LITTLE PUZZLE BREAK.",
+          "subtitle": "BLOCK PUZZLE BURST PLAY NOW!",
+          "start_time": 0.3,
+          "end_time": 4.8,
+          "style": "brand_cta_card",
+          "position_y": 520
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "bgm_file": "source_assets/block-puzzle-burst/music/bgm_growth_day04_puzzlebreak.wav",
+    "bgm_volume": 0.48,
+    "mute_source_audio": true,
+    "music": {
+      "asset_id": "AUDIO_BPB_GROWTH_D04",
+      "file_path": "source_assets/block-puzzle-burst/music/bgm_growth_day04_puzzlebreak.wav",
+      "volume": 0.48
+    },
+    "sound_effects": [
+      {
+        "asset_id": "AUDIO_D1400206",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_ui_pop.wav",
+        "timestamps": [10.13, 13.50, 15.60, 18.30, 21.13]
+      },
+      {
+        "asset_id": "AUDIO_92744730",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_block_place.wav",
+        "timestamps": [14.53, 17.43, 20.20]
+      },
+      {
+        "asset_id": "AUDIO_1C511C81",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_line_clear.wav",
+        "timestamps": [14.60, 17.50]
+      },
+      {
+        "asset_id": "AUDIO_EDA98CD9",
+        "file_path": "source_assets/block-puzzle-burst/sound-effects/sfx_combo_burst.wav",
+        "timestamps": [14.73, 17.63]
+      }
+    ]
+  },
+  "output_target": "outputs/block-puzzle-burst/instagram-growth/day-04-puzzle-break/final/master_reel.mp4"
+}
