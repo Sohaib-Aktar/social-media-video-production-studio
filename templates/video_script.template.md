@@ -1,4 +1,4 @@
-# Video Script — [TITLE]
+to optimize files and folder review # Video Script — [TITLE]
 
 **Content ID:** [unique-content-id]  
 **Project:** [project-slug]  
