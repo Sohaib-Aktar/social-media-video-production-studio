@@ -11,27 +11,25 @@ npm run dev
 
 ### Render a specific composition
 ```
-npm --prefix my-video exec remotion -- render src/index.ts SolveItReel outputs/block-puzzle-burst/30-day-challenge/solve-it-reel/final/instagram_reel.mp4
+npm --prefix studio/remotion exec remotion -- render src/index.ts SolveItReel ../../projects/block-puzzle-burst/outputs/30-day-challenge/solve-it-reel/final/instagram_reel.mp4
 ```
 
 ### Inspect a source video
 ```
-python scripts/inspect_footage.py Raw_input_files/recording_1.mp4
+python studio/scripts/inspect_footage.py projects/block-puzzle-burst/raw_input/gameplay/recording_1.mp4
 ```
 
 ## Studio structure
 
 | Folder | Purpose |
 |---|---|
-| `config/` | Platform presets and global defaults |
-| `projects/` | Project profiles and campaign briefs |
-| `outputs/` | Rendered and approved videos (structured per project/campaign/content-id) |
-| `scripts/` | Utility scripts (ffprobe, batch QC) |
-| `renderers/` | FFmpeg scripts and Remotion documentation |
-| `docs/` | Architecture docs |
-| `Raw_input_files/` | Raw source recordings and screenshots (never delete) |
-| `my-video/` | Remotion renderer (Node.js sub-project) |
-| `generated_outputs/` | Legacy first-session outputs (preserved archive) |
+| `studio/remotion/` | Remotion renderer (Node.js, `node_modules/`, `src/`) |
+| `studio/scripts/` | Utility scripts (ffprobe, batch QC, Drive sync) |
+| `studio/config/` | Platform presets and global defaults |
+| `studio/templates/` | Video script & prompt templates |
+| `studio/renderers/` | FFmpeg scripts and Remotion documentation |
+| `studio/docs/` | Architecture docs |
+| `projects/<name>/` | Per-project workspace (`raw_input/`, `reference/`, `outputs/`) |
 
 ## Active projects
 - **Block Puzzle Burst** — 30-day Instagram launch campaign (`projects/block-puzzle-burst/`)

@@ -9,10 +9,10 @@
 # 1. Node.js & Remotion Dependencies / Build Caches
 # -----------------------------------------------------------------------------
 node_modules/
-my-video/node_modules/
-my-video/out/
-my-video/build/
-my-video/.remotion/
+studio/remotion/node_modules/
+studio/remotion/out/
+studio/remotion/build/
+studio/remotion/.remotion/
 build/
 dist/
 .remotion/
@@ -47,11 +47,15 @@ my-video/test-*.png
 **/inspection_frames/
 
 # -----------------------------------------------------------------------------
-# 4. Workspace Scratch, Ephemeral QC Frame Dumps & Legacy Intermediate Exports
+# 4. Workspace Scratch, Ephemeral QC Frames & Project Media (kept off Git)
 # -----------------------------------------------------------------------------
 scratch/
 qc_frames/
 generated_outputs/
+projects/**/raw_input/
+projects/**/reference/
+projects/**/outputs/
+studio/remotion/public/
 
 # -----------------------------------------------------------------------------
 # 5. Logs & Runtime Diagnostics
