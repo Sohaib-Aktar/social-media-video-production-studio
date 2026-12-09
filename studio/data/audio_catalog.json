@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-17T10:15:48.550235",
+  "generated_at": "2026-12-03T22:21:34.352235",
   "total_assets": 48,
-  "duplicate_groups": 1,
+  "duplicate_groups": 0,
   "assets": {
     "AUDIO_B07B2992": {
       "asset_id": "AUDIO_B07B2992",
       "filename": "bgm_day05_relaxing_piano.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_day05_relaxing_piano.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_day05_relaxing_piano.wav",
       "sha256": "b07b29923527fa5979e73b40932c0fe5799b0abe8b1e36bf4549e2d38db2ecf1",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -86,13 +86,823 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:49.077222",
+      "analyzed_at": "2026-12-03T22:21:34.992969",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_2D630746": {
+      "asset_id": "AUDIO_2D630746",
+      "filename": "bgm_growth_day01_playful.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day01_playful.wav",
+      "sha256": "2d630746724f574954c5e6fad1ea1c9e048efe78c27157d72206570a6eb0d1ad",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536015,
+      "file_size_bytes": 4416044,
+      "integrated_lufs": -15.71,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 2.5,
+      "peak_dbfs": -3.15,
+      "rms_dbfs": -18.12,
+      "clipping_detected": false,
+      "silence_ratio": 0.01,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 18.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 18.4,
+          "end_sec": 23.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:36.040211",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_409C0B99": {
+      "asset_id": "AUDIO_409C0B99",
+      "filename": "bgm_growth_day02_onemoremove.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day02_onemoremove.wav",
+      "sha256": "409c0b99bb876cf668d35336aee1999a050c64228c3987b42f3f933420419197",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536015,
+      "file_size_bytes": 4416044,
+      "integrated_lufs": -16.05,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 6.0,
+      "peak_dbfs": -3.44,
+      "rms_dbfs": -18.55,
+      "clipping_detected": false,
+      "silence_ratio": 0.008,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 18.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 18.4,
+          "end_sec": 23.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:37.071280",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_A49F9962": {
+      "asset_id": "AUDIO_A49F9962",
+      "filename": "bgm_growth_day03_perfectclear.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day03_perfectclear.wav",
+      "sha256": "a49f99627b83e996004726f990441f1c64f5d96576756e0fa21d95e442d05984",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 18.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536019,
+      "file_size_bytes": 3456044,
+      "integrated_lufs": -17.61,
+      "true_peak_dbtp": -2.98,
+      "loudness_range_lu": 4.0,
+      "peak_dbfs": -3.22,
+      "rms_dbfs": -20.04,
+      "clipping_detected": false,
+      "silence_ratio": 0.027,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 14.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 14.4,
+          "end_sec": 18.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:37.898804",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_32CE15CF": {
+      "asset_id": "AUDIO_32CE15CF",
+      "filename": "bgm_growth_day04_puzzlebreak.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day04_puzzlebreak.wav",
+      "sha256": "32ce15cf302fa501da5b537bd1ca8125e733cfc2fa5d374a8c71ffd9dc921b8e",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 26.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536013,
+      "file_size_bytes": 4992044,
+      "integrated_lufs": -15.85,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 6.6,
+      "peak_dbfs": -3.34,
+      "rms_dbfs": -18.71,
+      "clipping_detected": false,
+      "silence_ratio": 0.019,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 20.8,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 20.8,
+          "end_sec": 26.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:39.046282",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_01E5E1D6": {
+      "asset_id": "AUDIO_01E5E1D6",
+      "filename": "bgm_growth_day05_threeblocks.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day05_threeblocks.wav",
+      "sha256": "01e5e1d659e42544ce3efba34bd894959dcef31675ff2489ee553a683c26e082",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536015,
+      "file_size_bytes": 4416044,
+      "integrated_lufs": -16.72,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 3.1,
+      "peak_dbfs": -3.2,
+      "rms_dbfs": -19.12,
+      "clipping_detected": false,
+      "silence_ratio": 0.01,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 18.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 18.4,
+          "end_sec": 23.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:40.108359",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_762F10D3": {
+      "asset_id": "AUDIO_762F10D3",
+      "filename": "bgm_growth_day06_onemove.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day06_onemove.wav",
+      "sha256": "762f10d3554bf01b9a16a5ec79f54872eb0b27f57129b56842eeecd652908125",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536015,
+      "file_size_bytes": 4416044,
+      "integrated_lufs": -17.83,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 4.7,
+      "peak_dbfs": -3.29,
+      "rms_dbfs": -19.5,
+      "clipping_detected": false,
+      "silence_ratio": 0.043,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 18.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 18.4,
+          "end_sec": 23.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:41.130955",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_3A443F24": {
+      "asset_id": "AUDIO_3A443F24",
+      "filename": "bgm_growth_day07_perfectcombo.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day07_perfectcombo.wav",
+      "sha256": "3a443f248bb16f24c8cbac028c9a7021ad5816d4076038bf6ef7bed424699a7c",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536015,
+      "file_size_bytes": 4416044,
+      "integrated_lufs": -17.46,
+      "true_peak_dbtp": -2.99,
+      "loudness_range_lu": 5.9,
+      "peak_dbfs": -3.26,
+      "rms_dbfs": -19.53,
+      "clipping_detected": false,
+      "silence_ratio": 0.02,
+      "sound_classification": "instrumental_music",
+      "bpm": 120.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 18.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 18.4,
+          "end_sec": 23.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:42.158260",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_9D3B183F": {
+      "asset_id": "AUDIO_9D3B183F",
+      "filename": "bgm_growth_day08_highscore.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day08_highscore.wav",
+      "sha256": "9d3b183feed812bc2fdac8cd5098652cc36fe82ce25bdc586254705014251cce",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536015,
+      "file_size_bytes": 4416044,
+      "integrated_lufs": -17.35,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 4.3,
+      "peak_dbfs": -3.33,
+      "rms_dbfs": -19.23,
+      "clipping_detected": false,
+      "silence_ratio": 0.03,
+      "sound_classification": "instrumental_music",
+      "bpm": 125.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 18.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 18.4,
+          "end_sec": 23.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:43.188882",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_5A711AFC": {
+      "asset_id": "AUDIO_5A711AFC",
+      "filename": "bgm_growth_day09_favbreak.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day09_favbreak.wav",
+      "sha256": "5a711afc65d939b5116ab78790b397021189c4ae7d4ab793b361eb9a696feadc",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 23.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536015,
+      "file_size_bytes": 4416044,
+      "integrated_lufs": -18.45,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 4.4,
+      "peak_dbfs": -3.24,
+      "rms_dbfs": -20.21,
+      "clipping_detected": false,
+      "silence_ratio": 0.03,
+      "sound_classification": "instrumental_music",
+      "bpm": 113.2,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 18.4,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 18.4,
+          "end_sec": 23.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:44.281064",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_C1C81573": {
+      "asset_id": "AUDIO_C1C81573",
+      "filename": "bgm_growth_day10_milestone.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day10_milestone.wav",
+      "sha256": "c1c815738514cec5ae5f7dd1e173687b728a9798c7a1017f661dfa0d2a45341e",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 27.0,
+      "format": "wav",
+      "sample_rate": 48000,
+      "channels": 2,
+      "codec": "pcm_s16le",
+      "bitrate": 1536013,
+      "file_size_bytes": 5184044,
+      "integrated_lufs": -18.25,
+      "true_peak_dbtp": -3.0,
+      "loudness_range_lu": 3.1,
+      "peak_dbfs": -3.14,
+      "rms_dbfs": -20.53,
+      "clipping_detected": false,
+      "silence_ratio": 0.015,
+      "sound_classification": "instrumental_music",
+      "bpm": 125.0,
+      "bpm_confidence": "high",
+      "energy_level": "medium",
+      "rhythm_type": "steady_beat",
+      "key": null,
+      "mood": [
+        "steady",
+        "focused",
+        "playful",
+        "cheerful",
+        "casual_gaming",
+        "satisfying"
+      ],
+      "vocal_type": "instrumental",
+      "best_use_cases": [
+        "puzzle_gameplay_reel",
+        "lifestyle_advertisement",
+        "satisfying_clear_highlight"
+      ],
+      "recommended_projects": [
+        "block-puzzle-burst"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 21.6,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 21.6,
+          "end_sec": 27.0,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:45.524798",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_753DE70D": {
       "asset_id": "AUDIO_753DE70D",
       "filename": "bgm_upbeat_puzzle_bounce.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_upbeat_puzzle_bounce.wav",
+      "path": "projects/block-puzzle-burst/raw_input/music/bgm_upbeat_puzzle_bounce.wav",
       "sha256": "753de70d2bac8e162b5c3d4221fa38f915d462165177f7daf4d9a5f2d9f4a577",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -167,13 +977,13 @@
       "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:49.488472",
+      "analyzed_at": "2026-12-03T22:21:45.917584",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_92744730": {
       "asset_id": "AUDIO_92744730",
       "filename": "sfx_block_place.wav",
-      "path": "source_assets/block-puzzle-burst/sound-effects/sfx_block_place.wav",
+      "path": "projects/block-puzzle-burst/raw_input/sound-effects/sfx_block_place.wav",
       "sha256": "92744730429264e221fea54983c8f04bc170adda8016bdad6b061918565713b5",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -231,13 +1041,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:49.582993",
+      "analyzed_at": "2026-12-03T22:21:46.004407",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_EDA98CD9": {
       "asset_id": "AUDIO_EDA98CD9",
       "filename": "sfx_combo_burst.wav",
-      "path": "source_assets/block-puzzle-burst/sound-effects/sfx_combo_burst.wav",
+      "path": "projects/block-puzzle-burst/raw_input/sound-effects/sfx_combo_burst.wav",
       "sha256": "eda98cd91ad1ca5fedbe9a8498bda56aac47b79f1712fd9eb0c6c12a112dc177",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -295,13 +1105,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:49.679343",
+      "analyzed_at": "2026-12-03T22:21:46.116938",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_1C511C81": {
       "asset_id": "AUDIO_1C511C81",
       "filename": "sfx_line_clear.wav",
-      "path": "source_assets/block-puzzle-burst/sound-effects/sfx_line_clear.wav",
+      "path": "projects/block-puzzle-burst/raw_input/sound-effects/sfx_line_clear.wav",
       "sha256": "1c511c81cffb642857675af9b04eb37f9eee342366652cd34b18851abd2d196f",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -359,13 +1169,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:49.770995",
+      "analyzed_at": "2026-12-03T22:21:46.258668",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_D1400206": {
       "asset_id": "AUDIO_D1400206",
       "filename": "sfx_ui_pop.wav",
-      "path": "source_assets/block-puzzle-burst/sound-effects/sfx_ui_pop.wav",
+      "path": "projects/block-puzzle-burst/raw_input/sound-effects/sfx_ui_pop.wav",
       "sha256": "d140020613583285d3df1daa0a41aed81ee6f1492373a3af54b90b5b30acf4ac",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -423,13 +1233,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:49.860725",
+      "analyzed_at": "2026-12-03T22:21:46.346374",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_7FCF629E": {
       "asset_id": "AUDIO_7FCF629E",
       "filename": "day05_voiceover.wav",
-      "path": "source_assets/block-puzzle-burst/voiceovers/day05_voiceover.wav",
+      "path": "projects/block-puzzle-burst/raw_input/voiceovers/day05_voiceover.wav",
       "sha256": "7fcf629ec933cadc5638310739eaf2918ff4dad79820f4c9c6595f216d8c10ce",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -502,13 +1312,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:50.151064",
+      "analyzed_at": "2026-12-03T22:21:46.660918",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_911ACB41": {
       "asset_id": "AUDIO_911ACB41",
       "filename": "vo_scene1.wav",
-      "path": "source_assets/block-puzzle-burst/voiceovers/vo_scene1.wav",
+      "path": "projects/block-puzzle-burst/raw_input/voiceovers/vo_scene1.wav",
       "sha256": "911acb412801f87f899ba15435a5d1e4d1c03d518b795f913928dd395d2af8af",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -569,13 +1379,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:50.260679",
+      "analyzed_at": "2026-12-03T22:21:46.791575",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_98B57558": {
       "asset_id": "AUDIO_98B57558",
       "filename": "vo_scene2.wav",
-      "path": "source_assets/block-puzzle-burst/voiceovers/vo_scene2.wav",
+      "path": "projects/block-puzzle-burst/raw_input/voiceovers/vo_scene2.wav",
       "sha256": "98b575585fa3ab59553a840d46d52edcb0dfbb05b9df6bbc5faaa3a414425c91",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -636,13 +1446,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:50.370521",
+      "analyzed_at": "2026-12-03T22:21:46.915421",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_ACDEB32F": {
       "asset_id": "AUDIO_ACDEB32F",
       "filename": "vo_scene3_4.wav",
-      "path": "source_assets/block-puzzle-burst/voiceovers/vo_scene3_4.wav",
+      "path": "projects/block-puzzle-burst/raw_input/voiceovers/vo_scene3_4.wav",
       "sha256": "acdeb32fe031bf9804edca3ebbf0fd85e6f86363b1d3c95f48e69de15af074aa",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -703,13 +1513,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:50.533902",
+      "analyzed_at": "2026-12-03T22:21:47.086254",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_D37A02DF": {
       "asset_id": "AUDIO_D37A02DF",
       "filename": "vo_scene7.wav",
-      "path": "source_assets/block-puzzle-burst/voiceovers/vo_scene7.wav",
+      "path": "projects/block-puzzle-burst/raw_input/voiceovers/vo_scene7.wav",
       "sha256": "d37a02df2815f1644b0746aafa1bc0dc346749b5f0ac009ab4b8507eb154f7b8",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -770,13 +1580,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:50.694503",
+      "analyzed_at": "2026-12-03T22:21:47.250285",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_80A69D7B": {
       "asset_id": "AUDIO_80A69D7B",
       "filename": "bgm_modern_corporate_tech.wav",
-      "path": "source_assets/expand-ezisales/music/bgm_modern_corporate_tech.wav",
+      "path": "projects/expand-ezisales/raw_input/music/bgm_modern_corporate_tech.wav",
       "sha256": "80a69d7b0072957155b0089ef583eae5205c13697ed54be52d972cb966a83391",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -852,13 +1662,13 @@
       "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:51.076126",
+      "analyzed_at": "2026-12-03T22:21:47.665662",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_9B676924": {
       "asset_id": "AUDIO_9B676924",
       "filename": "sfx_button_click.wav",
-      "path": "source_assets/expand-ezisales/sound-effects/sfx_button_click.wav",
+      "path": "projects/expand-ezisales/raw_input/sound-effects/sfx_button_click.wav",
       "sha256": "9b6769241c4582be634cfcb8caefd2c3ccc4c54589c0973002522c7460a46554",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -916,13 +1726,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:51.171132",
+      "analyzed_at": "2026-12-03T22:21:47.756387",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_E21CA98B": {
       "asset_id": "AUDIO_E21CA98B",
       "filename": "sfx_notification_chime.wav",
-      "path": "source_assets/expand-ezisales/sound-effects/sfx_notification_chime.wav",
+      "path": "projects/expand-ezisales/raw_input/sound-effects/sfx_notification_chime.wav",
       "sha256": "e21ca98bd623b83bfb870451f608ed4fd1b583f0b297a858c6e3a3dbedff2203",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -980,13 +1790,13 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:51.260434",
+      "analyzed_at": "2026-12-03T22:21:47.846767",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_FEFD2912": {
       "asset_id": "AUDIO_FEFD2912",
       "filename": "ezisales_tut01_voiceover.wav",
-      "path": "source_assets/expand-ezisales/voiceovers/ezisales_tut01_voiceover.wav",
+      "path": "projects/expand-ezisales/raw_input/voiceovers/ezisales_tut01_voiceover.wav",
       "sha256": "fefd2912d2f63f828d122eaee0303e8b8f111a8b39e591932a93cc8ad59dce49",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1060,13 +1870,92 @@
       "clearance_notes": "Studio produced original asset. Cleared for all platforms.",
       "analysis_confidence": "medium",
       "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:15:51.625214",
+      "analyzed_at": "2026-12-03T22:21:48.211787",
+      "analyzer_version": "2.1.0-acoustic"
+    },
+    "AUDIO_BE8A00B9": {
+      "asset_id": "AUDIO_BE8A00B9",
+      "filename": "elevenlabs_jwt_narration_sample.mp3",
+      "path": "projects/tutorial_video_studio/raw_input/elevenlabs_jwt_narration_sample.mp3",
+      "sha256": "be8a00b9238537b6b766644d3c5d528254fd0497f4ee54ec7bdffd7c74ac09a7",
+      "is_duplicate": false,
+      "duplicate_of_asset_id": null,
+      "duration_seconds": 136.098,
+      "format": "mp3",
+      "sample_rate": 44100,
+      "channels": 2,
+      "codec": "mp3",
+      "bitrate": 128032,
+      "file_size_bytes": 2178113,
+      "integrated_lufs": -20.39,
+      "true_peak_dbtp": -3.55,
+      "loudness_range_lu": 3.5,
+      "peak_dbfs": -3.57,
+      "rms_dbfs": -24.38,
+      "clipping_detected": false,
+      "silence_ratio": 0.366,
+      "sound_classification": "voiceover_speech",
+      "bpm": null,
+      "bpm_confidence": "none",
+      "energy_level": "medium",
+      "rhythm_type": "ambient",
+      "key": null,
+      "mood": [
+        "narrative",
+        "relatable",
+        "conversational"
+      ],
+      "vocal_type": "speech",
+      "best_use_cases": [
+        "software_tutorial",
+        "lifestyle_narration",
+        "explainer_voiceover"
+      ],
+      "recommended_projects": [
+        "tutorial_video_studio"
+      ],
+      "recommended_platforms": [
+        "instagram_reels",
+        "facebook_reels",
+        "youtube_shorts",
+        "youtube_tutorials"
+      ],
+      "timeline_structure": [
+        {
+          "section": "intro",
+          "start_sec": 0.0,
+          "end_sec": 3.0,
+          "description": "Opening hook / thematic introduction"
+        },
+        {
+          "section": "main_body",
+          "start_sec": 3.0,
+          "end_sec": 108.88,
+          "description": "Core rhythm / continuous gameplay or demo bed"
+        },
+        {
+          "section": "outro_resolve",
+          "start_sec": 108.88,
+          "end_sec": 136.098,
+          "description": "Call-to-action resolution / decay to silence"
+        }
+      ],
+      "source_type": "USER_SUPPLIED",
+      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
+      "license_status": "NEEDS_REVIEW",
+      "license_source": "User Supplied Sample Library",
+      "commercial_use_allowed": false,
+      "attribution_required": false,
+      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
+      "analysis_confidence": "medium",
+      "analysis_status": "completed",
+      "analyzed_at": "2026-12-03T22:21:54.329552",
       "analyzer_version": "2.1.0-acoustic"
     },
     "AUDIO_C9B3EDFF": {
       "asset_id": "AUDIO_C9B3EDFF",
       "filename": "absolutesound-no-copyright-background-music-559491.mp3",
-      "path": "source_assets/shared/music/absolutesound-no-copyright-background-music-559491.mp3",
+      "path": "projects/_shared/raw_input/music/absolutesound-no-copyright-background-music-559491.mp3",
       "sha256": "c9b3edff93f4ff489bc05f3c64fb088f54fd698b2135781e7eead2b980321364",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1137,7 +2026,7 @@
     "AUDIO_2E409E09": {
       "asset_id": "AUDIO_2E409E09",
       "filename": "alex-morgan-no-copyright-music-578487.mp3",
-      "path": "source_assets/shared/music/alex-morgan-no-copyright-music-578487.mp3",
+      "path": "projects/_shared/raw_input/music/alex-morgan-no-copyright-music-578487.mp3",
       "sha256": "2e409e09b60e90b5d73ed695c8fbd3997ef03c3e4489167e59e5f3452f2127e5",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1208,7 +2097,7 @@
     "AUDIO_794D6896": {
       "asset_id": "AUDIO_794D6896",
       "filename": "andriih-no-copyright-music-601653.mp3",
-      "path": "source_assets/shared/music/andriih-no-copyright-music-601653.mp3",
+      "path": "projects/_shared/raw_input/music/andriih-no-copyright-music-601653.mp3",
       "sha256": "794d68961c45acf8910591ba5f1dbbe2d801a1717330947330f8e5349f4fa50e",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1279,7 +2168,7 @@
     "AUDIO_F0CA9F25": {
       "asset_id": "AUDIO_F0CA9F25",
       "filename": "apalonbeats-no-copyright-music-576332.mp3",
-      "path": "source_assets/shared/music/apalonbeats-no-copyright-music-576332.mp3",
+      "path": "projects/_shared/raw_input/music/apalonbeats-no-copyright-music-576332.mp3",
       "sha256": "f0ca9f256037d641d7aefd6a3febb68c5680ce26f63bf73822d6e1c4780364f7",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1350,7 +2239,7 @@
     "AUDIO_18396EB7": {
       "asset_id": "AUDIO_18396EB7",
       "filename": "apalonbeats-no-copyright-music-597079.mp3",
-      "path": "source_assets/shared/music/apalonbeats-no-copyright-music-597079.mp3",
+      "path": "projects/_shared/raw_input/music/apalonbeats-no-copyright-music-597079.mp3",
       "sha256": "18396eb77d35a0bf853e11f146897fd3fe62c2a6fff1ef92dc76b16b735bd92a",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1421,7 +2310,7 @@
     "AUDIO_E23988CF": {
       "asset_id": "AUDIO_E23988CF",
       "filename": "leberch-no-copyright-music-594951.mp3",
-      "path": "source_assets/shared/music/leberch-no-copyright-music-594951.mp3",
+      "path": "projects/_shared/raw_input/music/leberch-no-copyright-music-594951.mp3",
       "sha256": "e23988cf0ad3fc3e6bfda1a8e835b9ecdf6872f0120f5870795c65c87737137d",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1492,7 +2381,7 @@
     "AUDIO_AEE77C43": {
       "asset_id": "AUDIO_AEE77C43",
       "filename": "loksii-no-copyright-music-211881.mp3",
-      "path": "source_assets/shared/music/loksii-no-copyright-music-211881.mp3",
+      "path": "projects/_shared/raw_input/music/loksii-no-copyright-music-211881.mp3",
       "sha256": "aee77c4344b620df0d17a7019febd3aaa2c788e41d24fd2883b56cb208702282",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1571,7 +2460,7 @@
     "AUDIO_771A5949": {
       "asset_id": "AUDIO_771A5949",
       "filename": "mondamusic-no-copyright-music-597183.mp3",
-      "path": "source_assets/shared/music/mondamusic-no-copyright-music-597183.mp3",
+      "path": "projects/_shared/raw_input/music/mondamusic-no-copyright-music-597183.mp3",
       "sha256": "771a59499e1c6a678907d5666b3e0add4f5ac444e398b0a1e18208d3d74124fb",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1642,7 +2531,7 @@
     "AUDIO_0EB2323E": {
       "asset_id": "AUDIO_0EB2323E",
       "filename": "monume-no-copyright-music-603959.mp3",
-      "path": "source_assets/shared/music/monume-no-copyright-music-603959.mp3",
+      "path": "projects/_shared/raw_input/music/monume-no-copyright-music-603959.mp3",
       "sha256": "0eb2323e2b6750efcbbcef65c78fed41b81a42533929f07b547d136eaf870577",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1713,7 +2602,7 @@
     "AUDIO_5CA9E857": {
       "asset_id": "AUDIO_5CA9E857",
       "filename": "monume-no-copyright-music-629801.mp3",
-      "path": "source_assets/shared/music/monume-no-copyright-music-629801.mp3",
+      "path": "projects/_shared/raw_input/music/monume-no-copyright-music-629801.mp3",
       "sha256": "5ca9e85721d0880e24efb25874874775d20df2a7e34a6b362c0e6b953b0f3b8f",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1784,7 +2673,7 @@
     "AUDIO_07A901E6": {
       "asset_id": "AUDIO_07A901E6",
       "filename": "nastelbom-no-copyright-music-602456.mp3",
-      "path": "source_assets/shared/music/nastelbom-no-copyright-music-602456.mp3",
+      "path": "projects/_shared/raw_input/music/nastelbom-no-copyright-music-602456.mp3",
       "sha256": "07a901e623bef77c3a3108ca83f69b7c2dc2cd6dba9f65475c6bab6225f69060",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1855,7 +2744,7 @@
     "AUDIO_CCB76B9C": {
       "asset_id": "AUDIO_CCB76B9C",
       "filename": "nastelbom-no-copyright-music-606703.mp3",
-      "path": "source_assets/shared/music/nastelbom-no-copyright-music-606703.mp3",
+      "path": "projects/_shared/raw_input/music/nastelbom-no-copyright-music-606703.mp3",
       "sha256": "ccb76b9c6b881b6639de3988532d26bb2492feb315976c888273c7ef594f39d5",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -1926,7 +2815,7 @@
     "AUDIO_5C803A0D": {
       "asset_id": "AUDIO_5C803A0D",
       "filename": "no-copyright-music-2026-acoustic-acoustic-music-611654.mp3",
-      "path": "source_assets/shared/music/no-copyright-music-2026-acoustic-acoustic-music-611654.mp3",
+      "path": "projects/_shared/raw_input/music/no-copyright-music-2026-acoustic-acoustic-music-611654.mp3",
       "sha256": "5c803a0d9417ad02f7ed989b41ebb6239e98e59ff47cb8df0b5c551c135cc5a1",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2005,7 +2894,7 @@
     "AUDIO_78BB7B59": {
       "asset_id": "AUDIO_78BB7B59",
       "filename": "prettyjohn1-no-copyright-music-487929.mp3",
-      "path": "source_assets/shared/music/prettyjohn1-no-copyright-music-487929.mp3",
+      "path": "projects/_shared/raw_input/music/prettyjohn1-no-copyright-music-487929.mp3",
       "sha256": "78bb7b59f2950bf52a9a69084432e3aa45e61a2fdac61c180ab8fd48777f39ce",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2076,7 +2965,7 @@
     "AUDIO_0C06EE23": {
       "asset_id": "AUDIO_0C06EE23",
       "filename": "prettyjohn1-no-copyright-music-591301.mp3",
-      "path": "source_assets/shared/music/prettyjohn1-no-copyright-music-591301.mp3",
+      "path": "projects/_shared/raw_input/music/prettyjohn1-no-copyright-music-591301.mp3",
       "sha256": "0c06ee23ba3d1c5650d05f72c7c8afc20ec167048f7b7c55948bf4482493f82e",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2147,7 +3036,7 @@
     "AUDIO_632A4576": {
       "asset_id": "AUDIO_632A4576",
       "filename": "sigmamusicart-no-copyright-music-537751.mp3",
-      "path": "source_assets/shared/music/sigmamusicart-no-copyright-music-537751.mp3",
+      "path": "projects/_shared/raw_input/music/sigmamusicart-no-copyright-music-537751.mp3",
       "sha256": "632a4576b992926f5ca934c2919561382a1ec34aea13c0e3a1f1c8a8c481b101",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2226,7 +3115,7 @@
     "AUDIO_2E75EFA8": {
       "asset_id": "AUDIO_2E75EFA8",
       "filename": "sigmamusicart-no-copyright-music-604196.mp3",
-      "path": "source_assets/shared/music/sigmamusicart-no-copyright-music-604196.mp3",
+      "path": "projects/_shared/raw_input/music/sigmamusicart-no-copyright-music-604196.mp3",
       "sha256": "2e75efa8e34a789db5e773c7e2757e45a60d39987dd008d5292604bbcbc4bc48",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2302,84 +3191,13 @@
       "analyzed_at": "2026-11-17T10:10:55.846240",
       "analyzer_version": "2.1.0-acoustic"
     },
-    "AUDIO_AC1F9F82": {
-      "asset_id": "AUDIO_AC1F9F82",
-      "filename": "sigmamusicart-no-copyright-music-619322 (1).mp3",
-      "path": "source_assets/shared/music/sigmamusicart-no-copyright-music-619322 (1).mp3",
+    "AUDIO_AC1F9F82_DUP": {
+      "asset_id": "AUDIO_AC1F9F82_DUP",
+      "filename": "sigmamusicart-no-copyright-music-619322.mp3",
+      "path": "projects/_shared/raw_input/music/sigmamusicart-no-copyright-music-619322.mp3",
       "sha256": "ac1f9f8298a2bfbeaae09ca6be179cb5146229a1b9476172ec04c6056648dc85",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
-      "duration_seconds": 107.136,
-      "format": "mp3",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "mp3",
-      "bitrate": 256000,
-      "file_size_bytes": 3428352,
-      "integrated_lufs": -10.46,
-      "true_peak_dbtp": 0.29,
-      "loudness_range_lu": 4.1,
-      "peak_dbfs": 0.0,
-      "rms_dbfs": -13.61,
-      "clipping_detected": false,
-      "silence_ratio": 0.033,
-      "sound_classification": "instrumental_music",
-      "bpm": 69.9,
-      "bpm_confidence": "high",
-      "energy_level": "high",
-      "rhythm_type": "steady_beat",
-      "key": null,
-      "mood": [
-        "energetic",
-        "upbeat"
-      ],
-      "vocal_type": "instrumental",
-      "best_use_cases": [],
-      "recommended_projects": [],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "timeline_structure": [
-        {
-          "section": "intro",
-          "start_sec": 0.0,
-          "end_sec": 3.0,
-          "description": "Opening hook / thematic introduction"
-        },
-        {
-          "section": "main_body",
-          "start_sec": 3.0,
-          "end_sec": 85.71,
-          "description": "Core rhythm / continuous gameplay or demo bed"
-        },
-        {
-          "section": "outro_resolve",
-          "start_sec": 85.71,
-          "end_sec": 107.136,
-          "description": "Call-to-action resolution / decay to silence"
-        }
-      ],
-      "source_type": "USER_SUPPLIED",
-      "license_claim": "USER_DECLARED_NO_COPYRIGHT",
-      "license_status": "NEEDS_REVIEW",
-      "license_source": "User Supplied Sample Library",
-      "commercial_use_allowed": false,
-      "attribution_required": false,
-      "clearance_notes": "User-supplied sample soundtrack. Commercial publishing restricted until provenance clearance is verified.",
-      "analysis_confidence": "medium",
-      "analysis_status": "completed",
-      "analyzed_at": "2026-11-17T10:11:01.149000",
-      "analyzer_version": "2.1.0-acoustic"
-    },
-    "AUDIO_AC1F9F82_DUP1": {
-      "asset_id": "AUDIO_AC1F9F82_DUP1",
-      "filename": "sigmamusicart-no-copyright-music-619322.mp3",
-      "path": "source_assets/shared/music/sigmamusicart-no-copyright-music-619322.mp3",
-      "sha256": "ac1f9f8298a2bfbeaae09ca6be179cb5146229a1b9476172ec04c6056648dc85",
-      "is_duplicate": true,
-      "duplicate_of_asset_id": "AUDIO_AC1F9F82",
       "duration_seconds": 107.136,
       "format": "mp3",
       "sample_rate": 48000,
@@ -2447,7 +3265,7 @@
     "AUDIO_3E566446": {
       "asset_id": "AUDIO_3E566446",
       "filename": "studiokolomna-no-copyright-music-632665.mp3",
-      "path": "source_assets/shared/music/studiokolomna-no-copyright-music-632665.mp3",
+      "path": "projects/_shared/raw_input/music/studiokolomna-no-copyright-music-632665.mp3",
       "sha256": "3e566446752ae129f350d66467f48c2fa13883ed66a4342b03770b751cc19f33",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2518,7 +3336,7 @@
     "AUDIO_64253D28": {
       "asset_id": "AUDIO_64253D28",
       "filename": "sub_clair-no-copyright-music-instrumental-621220.mp3",
-      "path": "source_assets/shared/music/sub_clair-no-copyright-music-instrumental-621220.mp3",
+      "path": "projects/_shared/raw_input/music/sub_clair-no-copyright-music-instrumental-621220.mp3",
       "sha256": "64253d28fec5c3d5615339ce153ceec2448605f011fef027486018b0311a45a8",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2597,7 +3415,7 @@
     "AUDIO_EDE199CA": {
       "asset_id": "AUDIO_EDE199CA",
       "filename": "verclub_music-no-copyright-music-550940.mp3",
-      "path": "source_assets/shared/music/verclub_music-no-copyright-music-550940.mp3",
+      "path": "projects/_shared/raw_input/music/verclub_music-no-copyright-music-550940.mp3",
       "sha256": "ede199ca2f861717e89ee00ec2b80825c45ff2ee854cb676ae08f88193b13cc2",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2668,7 +3486,7 @@
     "AUDIO_AFBF2B76": {
       "asset_id": "AUDIO_AFBF2B76",
       "filename": "vibemode-no-copyright-music-581670.mp3",
-      "path": "source_assets/shared/music/vibemode-no-copyright-music-581670.mp3",
+      "path": "projects/_shared/raw_input/music/vibemode-no-copyright-music-581670.mp3",
       "sha256": "afbf2b76e357e5ee955d312ea431e6bb53be382c8e57139e4aee70f90de8ff84",
       "is_duplicate": false,
       "duplicate_of_asset_id": null,
@@ -2735,467 +3553,7 @@
       "analysis_status": "completed",
       "analyzed_at": "2026-11-17T10:11:23.143816",
       "analyzer_version": "2.1.0-acoustic"
-    },
-    "AUDIO_BPB_GROWTH_D01": {
-      "asset_id": "AUDIO_BPB_GROWTH_D01",
-      "filename": "bgm_growth_day01_playful.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day01_playful.wav",
-      "sha256": "2d630746724f574954c5e6fad1ea1c9e048efe78c27157d72206570a6eb0d1ad",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 23.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4416044,
-      "sound_classification": "instrumental_music",
-      "bpm": 120.0,
-      "energy_level": "medium_high",
-      "mood": [
-        "playful",
-        "cheerful",
-        "curious",
-        "upbeat",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day01_audio.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-01T13:30:35.868084"
-    },
-    "AUDIO_BPB_GROWTH_D02": {
-      "asset_id": "AUDIO_BPB_GROWTH_D02",
-      "filename": "bgm_growth_day02_onemoremove.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day02_onemoremove.wav",
-      "sha256": "409c0b99bb876cf668d35336aee1999a050c64228c3987b42f3f933420419197",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 23.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4416044,
-      "sound_classification": "instrumental_music",
-      "bpm": 120.0,
-      "energy_level": "relaxed_to_upbeat",
-      "mood": [
-        "warm",
-        "relatable",
-        "cheerful",
-        "playful",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day02_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-01T15:03:17.707635"
-    },
-    "AUDIO_BPB_GROWTH_D03": {
-      "asset_id": "AUDIO_BPB_GROWTH_D03",
-      "filename": "bgm_growth_day03_perfectclear.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day03_perfectclear.wav",
-      "sha256": "a49f99627b83e996004726f990441f1c64f5d96576756e0fa21d95e442d05984",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 18.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 3456044,
-      "sound_classification": "instrumental_music",
-      "bpm": 120.0,
-      "energy_level": "building_to_energetic",
-      "mood": [
-        "anticipation",
-        "satisfying",
-        "playful",
-        "cheerful",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day03_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-01T17:43:49.802482"
-    },
-    "AUDIO_BPB_GROWTH_D04": {
-      "asset_id": "AUDIO_BPB_GROWTH_D04",
-      "filename": "bgm_growth_day04_puzzlebreak.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day04_puzzlebreak.wav",
-      "sha256": "32ce15cf302fa501da5b537bd1ca8125e733cfc2fa5d374a8c71ffd9dc921b8e",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 26.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4992044,
-      "sound_classification": "instrumental_music",
-      "bpm": 120.0,
-      "energy_level": "reflective_to_cheerful",
-      "mood": [
-        "reflective",
-        "warm",
-        "relatable",
-        "cheerful",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day04_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-01T20:38:54.559630"
-    },
-    "AUDIO_BPB_GROWTH_D05": {
-      "asset_id": "AUDIO_BPB_GROWTH_D05",
-      "filename": "bgm_growth_day05_threeblocks.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day05_threeblocks.wav",
-      "sha256": "01e5e1d659e42544ce3efba34bd894959dcef31675ff2489ee553a683c26e082",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 23.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4416044,
-      "sound_classification": "instrumental_music",
-      "bpm": 120.0,
-      "energy_level": "suspense_to_payoff",
-      "mood": [
-        "suspenseful",
-        "curious",
-        "playful",
-        "satisfying",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day05_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-01T20:39:00.300945"
-    },
-    "AUDIO_BPB_GROWTH_D06": {
-      "asset_id": "AUDIO_BPB_GROWTH_D06",
-      "filename": "bgm_growth_day06_onemove.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day06_onemove.wav",
-      "sha256": "762f10d3554bf01b9a16a5ec79f54872eb0b27f57129b56842eeecd652908125",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 23.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4416044,
-      "sound_classification": "instrumental_music",
-      "bpm": 120.0,
-      "energy_level": "suspense_to_triumphant_payoff",
-      "mood": [
-        "suspenseful",
-        "cinematic",
-        "puzzle",
-        "satisfying",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day06_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-01T21:04:44.853360"
-    },
-    "AUDIO_BPB_GROWTH_D07": {
-      "asset_id": "AUDIO_BPB_GROWTH_D07",
-      "filename": "bgm_growth_day07_perfectcombo.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day07_perfectcombo.wav",
-      "sha256": "3a443f248bb16f24c8cbac028c9a7021ad5816d4076038bf6ef7bed424699a7c",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 23.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4416044,
-      "sound_classification": "instrumental_music",
-      "bpm": 120.0,
-      "energy_level": "curiosity_to_satisfying_payoff",
-      "mood": [
-        "curious",
-        "building",
-        "satisfying",
-        "triumphant",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day07_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-01T23:27:00.500377"
-    },
-    "AUDIO_BPB_GROWTH_D08": {
-      "asset_id": "AUDIO_BPB_GROWTH_D08",
-      "filename": "bgm_growth_day08_highscore.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day08_highscore.wav",
-      "sha256": "9d3b183feed812bc2fdac8cd5098652cc36fe82ce25bdc586254705014251cce",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 23.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4416044,
-      "sound_classification": "instrumental_music",
-      "bpm": 124.0,
-      "energy_level": "energetic_motivational",
-      "mood": [
-        "energetic",
-        "motivational",
-        "competitive",
-        "upbeat",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day08_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-02T08:42:24.550244"
-    },
-    "AUDIO_BPB_GROWTH_D09": {
-      "asset_id": "AUDIO_BPB_GROWTH_D09",
-      "filename": "bgm_growth_day09_favbreak.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day09_favbreak.wav",
-      "sha256": "5a711afc65d939b5116ab78790b397021189c4ae7d4ab793b361eb9a696feadc",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 23.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 4416044,
-      "sound_classification": "instrumental_music",
-      "bpm": 114.0,
-      "energy_level": "relaxed_to_playful",
-      "mood": [
-        "relatable",
-        "warm",
-        "relaxed",
-        "playful",
-        "casual_gaming"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day09_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-02T08:55:16.114991"
-    },
-    "AUDIO_BPB_GROWTH_D10": {
-      "asset_id": "AUDIO_BPB_GROWTH_D10",
-      "filename": "bgm_growth_day10_milestone.wav",
-      "path": "source_assets/block-puzzle-burst/music/bgm_growth_day10_milestone.wav",
-      "sha256": "c1c815738514cec5ae5f7dd1e173687b728a9798c7a1017f661dfa0d2a45341e",
-      "is_duplicate": false,
-      "duplicate_of_asset_id": null,
-      "duration_seconds": 27.0,
-      "format": "wav",
-      "sample_rate": 48000,
-      "channels": 2,
-      "codec": "pcm_s16le",
-      "bitrate": 1536000,
-      "file_size_bytes": 5184044,
-      "sound_classification": "instrumental_music",
-      "bpm": 126.0,
-      "energy_level": "energetic_milestone",
-      "mood": [
-        "energetic",
-        "challenging",
-        "strategic",
-        "rewarding",
-        "milestone"
-      ],
-      "recommended_projects": [
-        "block-puzzle-burst"
-      ],
-      "recommended_platforms": [
-        "instagram_reels",
-        "facebook_reels",
-        "youtube_shorts"
-      ],
-      "source_type": "STUDIO_ORIGINAL",
-      "license_claim": "INTERNAL_CREATIVE_WORK",
-      "license_status": "VERIFIED_COMMERCIAL_USE",
-      "license_source": "Pyapiras Studio Production",
-      "commercial_use_allowed": true,
-      "attribution_required": false,
-      "provenance": {
-        "license_status": "VERIFIED_COMMERCIAL_USE",
-        "license_source": "Pyapiras Studio Internal Synthesis (generate_bpb_day10_assets.py)",
-        "commercial_use_allowed": true,
-        "attribution_required": false
-      },
-      "analyzed_at": "2026-12-02T09:07:27.293475"
     }
   },
-  "updated_at": "2026-11-17T10:15:53.177162"
+  "updated_at": "2026-12-03T22:21:54.331655"
 }

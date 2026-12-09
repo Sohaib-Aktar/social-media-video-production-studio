@@ -18,13 +18,16 @@ from datetime import datetime
 from typing import Dict, Any, List, Optional, Tuple
 from PIL import Image
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+from studio_paths import DATA_DIR as STUDIO_DATA_DIR, PROJECTS_DIR, REPO_ROOT, SCRIPTS_DIR, STUDIO_DIR
+
+WORKSPACE_ROOT = REPO_ROOT
+if SCRIPTS_DIR not in sys.path:
+    sys.path.append(SCRIPTS_DIR)
 from media_engine import inspect_media, get_ffprobe_cmd, get_ffmpeg_cmd, run_command
 
-RAW_FILES_DIR = os.path.join(WORKSPACE_ROOT, "Raw_input_files")
-SOURCE_ASSETS_DIR = os.path.join(WORKSPACE_ROOT, "source_assets")
-DATA_DIR = os.path.join(WORKSPACE_ROOT, "data")
+RAW_FILES_DIR = PROJECTS_DIR
+SOURCE_ASSETS_DIR = PROJECTS_DIR
+DATA_DIR = STUDIO_DATA_DIR
 FOOTAGE_CATALOG_PATH = os.path.join(DATA_DIR, "footage_catalog.json")
 MEDIA_CATALOG_PATH = os.path.join(DATA_DIR, "media_catalog.json")
 
@@ -220,8 +223,15 @@ def build_media_catalog(root_dir: str = SOURCE_ASSETS_DIR, project_filter: Optio
             full_path = os.path.join(root, f)
             rel_path = os.path.relpath(full_path, WORKSPACE_ROOT).replace("\\", "/")
             parts = rel_path.split("/")
-            project = parts[1] if len(parts) > 1 else "unknown"
-            category = parts[2] if len(parts) > 2 else "other"
+            # Supports both projects/<project>/raw_input/... and legacy <root>/<project>/<category>/...
+            if parts[0] == "projects" and len(parts) >= 3:
+                if parts[2] not in ("raw_input", "reference"):
+                    continue
+                project = parts[1]
+                category = parts[3] if len(parts) > 3 else parts[2]
+            else:
+                project = parts[1] if len(parts) > 1 else "unknown"
+                category = parts[2] if len(parts) > 2 else "other"
 
             if project_filter and project.lower() != project_filter.lower():
                 continue

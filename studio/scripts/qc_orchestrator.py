@@ -19,7 +19,7 @@ import datetime
 from typing import Dict, Any, List, Optional
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from media_engine import inspect_media
 from export_validator import ExportValidator
@@ -125,7 +125,7 @@ class QCOrchestrator:
         qc_job_id = f"QC_{project_slug.upper()}_{cid}_{ts}_{uuid.uuid4().hex[:6].upper()}"
 
         out_qc_dir = os.path.abspath(
-            qc_dir or os.path.join(WORKSPACE_ROOT, "outputs", project_slug, "qc_runs", cid, "qc")
+            qc_dir or os.path.join(os.path.dirname(WORKSPACE_ROOT), "projects", project_slug, "outputs", "qc_runs", cid, "qc")
         )
         os.makedirs(out_qc_dir, exist_ok=True)
 

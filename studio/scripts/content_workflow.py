@@ -12,7 +12,7 @@ from datetime import datetime
 from typing import Dict, Any
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from media_engine import process_manifest, inspect_media
 from qc_verifier import verify_content
 
@@ -39,13 +39,14 @@ def execute_content_workflow(
     7. Generate approval record
     """
     # 1. Project Profile Verification
-    project_dir = os.path.join(WORKSPACE_ROOT, "projects", project_slug)
+    repo_root = os.path.dirname(WORKSPACE_ROOT)
+    project_dir = os.path.join(repo_root, "projects", project_slug)
     profile_path = os.path.join(project_dir, "PROJECT_PROFILE.md")
     if not os.path.exists(profile_path):
         raise FileNotFoundError(f"Project profile missing: {profile_path}")
 
     # 2. Output Directory Setup
-    out_dir = os.path.join(WORKSPACE_ROOT, "outputs", project_slug, campaign_slug, content_id)
+    out_dir = os.path.join(project_dir, "outputs", campaign_slug, content_id)
     final_dir = os.path.join(out_dir, "final")
     captions_dir = os.path.join(out_dir, "captions")
     os.makedirs(final_dir, exist_ok=True)

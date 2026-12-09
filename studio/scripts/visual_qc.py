@@ -19,7 +19,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from media_engine import get_ffmpeg_cmd, inspect_media
 
 WIN_OCR_SCRIPT = os.path.join(WORKSPACE_ROOT, "scripts", "win_ocr.ps1")
@@ -109,7 +109,6 @@ class VisualQC:
         ])
         stderr = res.stderr or ""
         starts = [float(x) for x in re.findall(r"freeze_start:\s*([0-9.]+)", stderr)]
-        ends = re.findall(r"freeze_duration:\s*([0-9.]+)\s+freeze_end:\s*([0-9.]+)", stderr)
         # FFmpeg prints freeze_duration and freeze_end on consecutive lines
         durs = [float(x) for x in re.findall(r"freeze_duration:\s*([0-9.]+)", stderr)]
         end_ts = [float(x) for x in re.findall(r"freeze_end:\s*([0-9.]+)", stderr)]
@@ -119,6 +118,141 @@ class VisualQC:
             en = end_ts[idx] if idx < len(end_ts) else -1.0
             events.append({"start": round(st, 3), "end": round(en, 3), "duration": round(dur, 3)})
         return events
+
+    def detect_white_or_blank_frames(self, abs_path: str, sample_fps: float = 1.0) -> Dict[str, Any]:
+        """Detect black, overexposed white, or uniform blank frames via OpenCV."""
+        import cv2
+
+        cap = cv2.VideoCapture(abs_path)
+        if not cap.isOpened():
+            return {"error": f"Failed to open video: {abs_path}", "black_frames": [], "white_frames": [], "blank_frames": []}
+
+        fps = float(cap.get(cv2.CAP_PROP_FPS) or 30.0)
+        total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
+        step = max(1, int(round(fps / max(0.2, sample_fps))))
+
+        black_ts: List[float] = []
+        white_ts: List[float] = []
+        blank_ts: List[float] = []
+        sampled = 0
+        try:
+            idx = 0
+            while idx < max(1, total_frames):
+                cap.set(cv2.CAP_PROP_POS_FRAMES, idx)
+                ok, frame = cap.read()
+                if not ok or frame is None:
+                    break
+                sampled += 1
+                gray = cv2.cvtColor(cv2.resize(frame, (160, 90)), cv2.COLOR_BGR2GRAY)
+                mean_val = float(np.mean(gray))
+                std_val = float(np.std(gray))
+                ts = round(idx / max(1.0, fps), 2)
+                if mean_val <= 12.0 and std_val <= 6.0:
+                    black_ts.append(ts)
+                elif mean_val >= 242.0 and std_val <= 6.0:
+                    white_ts.append(ts)
+                elif std_val <= 3.5:
+                    blank_ts.append(ts)
+                idx += step
+        finally:
+            cap.release()
+
+        return {
+            "sampled_frames": sampled,
+            "black_frames": black_ts,
+            "white_frames": white_ts,
+            "blank_frames": blank_ts,
+        }
+
+    def detect_render_gaps(self, abs_path: str) -> Dict[str, Any]:
+        """Check video packet PTS continuity via ffprobe for unexpected rendering gaps."""
+        from media_engine import get_ffprobe_cmd
+
+        cmd = get_ffprobe_cmd() + [
+            "-v", "error",
+            "-select_streams", "v:0",
+            "-show_entries", "packet=pts_time",
+            "-of", "csv=p=0",
+            abs_path,
+        ]
+        res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        pts_list: List[float] = []
+        for line in (res.stdout or "").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                pts_list.append(float(line.split(",")[0]))
+            except ValueError:
+                continue
+
+        pts_list.sort()
+        gaps: List[Dict[str, float]] = []
+        if len(pts_list) >= 3:
+            diffs = [pts_list[i] - pts_list[i - 1] for i in range(1, len(pts_list)) if pts_list[i] > pts_list[i - 1]]
+            median_dt = sorted(diffs)[len(diffs) // 2] if diffs else (1.0 / 30.0)
+            threshold = max(0.25, median_dt * 4.0)
+            for i in range(1, len(pts_list)):
+                dt = pts_list[i] - pts_list[i - 1]
+                if dt > threshold:
+                    gaps.append({
+                        "start": round(pts_list[i - 1], 3),
+                        "end": round(pts_list[i], 3),
+                        "gap_seconds": round(dt, 3),
+                    })
+        return {"packet_count": len(pts_list), "gaps": gaps}
+
+    def detect_unwanted_watermarks(self, abs_path: str) -> Dict[str, Any]:
+        """
+        Inspect corner bands across start/mid/end frames for persistent static high-contrast
+        corner overlays that may indicate unwanted third-party watermarks.
+        """
+        import cv2
+
+        cap = cv2.VideoCapture(abs_path)
+        if not cap.isOpened():
+            return {"checked": False, "suspected_corners": []}
+
+        total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) or 0)
+        sample_indices = [int(total * 0.15), int(total * 0.5), int(total * 0.85)] if total >= 10 else [0]
+        corner_names = ("top_left", "top_right", "bottom_left", "bottom_right")
+        corner_scores: Dict[str, List[float]] = {c: [] for c in corner_names}
+        corner_crops: Dict[str, List[np.ndarray]] = {c: [] for c in corner_names}
+
+        try:
+            for idx in sample_indices:
+                cap.set(cv2.CAP_PROP_POS_FRAMES, max(0, idx))
+                ok, frame = cap.read()
+                if not ok or frame is None:
+                    continue
+                gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+                h, w = gray.shape
+                ch, cw = max(16, int(h * 0.12)), max(16, int(w * 0.22))
+                crops = {
+                    "top_left": gray[0:ch, 0:cw],
+                    "top_right": gray[0:ch, w - cw:w],
+                    "bottom_left": gray[h - ch:h, 0:cw],
+                    "bottom_right": gray[h - ch:h, w - cw:w],
+                }
+                for name, crop in crops.items():
+                    edges = cv2.Canny(crop, 100, 200)
+                    edge_ratio = float(np.count_nonzero(edges)) / max(1, edges.size)
+                    corner_scores[name].append(edge_ratio)
+                    corner_crops[name].append(cv2.resize(crop, (64, 32)))
+        finally:
+            cap.release()
+
+        suspected: List[str] = []
+        for name in corner_names:
+            scores = corner_scores[name]
+            crops = corner_crops[name]
+            if len(scores) >= 2 and min(scores) >= 0.08:
+                # Static persistent corner graphic across distant timestamps
+                diffs = [float(np.mean(cv2.absdiff(crops[0], crops[i]))) for i in range(1, len(crops))]
+                if max(diffs) < 8.0:
+                    suspected.append(name)
+
+        return {"checked": True, "suspected_corners": suspected}
 
     def detect_scene_changes(self, abs_path: str) -> List[float]:
         res = self._run_ffmpeg([

@@ -35,7 +35,6 @@ export const DayFourOfflineReelContent: React.FC<DayFourOfflineReelProps> = ({
   closingCta = "Play Free Today 🧩",
 }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
 
   // Initial smooth fade in
   const initialFadeIn = interpolate(frame, [0, 10], [0, 1], {

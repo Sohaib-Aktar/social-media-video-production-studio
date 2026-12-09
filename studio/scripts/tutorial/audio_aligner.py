@@ -18,7 +18,7 @@ import argparse
 from typing import Dict, Any, List, Optional, Tuple
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from media_engine import get_ffprobe_cmd
 
 
@@ -260,6 +260,26 @@ class AudioAligner:
 
         print(f"[OK] Alignment complete! Confidence: {confidence}%. Report saved: {report_path}")
         return alignment_data
+
+    def align_with_asr(
+        self,
+        audio_path: str,
+        language: Optional[str] = None,
+        model_size: Optional[str] = None,
+        fps: int = 30,
+        max_seconds: Optional[float] = None,
+    ) -> Dict[str, Any]:
+        """Transcribe and word-align existing audio via faster-whisper."""
+        from voice_sync_engine import transcribe_and_align
+
+        return transcribe_and_align(
+            media_path=audio_path,
+            output_dir=self.production_dir,
+            language=language,
+            model_size=model_size,
+            fps=fps,
+            max_seconds=max_seconds,
+        )
 
 
 def main():

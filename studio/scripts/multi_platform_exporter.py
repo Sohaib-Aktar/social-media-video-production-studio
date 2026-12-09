@@ -27,7 +27,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import Dict, Any, List, Optional, Tuple
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from media_engine import get_ffmpeg_cmd, inspect_media
 from reframing_engine import ReframingEngine, ReframeStrategy
@@ -512,7 +512,7 @@ class MultiPlatformExporter:
         cid = content_id or (manifest.get("content_id") if manifest else None) or os.path.splitext(os.path.basename(abs_master))[0]
 
         export_root = os.path.abspath(
-            output_root or os.path.join(WORKSPACE_ROOT, "outputs", proj, camp, cid)
+            output_root or os.path.join(os.path.dirname(WORKSPACE_ROOT), "projects", proj, "outputs", camp, cid)
         )
         master_dir = os.path.join(export_root, "master")
         previews_dir = os.path.join(export_root, "previews")

@@ -25,7 +25,7 @@ from typing import Dict, Any, List
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TUTORIAL_ROOT = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio")
 PRODUCTIONS_DIR = os.path.join(TUTORIAL_ROOT, "productions")
-OUTPUTS_DIR = os.path.join(WORKSPACE_ROOT, "outputs", "tutorial_video_studio", "productions")
+OUTPUTS_DIR = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio", "outputs", "productions")
 
 
 def compute_sha256(filepath: str) -> str:

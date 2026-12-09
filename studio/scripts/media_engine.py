@@ -21,9 +21,11 @@ import subprocess
 import argparse
 from typing import List, Dict, Any, Optional
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MY_VIDEO_DIR = os.path.join(WORKSPACE_ROOT, "my-video")
-CONFIG_DIR = os.path.join(WORKSPACE_ROOT, "config", "platform_presets")
+from studio_paths import CONFIG_DIR as STUDIO_CONFIG_DIR, REMOTION_DIR, REPO_ROOT, STUDIO_DIR
+
+WORKSPACE_ROOT = REPO_ROOT
+MY_VIDEO_DIR = REMOTION_DIR
+CONFIG_DIR = os.path.join(STUDIO_CONFIG_DIR, "platform_presets")
 
 
 def get_ffmpeg_cmd() -> List[str]:

@@ -40,7 +40,6 @@ export const BPB_DAY08_CONFIG = {
 };
 
 // Scene frame boundaries (30fps)
-const S1_START = 0;        // 0.00s — Opening Hook ("THINK YOU CAN BEAT YOUR HIGH SCORE?")
 const S1_FOCUS_END = 25;   // 0.83s — Hand-off from phone focus to splash reveal
 const S1_END = 90;         // 3.00s
 const S2_START = 90;       // 3.00s — Challenge Intro ("EVERY PLAYER HAS A PERSONAL BEST...")

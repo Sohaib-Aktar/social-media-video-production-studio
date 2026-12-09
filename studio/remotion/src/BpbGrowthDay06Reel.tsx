@@ -36,7 +36,6 @@ export const BPB_DAY06_CONFIG = {
 };
 
 // Scene frame boundaries (30fps)
-const S1_START = 0;       // 0.00s — Hook ("ONE MOVE..." / "CAN CHANGE EVERYTHING!")
 const S1_FOCUS_END = 25;  // 0.83s — Hand-off from phone focus to splash reveal
 const S1_END = 90;        // 3.00s
 const S2_START = 90;      // 3.00s — Build Suspense ("THE BOARD IS ALMOST FULL...")
@@ -58,7 +57,6 @@ const VIEWPORT = {
 
 export const BpbGrowthDay06ReelContent: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
 
   const genFocusSrc = staticFile("bpb_day06/day06_gen_focus.mp4");
   const genSplashSrc = staticFile("bpb_day06/day06_gen_splash.mp4");

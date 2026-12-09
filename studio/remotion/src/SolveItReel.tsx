@@ -2,7 +2,6 @@ import React from "react";
 import {
   AbsoluteFill,
   Composition,
-  Easing,
   Freeze,
   interpolate,
   OffthreadVideo,
@@ -375,7 +374,6 @@ const ThinkingScene: React.FC = () => {
 
   // 5 dots, each active for 30 frames (1 second each)
   const activeDot = Math.floor(frame / 30); // 0,1,2,3,4
-  const dotProgress = (frame % 30) / 30;
 
   const entrance = spring({ frame, fps, config: SPRING_PRESETS.pop });
   const thinkingPulse = 1 + Math.sin(frame * 0.12) * 0.02;
@@ -509,7 +507,6 @@ const ThinkingScene: React.FC = () => {
           {[0, 1, 2, 3, 4].map((i) => {
             const isActive = i === activeDot;
             const isPast = i < activeDot;
-            const isFuture = i > activeDot;
 
             return (
               <div

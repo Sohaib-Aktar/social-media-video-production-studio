@@ -40,7 +40,8 @@ import asset_migrator
 import media_intake
 
 DATA_DIR = os.path.join(WORKSPACE_ROOT, "data")
-SOURCE_ASSETS_DIR = os.path.join(WORKSPACE_ROOT, "source_assets")
+REPO_ROOT = os.path.dirname(WORKSPACE_ROOT)
+RAW_INPUT_DIR = os.path.join(REPO_ROOT, "projects", "block-puzzle-burst", "raw_input")
 
 
 class TestPhase2IntakeAndAudio(unittest.TestCase):
@@ -57,7 +58,7 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
     def test_01_video_metadata_extraction(self):
         """Verifies deep inspection of video assets (dimensions, duration, codecs)."""
         video_path = os.path.join(
-            SOURCE_ASSETS_DIR, "block-puzzle-burst", "gameplay", "recording_3.mp4"
+            RAW_INPUT_DIR, "gameplay", "recording_3.mp4"
         )
         self.assertTrue(os.path.isfile(video_path), f"Sample video missing: {video_path}")
 
@@ -79,7 +80,7 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
         """Verifies image inspection, alpha channel transparency, and category."""
         # Test transparent PNG logo
         logo_path = os.path.join(
-            SOURCE_ASSETS_DIR, "block-puzzle-burst", "logos", "icon_block_game.png"
+            RAW_INPUT_DIR, "logos", "icon_block_game.png"
         )
         self.assertTrue(os.path.isfile(logo_path), f"Logo missing: {logo_path}")
 
@@ -95,7 +96,7 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
 
         # Test opaque JPG screenshot
         screen_path = os.path.join(
-            SOURCE_ASSETS_DIR, "block-puzzle-burst", "screenshots", "sample_1.jpg"
+            RAW_INPUT_DIR, "screenshots", "sample_1.jpg"
         )
         self.assertTrue(os.path.isfile(screen_path), f"Screenshot missing: {screen_path}")
 
@@ -110,7 +111,7 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
     def test_03_audio_stream_metadata_and_ebur128(self):
         """Verifies audio container parsing and broadcast EBU R128 loudness metrics."""
         audio_path = os.path.join(
-            SOURCE_ASSETS_DIR, "block-puzzle-burst", "music", "bgm_upbeat_puzzle_bounce.wav"
+            RAW_INPUT_DIR, "music", "bgm_upbeat_puzzle_bounce.wav"
         )
         self.assertTrue(os.path.isfile(audio_path), f"Audio missing: {audio_path}")
 
@@ -134,7 +135,7 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
     def test_04_acoustic_analysis_and_bpm_estimation(self):
         """Verifies acoustic waveform computation and envelope autocorrelation BPM."""
         audio_path = os.path.join(
-            SOURCE_ASSETS_DIR, "block-puzzle-burst", "music", "bgm_upbeat_puzzle_bounce.wav"
+            RAW_INPUT_DIR, "music", "bgm_upbeat_puzzle_bounce.wav"
         )
         samples, sr = audio_analyzer.load_pcm_samples(audio_path)
         self.assertGreater(len(samples), 0)
@@ -232,15 +233,17 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
     # -------------------------------------------------------------------------
     def test_08_duplicate_detection_via_sha256(self):
         """Verifies byte-level SHA-256 duplicate detection across directories."""
-        raw_rec1 = os.path.join(WORKSPACE_ROOT, "Raw_input_files", "recording_1.mp4")
-        public_rec1 = os.path.join(WORKSPACE_ROOT, "my-video", "public", "gameplay.mp4")
-
+        import shutil
+        import tempfile
+        raw_rec1 = os.path.join(RAW_INPUT_DIR, "gameplay", "recording_1.mp4")
         self.assertTrue(os.path.isfile(raw_rec1))
-        self.assertTrue(os.path.isfile(public_rec1))
 
-        sha_raw = footage_analyzer.calculate_sha256(raw_rec1)
-        sha_public = footage_analyzer.calculate_sha256(public_rec1)
-        self.assertEqual(sha_raw, sha_public)
+        with tempfile.TemporaryDirectory(prefix="sha_dup_") as tmpdir:
+            dup_copy = os.path.join(tmpdir, "gameplay_copy.mp4")
+            shutil.copy2(raw_rec1, dup_copy)
+            sha_raw = footage_analyzer.calculate_sha256(raw_rec1)
+            sha_copy = footage_analyzer.calculate_sha256(dup_copy)
+            self.assertEqual(sha_raw, sha_copy)
 
         # Check migration log records duplicate
         mig_log_path = os.path.join(DATA_DIR, "migration_log.json")
@@ -265,7 +268,7 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
 
         # Unsupported extension in analyze CLI
         cmd = [sys.executable, os.path.join(SCRIPTS_DIR, "media_intake.py"), "analyze", "README.md"]
-        res = subprocess.run(cmd, cwd=WORKSPACE_ROOT, capture_output=True, text=True)
+        res = subprocess.run(cmd, cwd=REPO_ROOT, capture_output=True, text=True)
         self.assertNotEqual(res.returncode, 0)
         self.assertIn("Unsupported file format", res.stderr)
         print("  [PASS] Test 9: Corrupted & unsupported file handling verified.")
@@ -339,18 +342,25 @@ class TestPhase2IntakeAndAudio(unittest.TestCase):
             cat = json.load(f)
 
         duplicates = [a for a in cat["assets"].values() if a.get("is_duplicate")]
-        self.assertGreaterEqual(len(duplicates), 1)
-
-        for dup in duplicates:
-            # Self-reference prevention
-            self.assertNotEqual(dup["asset_id"], dup["duplicate_of_asset_id"])
-            # Canonical asset existence
-            canonical_id = dup["duplicate_of_asset_id"]
-            self.assertIn(canonical_id, cat["assets"])
-            canonical = cat["assets"][canonical_id]
-            self.assertFalse(canonical.get("is_duplicate"))
-            self.assertIsNone(canonical.get("duplicate_of_asset_id"))
-            self.assertEqual(dup["sha256"], canonical["sha256"])
+        if duplicates:
+            for dup in duplicates:
+                # Self-reference prevention
+                self.assertNotEqual(dup["asset_id"], dup["duplicate_of_asset_id"])
+                # Canonical asset existence
+                canonical_id = dup["duplicate_of_asset_id"]
+                self.assertIn(canonical_id, cat["assets"])
+                canonical = cat["assets"][canonical_id]
+                self.assertFalse(canonical.get("is_duplicate"))
+                self.assertIsNone(canonical.get("duplicate_of_asset_id"))
+                self.assertEqual(dup["sha256"], canonical["sha256"])
+        else:
+            # Workspace was deduplicated; verify canonical/duplicate SHA-256 uniqueness across all catalog assets
+            seen_sha = {}
+            for aid, item in cat["assets"].items():
+                self.assertIsNone(item.get("duplicate_of_asset_id"))
+                sha = item["sha256"]
+                self.assertNotIn(sha, seen_sha, f"Undetected duplicate SHA-256: {aid} vs {seen_sha.get(sha)}")
+                seen_sha[sha] = aid
         print("  [PASS] Test 13: Duplicate canonical reference integrity verified.")
 
     # -------------------------------------------------------------------------

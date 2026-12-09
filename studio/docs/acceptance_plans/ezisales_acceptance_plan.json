@@ -1,0 +1,286 @@
+{
+  "plan_id": "PLAN_EXPAND-EZISALES_20261208_165115",
+  "created_at": "2026-12-08T16:51:15.250781",
+  "brief": {
+    "raw_input": "Create a 60-second 16:9 landscape software tutorial for Expand eziSales. Objective: Explain one useful eziSales feature through a clear demonstration. Audience: Sales representatives and business users. Format: 16:9 landscape. Tone: Professional, simple, educational. Language: English.",
+    "project": "expand-ezisales",
+    "campaign": "planned-campaign",
+    "objective": "tutorial_explainer",
+    "target_audience": "B2B distributors and sales teams",
+    "platform": "youtube_standard",
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "expected_duration_seconds": 60.0,
+    "language": "en",
+    "tone": "educational_clear",
+    "cta": "Subscribe for more",
+    "branding_required": true,
+    "requested_composition": null,
+    "restrictions": {},
+    "assumptions": [
+      "Assumed expected_duration_seconds=60.0s from platform default.",
+      "Assumed language='en' (English).",
+      "Inferred target_audience='B2B distributors and sales teams' from project/brief.",
+      "Assumed default CTA='Subscribe for more'."
+    ],
+    "unresolved_requirements": []
+  },
+  "creative_direction": {
+    "tone": "educational_clear",
+    "hook_style": "clarity",
+    "storytelling_arc": [
+      "Hook",
+      "Core Demonstration",
+      "Closing CTA"
+    ]
+  },
+  "selected_assets": [
+    {
+      "asset_id": "AUDIO_80A69D7B",
+      "asset_type": "audio",
+      "file_path": "projects/expand-ezisales/raw_input/music/bgm_modern_corporate_tech.wav",
+      "exists_on_disk": true,
+      "project": "expand-ezisales",
+      "duration_seconds": 15.0,
+      "resolution": null,
+      "reason": "duration 15.0s; belongs to expand-ezisales",
+      "limitations": null
+    },
+    {
+      "asset_id": "AUDIO_FEFD2912",
+      "asset_type": "audio",
+      "file_path": "projects/expand-ezisales/raw_input/voiceovers/ezisales_tut01_voiceover.wav",
+      "exists_on_disk": true,
+      "project": "expand-ezisales",
+      "duration_seconds": 14.093,
+      "resolution": null,
+      "reason": "duration 14.1s; belongs to expand-ezisales",
+      "limitations": null
+    }
+  ],
+  "reference_analyses": [],
+  "missing_assets": {
+    "available_assets": [
+      {
+        "asset_id": "AUDIO_80A69D7B",
+        "asset_type": "audio",
+        "file_path": "projects/expand-ezisales/raw_input/music/bgm_modern_corporate_tech.wav"
+      },
+      {
+        "asset_id": "AUDIO_FEFD2912",
+        "asset_type": "audio",
+        "file_path": "projects/expand-ezisales/raw_input/voiceovers/ezisales_tut01_voiceover.wav"
+      }
+    ],
+    "can_be_generated": [
+      {
+        "item": "narration_audio",
+        "method": "ElevenLabs TTS / voice_sync_engine.py",
+        "language": "en"
+      },
+      {
+        "item": "synchronized_captions",
+        "method": "voice_sync_engine.py -> SRT + _sync.json + SyncedCaptions.tsx"
+      }
+    ],
+    "must_be_supplied_by_user": [
+      {
+        "item": "primary_video_footage",
+        "reason": "No verified video footage found in SQLite for project 'expand-ezisales'."
+      }
+    ],
+    "optional_enhancements": [
+      {
+        "item": "logo_or_screenshot_overlay",
+        "reason": "No image/logo asset selected; text-only overlays can still render."
+      },
+      {
+        "item": "reference_video",
+        "reason": "No analyzed reference video for this project."
+      }
+    ]
+  },
+  "scene_timeline": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 3.0,
+      "duration_seconds": 3.0,
+      "creative_purpose": "Hook",
+      "source_asset_id": null,
+      "source_file_path": null,
+      "source_in_seconds": null,
+      "source_out_seconds": null,
+      "visual_treatment": "full_16x9",
+      "on_screen_text": "Quick Walkthrough",
+      "narration": "Here is expand-ezisales in action.",
+      "music_cue": "AUDIO_80A69D7B",
+      "sfx_cue": "whoosh_in",
+      "transition": "cut",
+      "remotion_component": "HookBanner",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 3.0,
+      "end_seconds": 57.0,
+      "duration_seconds": 54.0,
+      "creative_purpose": "Core Demonstration",
+      "source_asset_id": null,
+      "source_file_path": null,
+      "source_in_seconds": null,
+      "source_out_seconds": null,
+      "visual_treatment": "full_16x9",
+      "on_screen_text": "Authentic Workflow",
+      "narration": "Watch how smoothly the core workflow runs from start to finish.",
+      "music_cue": "AUDIO_80A69D7B",
+      "sfx_cue": null,
+      "transition": "cut",
+      "remotion_component": "SyncedCaptions",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "start_seconds": 57.0,
+      "end_seconds": 60.0,
+      "duration_seconds": 3.0,
+      "creative_purpose": "Closing CTA",
+      "source_asset_id": null,
+      "source_file_path": null,
+      "source_in_seconds": null,
+      "source_out_seconds": null,
+      "visual_treatment": "full_16x9",
+      "on_screen_text": "Subscribe for more",
+      "narration": "Subscribe for more",
+      "music_cue": "AUDIO_80A69D7B",
+      "sfx_cue": null,
+      "transition": "fade_out",
+      "remotion_component": "OutroCard",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    }
+  ],
+  "narration": {
+    "language": "en",
+    "full_script": "Here is expand-ezisales in action. Watch how smoothly the core workflow runs from start to finish. Subscribe for more",
+    "segments": [
+      {
+        "scene_number": 1,
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "text": "Here is expand-ezisales in action."
+      },
+      {
+        "scene_number": 2,
+        "start_seconds": 3.0,
+        "end_seconds": 57.0,
+        "text": "Watch how smoothly the core workflow runs from start to finish."
+      },
+      {
+        "scene_number": 3,
+        "start_seconds": 57.0,
+        "end_seconds": 60.0,
+        "text": "Subscribe for more"
+      }
+    ]
+  },
+  "captions": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 3.0,
+      "text": "Here is expand-ezisales in action."
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 3.0,
+      "end_seconds": 57.0,
+      "text": "Watch how smoothly the core workflow runs from start to finish."
+    },
+    {
+      "scene_number": 3,
+      "start_seconds": 57.0,
+      "end_seconds": 60.0,
+      "text": "Subscribe for more"
+    }
+  ],
+  "audio_cues": {
+    "bgm_asset_id": "AUDIO_80A69D7B",
+    "target_lufs": -14.0
+  },
+  "remotion": {
+    "target_composition": null,
+    "requested_composition": null,
+    "composition_exists": false,
+    "reusable_components": [
+      {
+        "component": "SyncedCaptions",
+        "path": "studio/remotion/src/shared/SyncedCaptions.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "HookBanner",
+        "path": "studio/remotion/src/components/HookBanner.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "OutroCard",
+        "path": "studio/remotion/src/components/OutroCard.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "TutorialHeader",
+        "path": "studio/remotion/src/tutorial/components/TutorialHeader.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "ChapterNavBar",
+        "path": "studio/remotion/src/tutorial/components/ChapterNavBar.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "SanaSubtitles",
+        "path": "studio/remotion/src/sana/SanaSubtitles.tsx",
+        "status": "EXISTING"
+      }
+    ],
+    "proposed_new_components": [],
+    "props": {
+      "project": "expand-ezisales",
+      "aspectRatio": "16:9",
+      "durationInSeconds": 60.0,
+      "ctaText": "Subscribe for more"
+    }
+  },
+  "assumptions": [
+    "Assumed expected_duration_seconds=60.0s from platform default.",
+    "Assumed language='en' (English).",
+    "Inferred target_audience='B2B distributors and sales teams' from project/brief.",
+    "Assumed default CTA='Subscribe for more'."
+  ],
+  "validation": {
+    "status": "NEEDS_USER_INPUT",
+    "render_allowed": false,
+    "human_approval_required_before_publish": true,
+    "errors": [],
+    "warnings": [
+      "Requested/target Remotion composition unavailable: None"
+    ],
+    "user_questions": [
+      "Approve proposed new Remotion composition or select an existing composition.",
+      "Supply missing asset 'primary_video_footage': No verified video footage found in SQLite for project 'expand-ezisales'."
+    ]
+  },
+  "user_questions": [
+    "Approve proposed new Remotion composition or select an existing composition.",
+    "Supply missing asset 'primary_video_footage': No verified video footage found in SQLite for project 'expand-ezisales'."
+  ]
+}

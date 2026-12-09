@@ -12,8 +12,11 @@ import shutil
 import traceback
 from typing import Dict, Any, Optional
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+from studio_paths import REMOTION_DIR, SCRIPTS_DIR, STUDIO_DIR
+
+WORKSPACE_ROOT = STUDIO_DIR
+if SCRIPTS_DIR not in sys.path:
+    sys.path.append(SCRIPTS_DIR)
 from production_job import ProductionJob, JobStatus
 from timeline_builder import TimelineBuilder, PreflightValidationError
 from video_processor import VideoProcessor
@@ -64,7 +67,7 @@ class RenderManager:
 
             if renderer == "remotion":
                 comp_id = job.manifest.get("composition_id", "DayFourOfflineReel")
-                my_video_dir = os.path.join(WORKSPACE_ROOT, "my-video")
+                my_video_dir = REMOTION_DIR
                 rel_out = os.path.relpath(final_mp4, my_video_dir)
                 cmd = ["cmd", "/c", "npx.cmd", "remotion", "render", "src/index.ts", comp_id, rel_out, "--gl=angle"]
                 from media_engine import run_command

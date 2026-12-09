@@ -24,10 +24,10 @@ from datetime import datetime
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TUTORIAL_PROJECT_ROOT = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio")
 PRODUCTIONS_DIR = os.path.join(TUTORIAL_PROJECT_ROOT, "productions")
-OUTPUTS_DIR = os.path.join(WORKSPACE_ROOT, "outputs", "tutorial_video_studio", "productions")
+OUTPUTS_DIR = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio", "outputs", "productions")
 BATCH_STATE_FILE = os.path.join(TUTORIAL_PROJECT_ROOT, "batch_state.json")
 
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from media_engine import inspect_media
 from qc_verifier import verify_content
 from tutorial.thumbnail_generator import generate_thumbnail
@@ -136,7 +136,7 @@ class BatchProductionManager:
     def render_remotion_video(self, composition_id: str, output_path: str) -> str:
         """Renders Remotion composition to MP4 output path."""
         os.makedirs(os.path.dirname(output_path), exist_ok=True)
-        my_video_dir = os.path.join(WORKSPACE_ROOT, "my-video")
+        my_video_dir = os.path.join(WORKSPACE_ROOT, "studio", "remotion")
 
         print(f"\n[REMOTION RENDER] Rendering {composition_id} -> {output_path}...")
         cmd = f'cd /d "{my_video_dir}" && npx remotion render src/index.ts {composition_id} "{output_path}" --gl=angle'

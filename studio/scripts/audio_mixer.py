@@ -11,7 +11,7 @@ import subprocess
 from typing import Dict, Any, List, Optional
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from media_engine import get_ffmpeg_cmd, inspect_media, run_command
 from audio_engine import generate_voiceover, normalize_audio
 

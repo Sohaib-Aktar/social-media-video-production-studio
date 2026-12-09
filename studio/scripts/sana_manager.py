@@ -21,9 +21,12 @@ import subprocess
 from datetime import datetime
 from typing import Dict, Any, List
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SANA_PROJECT_ROOT = os.path.join(WORKSPACE_ROOT, "projects", "sana_ai_influencer")
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+from studio_paths import SCRIPTS_DIR, STUDIO_DIR, project_raw_dir
+
+WORKSPACE_ROOT = STUDIO_DIR
+SANA_PROJECT_ROOT = os.path.join(os.path.dirname(STUDIO_DIR), "projects", "sana_ai_influencer")
+if SCRIPTS_DIR not in sys.path:
+    sys.path.append(SCRIPTS_DIR)
 
 try:
     from media_engine import inspect_media, get_ffmpeg_cmd, get_ffprobe_cmd, run_command
@@ -73,7 +76,7 @@ def check_status() -> Dict[str, Any]:
         dir_status[d] = {"exists": os.path.exists(p), "count": len(os.listdir(p)) if os.path.exists(p) else 0}
 
     # Check raw source clips
-    raw_dir = os.path.join(WORKSPACE_ROOT, "source_assets", "sana_ai_influencer", "flow_raw")
+    raw_dir = project_raw_dir("sana_ai_influencer")
     raw_clips = os.listdir(raw_dir) if os.path.exists(raw_dir) else []
 
     char = cfg.get("character", {})
@@ -105,7 +108,7 @@ def check_status() -> Dict[str, Any]:
     print(f"  Perspective:   {status_report['viewer_orientation']}")
     print(f"  Mirroring:     STRICTLY FORBIDDEN (Protects facial canon)")
     print(f"  Language:      On-screen text: ENGLISH ONLY")
-    print(f"  Raw Clips In:  {len(raw_clips)} clips in source_assets/sana_ai_influencer/flow_raw")
+    print(f"  Raw Clips In:  {len(raw_clips)} clips in projects/sana_ai_influencer/raw_input")
     print("-" * 65)
     print("  Directory Health:")
     for d, info in dir_status.items():

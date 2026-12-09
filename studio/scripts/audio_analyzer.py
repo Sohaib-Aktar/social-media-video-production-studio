@@ -25,11 +25,14 @@ import numpy as np
 from datetime import datetime
 from typing import Dict, Any, List, Optional, Tuple
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+from studio_paths import DATA_DIR as STUDIO_DATA_DIR, PROJECTS_DIR, REPO_ROOT, SCRIPTS_DIR, STUDIO_DIR
+
+WORKSPACE_ROOT = REPO_ROOT
+if SCRIPTS_DIR not in sys.path:
+    sys.path.append(SCRIPTS_DIR)
 from media_engine import get_ffmpeg_cmd, get_ffprobe_cmd, run_command
 
-DATA_DIR = os.path.join(WORKSPACE_ROOT, "data")
+DATA_DIR = STUDIO_DATA_DIR
 AUDIO_CATALOG_PATH = os.path.join(DATA_DIR, "audio_catalog.json")
 
 ANALYZER_VERSION = "2.1.0-acoustic"
@@ -549,7 +552,7 @@ def update_audio_catalog(
             except Exception:
                 pass
 
-        source_assets_dir = os.path.join(WORKSPACE_ROOT, "source_assets")
+        source_assets_dir = PROJECTS_DIR
         if os.path.exists(source_assets_dir):
             for root, _, files in os.walk(source_assets_dir):
                 for f in files:
@@ -557,6 +560,8 @@ def update_audio_catalog(
                         p = os.path.join(root, f)
                         rel_p = os.path.relpath(p, WORKSPACE_ROOT).replace("\\", "/")
                         parts = rel_p.split("/")
+                        if parts[0] == "projects" and len(parts) >= 3 and parts[2] != "raw_input":
+                            continue
                         proj = parts[1] if len(parts) > 1 else None
 
                         if project_filter and proj and proj.lower() != project_filter.lower():

@@ -14,7 +14,7 @@ import argparse
 from typing import Dict, Any
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from media_engine import resize_and_crop, inspect_media
 from creative_qc import evaluate_creative_quality
 from qc_verifier import verify_content
@@ -177,7 +177,8 @@ def generate_platform_adaptations(
 
 
 if __name__ == "__main__":
-    target_dir = os.path.join(WORKSPACE_ROOT, "outputs", "block-puzzle-burst", "30-day-challenge", "multiplatform-pack-01")
+    from studio_paths import project_outputs_dir
+    target_dir = os.path.join(project_outputs_dir("block-puzzle-burst"), "30-day-challenge", "multiplatform-pack-01")
     res = generate_platform_adaptations(target_dir)
     print("Platform Adaptations Generated Successfully!")
     print(f"Creative QC Score: {res['cqc']['total_score']} / {res['cqc']['max_score']} (Passed: {res['cqc']['passed']})")

@@ -17,7 +17,9 @@ import json
 import hashlib
 from typing import Dict, Any, List, Optional
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from studio_paths import PROJECTS_DIR, REPO_ROOT, STUDIO_DIR, project_raw_dir
+
+WORKSPACE_ROOT = STUDIO_DIR
 
 MEDIA_CATALOG_PATH = os.path.join(WORKSPACE_ROOT, "data", "media_catalog.json")
 AUDIO_CATALOG_PATH = os.path.join(WORKSPACE_ROOT, "data", "audio_catalog.json")
@@ -70,7 +72,7 @@ class ContentAndComplianceQC:
 
     def load_project_knowledge(self, project_slug: str) -> Dict[str, Any]:
         """Reads all approved knowledge files strictly isolated to `project_slug`."""
-        proj_dir = os.path.join(WORKSPACE_ROOT, "projects", project_slug)
+        proj_dir = os.path.join(PROJECTS_DIR, project_slug)
         k_dir = os.path.join(proj_dir, "knowledge")
         docs: Dict[str, str] = {}
 
@@ -158,7 +160,12 @@ class ContentAndComplianceQC:
             sf = sc.get("source_file")
             if aid and aid in self.media_catalog:
                 entry = self.media_catalog[aid]
-                abs_p = os.path.join(WORKSPACE_ROOT, entry.get("file_location", ""))
+                loc = entry.get("file_location", "")
+                repo_root = os.path.dirname(WORKSPACE_ROOT)
+                abs_p = next(
+                    (os.path.join(base, loc) for base in (repo_root, WORKSPACE_ROOT) if os.path.exists(os.path.join(base, loc))),
+                    os.path.join(repo_root, loc),
+                )
                 if not os.path.exists(abs_p):
                     missing_media.append(aid)
                 else:
@@ -168,7 +175,11 @@ class ContentAndComplianceQC:
                     else:
                         verified_media += 1
             elif sf:
-                abs_p = sf if os.path.isabs(sf) else os.path.join(WORKSPACE_ROOT, sf)
+                repo_root = os.path.dirname(WORKSPACE_ROOT)
+                abs_p = sf if os.path.isabs(sf) else next(
+                    (os.path.join(base, sf) for base in (repo_root, WORKSPACE_ROOT) if os.path.exists(os.path.join(base, sf))),
+                    os.path.join(repo_root, sf),
+                )
                 if not os.path.exists(abs_p):
                     missing_media.append(sf)
                 else:
@@ -229,7 +240,11 @@ class ContentAndComplianceQC:
                 if not lic_status:
                     # Studio-synthesized assets in project-owned folders (verified Phase 1 studio stems)
                     p = (cat_entry.get("path") or "").replace("\\", "/")
-                    if p.startswith("source_assets/") and not p.startswith("source_assets/shared/") and p.endswith(".wav"):
+                    is_project_wav = (
+                        (p.startswith("projects/") and not p.startswith("projects/_shared/"))
+                        or (p.startswith("source_assets/") and not p.startswith("source_assets/shared/"))
+                    ) and p.endswith(".wav")
+                    if is_project_wav:
                         lic_status = "STUDIO_ORIGINAL"
                     else:
                         lic_status = "UNKNOWN"
@@ -411,7 +426,7 @@ class ContentAndComplianceQC:
                 })
         elif project_slug in ("expand-ezisales",):
             # Verify real ERP screen recordings exist and OCR isn't showing Android quick settings / game placeholder
-            sr_dir = os.path.join(WORKSPACE_ROOT, "source_assets", project_slug, "screen-recordings")
+            sr_dir = os.path.join(project_raw_dir(project_slug), "screen-recordings")
             has_real_recordings = os.path.exists(sr_dir) and any(
                 f.endswith((".mp4", ".mov", ".mkv")) for f in os.listdir(sr_dir)
             )

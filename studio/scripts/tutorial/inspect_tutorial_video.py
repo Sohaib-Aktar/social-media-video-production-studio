@@ -8,11 +8,11 @@ import subprocess
 import json
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from media_engine import get_ffmpeg_cmd, get_ffprobe_cmd, inspect_media
 
-video_916 = os.path.join(WORKSPACE_ROOT, "outputs", "tutorial_video_studio", "productions", "TUT-002-JWT-AUTH", "jwt_authentication_tutorial_2min.mp4")
-output_dir = os.path.join(WORKSPACE_ROOT, "outputs", "tutorial_video_studio", "productions", "TUT-002-JWT-AUTH", "inspection_frames")
+video_916 = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio", "outputs", "productions", "TUT-002-JWT-AUTH", "jwt_authentication_tutorial_2min.mp4")
+output_dir = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio", "outputs", "productions", "TUT-002-JWT-AUTH", "inspection_frames")
 os.makedirs(output_dir, exist_ok=True)
 
 ffmpeg = get_ffmpeg_cmd()

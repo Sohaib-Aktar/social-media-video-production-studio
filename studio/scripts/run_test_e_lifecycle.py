@@ -2,7 +2,7 @@ import os
 import sys
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from campaign_manager import (
     add_or_update_item,
     advance_state,

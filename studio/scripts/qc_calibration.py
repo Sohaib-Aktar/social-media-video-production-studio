@@ -21,7 +21,7 @@ from typing import Dict, Any, List, Optional
 from PIL import Image, ImageDraw, ImageFont
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from media_engine import get_ffmpeg_cmd
 from qc_orchestrator import QCOrchestrator
@@ -273,7 +273,7 @@ def run_calibration_and_validation() -> Dict[str, Any]:
                 "split": "held_out",
                 "track": "real_studio",
                 "expected_defect": False,  # Zero critical defects (only ASR pending review)
-                "video": os.path.join(WORKSPACE_ROOT, "outputs", "block-puzzle-burst", "30-day-challenge", "day-04-no-wifi-revision", "final", "Day_04_Final_Revised_Center_Text.mp4"),
+                "video": os.path.join(os.path.dirname(WORKSPACE_ROOT), "projects", "block-puzzle-burst", "outputs", "30-day-challenge", "day-04-no-wifi-revision", "final", "Day_04_Final_Revised_Center_Text.mp4"),
                 "project": "block-puzzle-burst",
                 "profile": "instagram_reels",
                 "manifest_path": os.path.join(WORKSPACE_ROOT, "config", "manifests", "manifest_bpb_day04_revision.json"),
@@ -284,7 +284,7 @@ def run_calibration_and_validation() -> Dict[str, Any]:
                 "split": "held_out",
                 "track": "real_studio",
                 "expected_defect": True,  # Remotion Day 04 has silent audio track (-70 LUFS)
-                "video": os.path.join(WORKSPACE_ROOT, "outputs", "block-puzzle-burst", "30-day-challenge", "day-04-shared-exports", "artifacts", "VERTICAL_1080_1920", "day-04-shared-exports_VERTICAL_1080_1920.mp4"),
+                "video": os.path.join(os.path.dirname(WORKSPACE_ROOT), "projects", "block-puzzle-burst", "outputs", "30-day-challenge", "day-04-shared-exports", "artifacts", "VERTICAL_1080_1920", "day-04-shared-exports_VERTICAL_1080_1920.mp4"),
                 "project": "block-puzzle-burst",
                 "profile": "instagram_reels",
                 "manifest_path": os.path.join(WORKSPACE_ROOT, "config", "manifests", "manifest_bpb_day04_revision.json"),
@@ -295,7 +295,7 @@ def run_calibration_and_validation() -> Dict[str, Any]:
                 "split": "held_out",
                 "track": "real_studio",
                 "expected_defect": True,  # Placeholder non-ERP footage + unverified claim + missing CTA
-                "video": os.path.join(WORKSPACE_ROOT, "outputs", "expand-ezisales", "quick-start-tutorials", "ezisales-tut-01-multiplatform-exports", "platform_exports", "instagram_reels", "ezisales-tut-01-multiplatform-exports_instagram_reels.mp4"),
+                "video": os.path.join(os.path.dirname(WORKSPACE_ROOT), "projects", "expand-ezisales", "outputs", "quick-start-tutorials", "ezisales-tut-01-multiplatform-exports", "platform_exports", "instagram_reels", "ezisales-tut-01-multiplatform-exports_instagram_reels.mp4"),
                 "project": "expand-ezisales",
                 "profile": "instagram_reels",
                 "manifest_path": os.path.join(WORKSPACE_ROOT, "config", "manifests", "manifest_ezisales_tut01_pilot.json"),

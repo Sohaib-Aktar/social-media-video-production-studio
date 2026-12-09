@@ -2,14 +2,15 @@ import os
 import sys
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+from studio_paths import project_outputs_dir
 from audio_engine import generate_voiceover, mix_and_duck
 from media_engine import inspect_media
 from qc_verifier import verify_content
 from creative_qc import evaluate_creative_quality
 from campaign_manager import update_status, add_or_update_item
 
-tut_dir = os.path.join(WORKSPACE_ROOT, "outputs", "expand-ezisales", "quick-start-tutorials", "ezisales-tut-01-order-booking")
+tut_dir = os.path.join(project_outputs_dir("expand-ezisales"), "quick-start-tutorials", "ezisales-tut-01-order-booking")
 final_dir = os.path.join(tut_dir, "final")
 raw_vid = os.path.join(final_dir, "software_tutorial_vertical.mp4")
 

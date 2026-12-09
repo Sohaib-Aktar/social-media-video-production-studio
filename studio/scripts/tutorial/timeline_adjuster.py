@@ -85,9 +85,9 @@ class TimelineAdjuster:
         # Audio tracks configuration
         processed_narration = alignment["audio_source_file"]
         # Tech background music
-        bgm_path = os.path.join(WORKSPACE_ROOT, "source_assets", "shared", "music", "apalonbeats-no-copyright-music-573512.mp3")
+        bgm_path = os.path.join(WORKSPACE_ROOT, "projects", "_shared", "raw_input", "music", "apalonbeats-no-copyright-music-573512.mp3")
         if not os.path.exists(bgm_path):
-            bgm_path = os.path.join(WORKSPACE_ROOT, "my-video", "public", "bgm_bored_lets_play.m4a")
+            bgm_path = os.path.join(WORKSPACE_ROOT, "studio", "remotion", "public", "bgm_bored_lets_play.m4a")
 
         audio_tracks = [
             {

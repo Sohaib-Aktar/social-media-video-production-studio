@@ -16,7 +16,7 @@ import numpy as np
 from PIL import Image, ImageOps
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from media_engine import get_ffmpeg_cmd
 
 BGM_OUT_PATH = os.path.join(

@@ -10,7 +10,7 @@ import argparse
 from typing import Dict, Any, Optional
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from production_job import ProductionJob, JobStatus
 from timeline_builder import TimelineBuilder
 from render_manager import RenderManager

@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { SPRING_PRESETS, THEME_COLORS, THEME_FONTS } from "../theme/tokens";
 
 export interface CandidateBadgeProps {

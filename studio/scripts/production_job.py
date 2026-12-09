@@ -12,7 +12,9 @@ import datetime
 from enum import Enum
 from typing import Dict, Any, Optional
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from studio_paths import STUDIO_DIR, project_outputs_dir
+
+WORKSPACE_ROOT = STUDIO_DIR
 
 
 class JobStatus(str, Enum):
@@ -56,7 +58,7 @@ class ProductionJob:
 
         # Establish isolated directories
         self.base_output_dir = os.path.join(
-            WORKSPACE_ROOT, "outputs", self.project, self.campaign, self.content_id
+            project_outputs_dir(self.project), self.campaign, self.content_id
         )
         self.intermediate_dir = os.path.join(self.base_output_dir, "intermediate")
         self.final_dir = os.path.join(self.base_output_dir, "final")

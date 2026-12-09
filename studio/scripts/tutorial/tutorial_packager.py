@@ -19,7 +19,7 @@ import argparse
 from typing import Dict, Any, List
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from media_engine import inspect_media
 
 
@@ -29,7 +29,7 @@ class TutorialPackager:
     def __init__(self, production_id: str):
         self.production_id = production_id
         self.prod_dir = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio", "productions", production_id)
-        self.output_dir = os.path.join(WORKSPACE_ROOT, "outputs", "tutorial_video_studio", "productions", production_id)
+        self.output_dir = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio", "outputs", "productions", production_id)
 
     def package(self) -> Dict[str, Any]:
         """Assembles package metadata, validates assets, and generates publishing specs."""

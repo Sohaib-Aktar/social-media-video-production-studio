@@ -13,7 +13,7 @@ import argparse
 from typing import Optional, List
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from media_engine import get_ffmpeg_cmd, run_command
 
 

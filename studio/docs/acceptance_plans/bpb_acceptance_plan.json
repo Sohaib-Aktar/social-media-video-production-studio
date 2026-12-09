@@ -1,0 +1,337 @@
+{
+  "plan_id": "PLAN_BLOCK-PUZZLE-BURST_20261208_165115",
+  "created_at": "2026-12-08T16:51:15.230771",
+  "brief": {
+    "raw_input": "Create a 20-second vertical Instagram Reel for Block Puzzle Burst. Objective: Promote Block Puzzle Burst through a relatable everyday situation (person finishes work or commuting, feels bored, opens their phone, and starts playing) and encourage viewers to play. Audience: Casual mobile puzzle-game players. Format: 9:16 vertical. Tone: Relatable, engaging, cinematic, modern. CTA: Try the game through the Instagram bio. Restrictions: authentic user-provided gameplay only, never alter gameplay boards/scores/blocks, English-only on-screen text, one master 9:16 video for Instagram Reels, Facebook Reels, and YouTube Shorts.",
+    "project": "block-puzzle-burst",
+    "campaign": "planned-campaign",
+    "objective": "gameplay_showcase",
+    "target_audience": "Casual mobile puzzle gamers",
+    "platform": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "expected_duration_seconds": 20.0,
+    "language": "en",
+    "tone": "energetic_authentic",
+    "cta": "Play Free Today",
+    "branding_required": true,
+    "requested_composition": null,
+    "restrictions": {
+      "english_only_on_screen": true,
+      "authentic_gameplay_only": true,
+      "no_fake_game_ui": true
+    },
+    "assumptions": [
+      "Assumed expected_duration_seconds=20.0s from platform default.",
+      "Assumed language='en' (English).",
+      "Inferred target_audience='Casual mobile puzzle gamers' from project/brief.",
+      "Assumed default CTA='Play Free Today'."
+    ],
+    "unresolved_requirements": []
+  },
+  "creative_direction": {
+    "tone": "energetic_authentic",
+    "hook_style": "authenticity",
+    "storytelling_arc": [
+      "Hook",
+      "Core Demonstration",
+      "Closing CTA"
+    ]
+  },
+  "selected_assets": [
+    {
+      "asset_id": "VID_79180143",
+      "asset_type": "video",
+      "file_path": "projects/block-puzzle-burst/raw_input/Corporate_employee_escaping_on_s…_ba00c730_1080p.mp4",
+      "exists_on_disk": true,
+      "project": "block-puzzle-burst",
+      "duration_seconds": 10.0,
+      "resolution": "1080x1920",
+      "reason": "matches portrait orientation (1080x1920); duration 10.0s; belongs to block-puzzle-burst",
+      "limitations": null
+    },
+    {
+      "asset_id": "VID_D3C6DCD6",
+      "asset_type": "video",
+      "file_path": "projects/block-puzzle-burst/raw_input/Record_2026-12-03-10-12-19.mp4",
+      "exists_on_disk": true,
+      "project": "block-puzzle-burst",
+      "duration_seconds": 218.108,
+      "resolution": "720x1600",
+      "reason": "matches portrait orientation (720x1600); duration 218.1s; belongs to block-puzzle-burst",
+      "limitations": null
+    },
+    {
+      "asset_id": "IMG_E9FA0E40",
+      "asset_type": "image",
+      "file_path": "projects/block-puzzle-burst/raw_input/lifestyle-footage/day02_01_sofa_hook.png",
+      "exists_on_disk": true,
+      "project": "block-puzzle-burst",
+      "duration_seconds": 0.04,
+      "resolution": "1080x1920",
+      "reason": "matches portrait orientation (1080x1920); belongs to block-puzzle-burst",
+      "limitations": null
+    },
+    {
+      "asset_id": "IMG_8C7B2046",
+      "asset_type": "image",
+      "file_path": "projects/block-puzzle-burst/raw_input/lifestyle-footage/day02_03_smile_reaction.png",
+      "exists_on_disk": true,
+      "project": "block-puzzle-burst",
+      "duration_seconds": 0.04,
+      "resolution": "1080x1920",
+      "reason": "matches portrait orientation (1080x1920); belongs to block-puzzle-burst",
+      "limitations": null
+    },
+    {
+      "asset_id": "AUDIO_B07B2992",
+      "asset_type": "audio",
+      "file_path": "projects/block-puzzle-burst/raw_input/music/bgm_day05_relaxing_piano.wav",
+      "exists_on_disk": true,
+      "project": "block-puzzle-burst",
+      "duration_seconds": 22.0,
+      "resolution": null,
+      "reason": "duration 22.0s; belongs to block-puzzle-burst",
+      "limitations": null
+    },
+    {
+      "asset_id": "AUDIO_2D630746",
+      "asset_type": "audio",
+      "file_path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day01_playful.wav",
+      "exists_on_disk": true,
+      "project": "block-puzzle-burst",
+      "duration_seconds": 23.0,
+      "resolution": null,
+      "reason": "duration 23.0s; belongs to block-puzzle-burst",
+      "limitations": null
+    }
+  ],
+  "reference_analyses": [],
+  "missing_assets": {
+    "available_assets": [
+      {
+        "asset_id": "VID_79180143",
+        "asset_type": "video",
+        "file_path": "projects/block-puzzle-burst/raw_input/Corporate_employee_escaping_on_s…_ba00c730_1080p.mp4"
+      },
+      {
+        "asset_id": "VID_D3C6DCD6",
+        "asset_type": "video",
+        "file_path": "projects/block-puzzle-burst/raw_input/Record_2026-12-03-10-12-19.mp4"
+      },
+      {
+        "asset_id": "IMG_E9FA0E40",
+        "asset_type": "image",
+        "file_path": "projects/block-puzzle-burst/raw_input/lifestyle-footage/day02_01_sofa_hook.png"
+      },
+      {
+        "asset_id": "IMG_8C7B2046",
+        "asset_type": "image",
+        "file_path": "projects/block-puzzle-burst/raw_input/lifestyle-footage/day02_03_smile_reaction.png"
+      },
+      {
+        "asset_id": "AUDIO_B07B2992",
+        "asset_type": "audio",
+        "file_path": "projects/block-puzzle-burst/raw_input/music/bgm_day05_relaxing_piano.wav"
+      },
+      {
+        "asset_id": "AUDIO_2D630746",
+        "asset_type": "audio",
+        "file_path": "projects/block-puzzle-burst/raw_input/music/bgm_growth_day01_playful.wav"
+      }
+    ],
+    "can_be_generated": [
+      {
+        "item": "narration_audio",
+        "method": "ElevenLabs TTS / voice_sync_engine.py",
+        "language": "en"
+      },
+      {
+        "item": "synchronized_captions",
+        "method": "voice_sync_engine.py -> SRT + _sync.json + SyncedCaptions.tsx"
+      }
+    ],
+    "must_be_supplied_by_user": [],
+    "optional_enhancements": [
+      {
+        "item": "reference_video",
+        "reason": "No analyzed reference video for this project."
+      }
+    ]
+  },
+  "scene_timeline": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 3.0,
+      "duration_seconds": 3.0,
+      "creative_purpose": "Hook",
+      "source_asset_id": "VID_79180143",
+      "source_file_path": "projects/block-puzzle-burst/raw_input/Corporate_employee_escaping_on_s…_ba00c730_1080p.mp4",
+      "source_in_seconds": 0.0,
+      "source_out_seconds": 3.0,
+      "visual_treatment": "contain_9x16",
+      "on_screen_text": "Solo indie dev, zero WiFi required. ✈️",
+      "narration": "Here is block-puzzle-burst in action.",
+      "music_cue": "AUDIO_B07B2992",
+      "sfx_cue": "whoosh_in",
+      "transition": "cut",
+      "remotion_component": "HookBanner",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 3.0,
+      "end_seconds": 17.0,
+      "duration_seconds": 14.0,
+      "creative_purpose": "Core Demonstration",
+      "source_asset_id": "VID_79180143",
+      "source_file_path": "projects/block-puzzle-burst/raw_input/Corporate_employee_escaping_on_s…_ba00c730_1080p.mp4",
+      "source_in_seconds": 0.0,
+      "source_out_seconds": 14.0,
+      "visual_treatment": "contain_9x16",
+      "on_screen_text": "Authentic Workflow",
+      "narration": "Watch how smoothly the core workflow runs from start to finish.",
+      "music_cue": "AUDIO_B07B2992",
+      "sfx_cue": null,
+      "transition": "cut",
+      "remotion_component": "SyncedCaptions",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "start_seconds": 17.0,
+      "end_seconds": 20.0,
+      "duration_seconds": 3.0,
+      "creative_purpose": "Closing CTA",
+      "source_asset_id": "VID_79180143",
+      "source_file_path": "projects/block-puzzle-burst/raw_input/Corporate_employee_escaping_on_s…_ba00c730_1080p.mp4",
+      "source_in_seconds": 0.0,
+      "source_out_seconds": 3.0,
+      "visual_treatment": "contain_9x16",
+      "on_screen_text": "Play Free Today",
+      "narration": "Play Free Today",
+      "music_cue": "AUDIO_B07B2992",
+      "sfx_cue": null,
+      "transition": "fade_out",
+      "remotion_component": "OutroCard",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    }
+  ],
+  "narration": {
+    "language": "en",
+    "full_script": "Here is block-puzzle-burst in action. Watch how smoothly the core workflow runs from start to finish. Play Free Today",
+    "segments": [
+      {
+        "scene_number": 1,
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "text": "Here is block-puzzle-burst in action."
+      },
+      {
+        "scene_number": 2,
+        "start_seconds": 3.0,
+        "end_seconds": 17.0,
+        "text": "Watch how smoothly the core workflow runs from start to finish."
+      },
+      {
+        "scene_number": 3,
+        "start_seconds": 17.0,
+        "end_seconds": 20.0,
+        "text": "Play Free Today"
+      }
+    ]
+  },
+  "captions": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 3.0,
+      "text": "Here is block-puzzle-burst in action."
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 3.0,
+      "end_seconds": 17.0,
+      "text": "Watch how smoothly the core workflow runs from start to finish."
+    },
+    {
+      "scene_number": 3,
+      "start_seconds": 17.0,
+      "end_seconds": 20.0,
+      "text": "Play Free Today"
+    }
+  ],
+  "audio_cues": {
+    "bgm_asset_id": "AUDIO_B07B2992",
+    "target_lufs": -14.0
+  },
+  "remotion": {
+    "target_composition": "DayFourOfflineReel",
+    "requested_composition": null,
+    "composition_exists": true,
+    "reusable_components": [
+      {
+        "component": "SyncedCaptions",
+        "path": "studio/remotion/src/shared/SyncedCaptions.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "HookBanner",
+        "path": "studio/remotion/src/components/HookBanner.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "OutroCard",
+        "path": "studio/remotion/src/components/OutroCard.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "TutorialHeader",
+        "path": "studio/remotion/src/tutorial/components/TutorialHeader.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "ChapterNavBar",
+        "path": "studio/remotion/src/tutorial/components/ChapterNavBar.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "SanaSubtitles",
+        "path": "studio/remotion/src/sana/SanaSubtitles.tsx",
+        "status": "EXISTING"
+      }
+    ],
+    "proposed_new_components": [],
+    "props": {
+      "project": "block-puzzle-burst",
+      "aspectRatio": "9:16",
+      "durationInSeconds": 20.0,
+      "ctaText": "Play Free Today"
+    }
+  },
+  "assumptions": [
+    "Assumed expected_duration_seconds=20.0s from platform default.",
+    "Assumed language='en' (English).",
+    "Inferred target_audience='Casual mobile puzzle gamers' from project/brief.",
+    "Assumed default CTA='Play Free Today'."
+  ],
+  "validation": {
+    "status": "READY",
+    "render_allowed": true,
+    "human_approval_required_before_publish": true,
+    "errors": [],
+    "warnings": [],
+    "user_questions": []
+  },
+  "user_questions": []
+}

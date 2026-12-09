@@ -9,15 +9,27 @@ import sys
 import json
 from typing import Dict, Any, List, Optional, Tuple
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+from studio_paths import (
+    CONFIG_DIR as STUDIO_CONFIG_DIR,
+    DATA_DIR as STUDIO_DATA_DIR,
+    PROJECTS_DIR,
+    REMOTION_DIR,
+    REPO_ROOT,
+    SCRIPTS_DIR,
+    STUDIO_DIR,
+    shared_music_dir,
+)
+
+WORKSPACE_ROOT = STUDIO_DIR
+if SCRIPTS_DIR not in sys.path:
+    sys.path.append(SCRIPTS_DIR)
 from media_engine import inspect_media
 
-MEDIA_CATALOG_PATH = os.path.join(WORKSPACE_ROOT, "data", "media_catalog.json")
-AUDIO_CATALOG_PATH = os.path.join(WORKSPACE_ROOT, "data", "audio_catalog.json")
-REAL_AUDIO_PATH = os.path.join(WORKSPACE_ROOT, "data", "real_audio_inspection.json")
-PROFILES_PATH = os.path.join(WORKSPACE_ROOT, "config", "production", "video_profiles.json")
-DEFAULTS_PATH = os.path.join(WORKSPACE_ROOT, "config", "production", "defaults.json")
+MEDIA_CATALOG_PATH = os.path.join(STUDIO_DATA_DIR, "media_catalog.json")
+AUDIO_CATALOG_PATH = os.path.join(STUDIO_DATA_DIR, "audio_catalog.json")
+REAL_AUDIO_PATH = os.path.join(STUDIO_DATA_DIR, "real_audio_inspection.json")
+PROFILES_PATH = os.path.join(STUDIO_CONFIG_DIR, "production", "video_profiles.json")
+DEFAULTS_PATH = os.path.join(STUDIO_CONFIG_DIR, "production", "defaults.json")
 
 
 class PreflightValidationError(Exception):
@@ -50,7 +62,10 @@ class TimelineBuilder:
         if asset_ref in self.media_catalog:
             asset = self.media_catalog[asset_ref]
             loc = asset.get("file_location", "")
-            abs_path = os.path.join(WORKSPACE_ROOT, loc)
+            abs_path = next(
+                (os.path.join(base, loc) for base in (REPO_ROOT, WORKSPACE_ROOT) if os.path.exists(os.path.join(base, loc))),
+                os.path.join(REPO_ROOT, loc),
+            )
             if not os.path.exists(abs_path):
                 raise FileNotFoundError(f"Catalog asset {asset_ref} references missing file: {abs_path}")
             return {
@@ -66,7 +81,11 @@ class TimelineBuilder:
         # 2. Search by original filename or partial ID in catalog
         for aid, data in self.media_catalog.items():
             if asset_ref in (data.get("original_filename"), aid, data.get("file_location")):
-                abs_path = os.path.join(WORKSPACE_ROOT, data["file_location"])
+                loc = data["file_location"]
+                abs_path = next(
+                    (os.path.join(base, loc) for base in (REPO_ROOT, WORKSPACE_ROOT) if os.path.exists(os.path.join(base, loc))),
+                    os.path.join(REPO_ROOT, loc),
+                )
                 if os.path.exists(abs_path):
                     return {
                         "asset_id": aid,
@@ -81,10 +100,11 @@ class TimelineBuilder:
         # 3. Direct disk path fallback
         direct_candidates = [
             asset_ref,
+            os.path.join(REPO_ROOT, asset_ref),
             os.path.join(WORKSPACE_ROOT, asset_ref),
-            os.path.join(WORKSPACE_ROOT, "source_assets", project_slug or "", "gameplay", asset_ref),
-            os.path.join(WORKSPACE_ROOT, "Raw_input_files", asset_ref),
-            os.path.join(WORKSPACE_ROOT, "my-video", "public", asset_ref)
+            os.path.join(PROJECTS_DIR, project_slug or "", "raw_input", "gameplay", asset_ref),
+            os.path.join(PROJECTS_DIR, project_slug or "", "raw_input", asset_ref),
+            os.path.join(REMOTION_DIR, "public", asset_ref),
         ]
         for c in direct_candidates:
             if c and os.path.exists(c) and os.path.isfile(c):
@@ -131,10 +151,13 @@ class TimelineBuilder:
         rel_path = audio_entry.get("path") if audio_entry else None
         abs_path = None
         if rel_path:
-            abs_path = os.path.join(WORKSPACE_ROOT, rel_path)
-            if not os.path.exists(abs_path):
-                # Try direct path
-                alt = os.path.join(WORKSPACE_ROOT, "Raw_input_files", "audio", os.path.basename(rel_path))
+            for base in (REPO_ROOT, WORKSPACE_ROOT):
+                cand = os.path.join(base, rel_path)
+                if os.path.exists(cand):
+                    abs_path = cand
+                    break
+            if not abs_path:
+                alt = os.path.join(shared_music_dir(), os.path.basename(rel_path))
                 if os.path.exists(alt):
                     abs_path = alt
 
@@ -142,10 +165,10 @@ class TimelineBuilder:
             # Direct file search
             direct_candidates = [
                 asset_ref,
+                os.path.join(REPO_ROOT, asset_ref),
                 os.path.join(WORKSPACE_ROOT, asset_ref),
-                os.path.join(WORKSPACE_ROOT, "source_assets", "shared", "music", os.path.basename(asset_ref)),
-                os.path.join(WORKSPACE_ROOT, "Raw_input_files", "audio", os.path.basename(asset_ref)),
-                os.path.join(WORKSPACE_ROOT, "my-video", "public", os.path.basename(asset_ref))
+                os.path.join(shared_music_dir(), os.path.basename(asset_ref)),
+                os.path.join(REMOTION_DIR, "public", os.path.basename(asset_ref)),
             ]
             for c in direct_candidates:
                 if c and os.path.exists(c) and os.path.isfile(c):

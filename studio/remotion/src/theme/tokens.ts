@@ -42,6 +42,12 @@ export const SPRING_PRESETS = {
     stiffness: 160,
     mass: 0.8,
   },
+  // Fast, crisp spring for UI & gameplay highlights
+  snappy: {
+    damping: 14,
+    stiffness: 200,
+    mass: 0.7,
+  },
   // Smooth easing for cards and transitions
   smooth: {
     damping: 16,

@@ -20,7 +20,7 @@ import argparse
 from typing import Dict, Any, List, Optional, Tuple
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from media_engine import get_ffmpeg_cmd, get_ffprobe_cmd, run_command
 from audio_engine import generate_voiceover, normalize_audio
@@ -225,6 +225,30 @@ class AudioImporter:
 
         # Now import through the standard pipeline
         return self.import_external_narration(master_raw, destination_name="narration_master.wav")
+
+    def generate_elevenlabs_audio(
+        self,
+        text: str,
+        language: str = "en",
+        voice_id: Optional[str] = None,
+        model_id: str = "eleven_multilingual_v2",
+        fps: int = 30,
+    ) -> Dict[str, Any]:
+        """Generate narration via ElevenLabs API with word-level timing manifest."""
+        from voice_sync_engine import generate_elevenlabs_narration
+
+        result = generate_elevenlabs_narration(
+            text=text,
+            output_dir=self.processed_dir,
+            voice_id=voice_id,
+            model_id=model_id,
+            language=language,
+            fps=fps,
+        )
+        raw_mp3 = result["paths"].get("raw_mp3")
+        if raw_mp3 and os.path.exists(raw_mp3):
+            shutil.copy2(raw_mp3, os.path.join(self.raw_dir, os.path.basename(raw_mp3)))
+        return result
 
 
 def main():

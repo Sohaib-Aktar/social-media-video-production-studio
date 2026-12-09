@@ -2,13 +2,15 @@ import os
 import sys
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+REPO_ROOT = os.path.dirname(WORKSPACE_ROOT)
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+from studio_paths import project_outputs_dir, project_raw_dir
 from media_engine import get_ffmpeg_cmd, run_command, concat_clips, inspect_media
 from qc_verifier import verify_content
 from creative_qc import evaluate_creative_quality
 from campaign_manager import update_status, add_or_update_item
 
-out_dir = os.path.join(WORKSPACE_ROOT, "outputs", "block-puzzle-burst", "30-day-challenge", "day-04-offline-proof")
+out_dir = os.path.join(project_outputs_dir("block-puzzle-burst"), "30-day-challenge", "day-04-offline-proof")
 final_dir = os.path.join(out_dir, "final")
 captions_dir = os.path.join(out_dir, "captions")
 os.makedirs(final_dir, exist_ok=True)
@@ -26,7 +28,7 @@ add_or_update_item(
 )
 
 # 1. Generate 3.0s video from sample_airplane.jpg with matched silent audio
-airplane_img = os.path.join(WORKSPACE_ROOT, "Raw_input_files", "sample_airplane.jpg")
+airplane_img = os.path.join(project_raw_dir("block-puzzle-burst"), "screenshots", "sample_airplane.jpg")
 shot1_temp = os.path.join(final_dir, "shot1_airplane.mp4")
 
 cmd_shot1 = get_ffmpeg_cmd() + [
@@ -49,7 +51,7 @@ cmd_shot1 = get_ffmpeg_cmd() + [
 run_command(cmd_shot1)
 
 # 2. Trim 9.0s of authentic gameplay from recording_3.mp4
-raw_gameplay = os.path.join(WORKSPACE_ROOT, "Raw_input_files", "recording_3.mp4")
+raw_gameplay = os.path.join(project_raw_dir("block-puzzle-burst"), "gameplay", "recording_3.mp4")
 shot2_temp = os.path.join(final_dir, "shot2_gameplay.mp4")
 
 cmd_shot2 = get_ffmpeg_cmd() + [
@@ -90,7 +92,7 @@ with open(os.path.join(captions_dir, "instagram.txt"), "w", encoding="utf-8") as
     f.write("Airplane mode on, game still on. ✈️ Perfect for flights, local trains, and zero-signal days. Free to play! 🧩\n\nLink in bio ⬇️\n\n#BlockPuzzle #OfflineGames #PyapirasGames #NoWifiGames")
 
 # Copy brief from projects if present
-proj_brief = os.path.join(WORKSPACE_ROOT, "projects", "block-puzzle-burst", "campaigns", "30-day-challenge", "briefs", "day-04.md")
+proj_brief = os.path.join(REPO_ROOT, "projects", "block-puzzle-burst", "campaigns", "30-day-challenge", "briefs", "day-04.md")
 if os.path.exists(proj_brief):
     import shutil
     shutil.copy2(proj_brief, os.path.join(out_dir, "brief.md"))

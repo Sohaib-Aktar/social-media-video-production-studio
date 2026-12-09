@@ -10,7 +10,7 @@ import argparse
 from typing import Dict, Any, List
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from footage_analyzer import recommend_footage
 
 HOOK_ARCHETYPES = {
@@ -44,7 +44,7 @@ HOOK_ARCHETYPES = {
 
 def load_project_knowledge(project_slug: str) -> Dict[str, Any]:
     """Load project profile and verified knowledge base."""
-    proj_dir = os.path.join(WORKSPACE_ROOT, "projects", project_slug)
+    proj_dir = os.path.join(os.path.dirname(WORKSPACE_ROOT), "projects", project_slug)
     k_dir = os.path.join(proj_dir, "knowledge")
 
     prof_file = os.path.join(proj_dir, "PROJECT_PROFILE.md")

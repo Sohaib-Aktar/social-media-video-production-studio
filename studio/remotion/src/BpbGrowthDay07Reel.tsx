@@ -41,7 +41,6 @@ export const BPB_DAY07_CONFIG = {
 };
 
 // Scene frame boundaries (30fps)
-const S1_START = 0;        // 0.00s — Immediate Hook ("WHEN EVERYTHING FINALLY FITS...")
 const S1_SAT_END = 32;     // 1.07s — Crossfade handoff to splash reveal
 const S1_END = 90;         // 3.00s
 const S2_START = 90;       // 3.00s — Build Anticipation ("JUST WAIT FOR THE RIGHT COMBINATION...")

@@ -20,7 +20,7 @@ from collections import defaultdict
 from typing import Dict, Any, List
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from media_engine import inspect_media
 
 
@@ -67,11 +67,9 @@ def _collect_known_references() -> List[str]:
 
 
 def run_duplicate_audit() -> Dict[str, Any]:
-    """Executes complete read-only SHA-256 and spec audit across outputs/ and generated_outputs/."""
-    scan_roots = [
-        os.path.join(WORKSPACE_ROOT, "outputs"),
-        os.path.join(WORKSPACE_ROOT, "generated_outputs"),
-    ]
+    """Executes complete read-only SHA-256 and spec audit across projects/*/outputs/."""
+    from studio_paths import PROJECTS_DIR, REPO_ROOT, project_outputs_dir
+    scan_roots = [PROJECTS_DIR]
 
     mp4_by_hash: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     png_by_hash: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
@@ -83,7 +81,9 @@ def run_duplicate_audit() -> Dict[str, Any]:
         for dp, _, fns in os.walk(root):
             for fn in sorted(fns):
                 fp = os.path.join(dp, fn)
-                rel = os.path.relpath(fp, WORKSPACE_ROOT)
+                if os.sep + "outputs" + os.sep not in fp:
+                    continue
+                rel = os.path.relpath(fp, REPO_ROOT)
                 sz = os.path.getsize(fp)
                 if fn.endswith(".mp4"):
                     h = _sha256_file(fp)
@@ -94,8 +94,8 @@ def run_duplicate_audit() -> Dict[str, Any]:
 
     # Inspect Phase 4 multi-platform export directories specifically
     p4_dirs = [
-        os.path.join(WORKSPACE_ROOT, "outputs", "block-puzzle-burst", "30-day-challenge", "day-04-multiplatform-exports"),
-        os.path.join(WORKSPACE_ROOT, "outputs", "expand-ezisales", "quick-start-tutorials", "ezisales-tut-01-multiplatform-exports"),
+        os.path.join(project_outputs_dir("block-puzzle-burst"), "30-day-challenge", "day-04-multiplatform-exports"),
+        os.path.join(project_outputs_dir("expand-ezisales"), "quick-start-tutorials", "ezisales-tut-01-multiplatform-exports"),
     ]
     for d in p4_dirs:
         pexp = os.path.join(d, "platform_exports")

@@ -14,7 +14,7 @@ from typing import Dict, Any
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TUTORIAL_PROJECT_ROOT = os.path.join(WORKSPACE_ROOT, "projects", "tutorial_video_studio")
-sys.path.append(os.path.join(WORKSPACE_ROOT, "scripts"))
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 try:
     from media_engine import inspect_media, get_ffmpeg_cmd, get_ffprobe_cmd
@@ -52,7 +52,7 @@ def check_status() -> Dict[str, Any]:
         }
 
     # Remotion components count
-    remotion_dir = os.path.join(WORKSPACE_ROOT, "my-video", "src", "tutorial")
+    remotion_dir = os.path.join(WORKSPACE_ROOT, "studio", "remotion", "src", "tutorial")
     comp_count = 0
     if os.path.exists(remotion_dir):
         for root, _, files in os.walk(remotion_dir):

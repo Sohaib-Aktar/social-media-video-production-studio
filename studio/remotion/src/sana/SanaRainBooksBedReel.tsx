@@ -27,7 +27,6 @@ export const TOTAL_FRAMES = 354;
 export const FPS = 30;
 
 // Scene Frame Boundaries (with seamless 8-frame cross-dissolve glide)
-const S1_START = 0;
 const S1_DURATION = 120; // 0:00 – 0:04 (4.0s)
 const S2_START = 114;    // Starts at frame 114 (seamless overlap)
 const S2_DURATION = 240; // 8.0s (full authentic footage of Sana reading on bed)

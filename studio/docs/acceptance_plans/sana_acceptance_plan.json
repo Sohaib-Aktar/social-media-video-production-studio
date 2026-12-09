@@ -1,0 +1,333 @@
+{
+  "plan_id": "PLAN_SANA_AI_INFLUENCER_20261208_165145",
+  "created_at": "2026-12-08T16:51:45.008222",
+  "brief": {
+    "raw_input": "Create a 20-second 9:16 vertical short-form character lifestyle/storytelling video featuring Sana (sana_ai_influencer). Tone: Natural, cinematic, warm, relatable. Character consistency is mandatory.",
+    "project": "sana_ai_influencer",
+    "campaign": "planned-campaign",
+    "objective": "character_story",
+    "target_audience": "General short-form audience",
+    "platform": "instagram_reels",
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "expected_duration_seconds": 20.0,
+    "language": "en",
+    "tone": "energetic_authentic",
+    "cta": "Link in bio",
+    "branding_required": true,
+    "requested_composition": null,
+    "restrictions": {},
+    "assumptions": [
+      "Assumed platform='instagram_reels' (default vertical short-form).",
+      "Assumed language='en' (English).",
+      "Inferred target_audience='General short-form audience' from project/brief.",
+      "Assumed default CTA='Link in bio'."
+    ],
+    "unresolved_requirements": []
+  },
+  "creative_direction": {
+    "tone": "energetic_authentic",
+    "hook_style": "clarity",
+    "storytelling_arc": [
+      "Hook",
+      "Core Demonstration",
+      "Closing CTA"
+    ]
+  },
+  "selected_assets": [
+    {
+      "asset_id": "VID_6EB32002",
+      "asset_type": "video",
+      "file_path": "projects/sana_ai_influencer/raw_input/Woman_drinking_coffee_in_café_21c4c93f_1080p.mp4",
+      "exists_on_disk": true,
+      "project": "sana_ai_influencer",
+      "duration_seconds": 7.93,
+      "resolution": "1080x1920",
+      "reason": "matches portrait orientation (1080x1920); duration 7.9s; belongs to sana_ai_influencer",
+      "limitations": null
+    },
+    {
+      "asset_id": "VID_7F227191",
+      "asset_type": "video",
+      "file_path": "projects/sana_ai_influencer/raw_input/Woman_jumping_onto_bed_b09a7af0.mp4",
+      "exists_on_disk": true,
+      "project": "sana_ai_influencer",
+      "duration_seconds": 4.032,
+      "resolution": "720x1280",
+      "reason": "matches portrait orientation (720x1280); duration 4.0s; belongs to sana_ai_influencer",
+      "limitations": null
+    },
+    {
+      "asset_id": "IMG_BE4E62C7",
+      "asset_type": "image",
+      "file_path": "projects/sana_ai_influencer/raw_input/Elegant_Portrait_in_an_Embroidered_7c5a0d1a.jpg",
+      "exists_on_disk": true,
+      "project": "sana_ai_influencer",
+      "duration_seconds": 0.04,
+      "resolution": "941x1672",
+      "reason": "matches portrait orientation (941x1672); belongs to sana_ai_influencer",
+      "limitations": null
+    },
+    {
+      "asset_id": "IMG_527D6A04",
+      "asset_type": "image",
+      "file_path": "projects/sana_ai_influencer/raw_input/sana_insta.jpg",
+      "exists_on_disk": true,
+      "project": "sana_ai_influencer",
+      "duration_seconds": 0.04,
+      "resolution": "1080x2296",
+      "reason": "matches portrait orientation (1080x2296); belongs to sana_ai_influencer",
+      "limitations": null
+    },
+    {
+      "asset_id": "AUDIO_C9B3EDFF",
+      "asset_type": "audio",
+      "file_path": "projects/_shared/raw_input/music/absolutesound-no-copyright-background-music-559491.mp3",
+      "exists_on_disk": true,
+      "project": "_shared",
+      "duration_seconds": 159.312,
+      "resolution": null,
+      "reason": "duration 159.3s",
+      "limitations": "NEEDS_REVIEW licensing"
+    },
+    {
+      "asset_id": "AUDIO_2E409E09",
+      "asset_type": "audio",
+      "file_path": "projects/_shared/raw_input/music/alex-morgan-no-copyright-music-578487.mp3",
+      "exists_on_disk": true,
+      "project": "_shared",
+      "duration_seconds": 132.72,
+      "resolution": null,
+      "reason": "duration 132.7s",
+      "limitations": "NEEDS_REVIEW licensing"
+    }
+  ],
+  "reference_analyses": [],
+  "missing_assets": {
+    "available_assets": [
+      {
+        "asset_id": "VID_6EB32002",
+        "asset_type": "video",
+        "file_path": "projects/sana_ai_influencer/raw_input/Woman_drinking_coffee_in_café_21c4c93f_1080p.mp4"
+      },
+      {
+        "asset_id": "VID_7F227191",
+        "asset_type": "video",
+        "file_path": "projects/sana_ai_influencer/raw_input/Woman_jumping_onto_bed_b09a7af0.mp4"
+      },
+      {
+        "asset_id": "IMG_BE4E62C7",
+        "asset_type": "image",
+        "file_path": "projects/sana_ai_influencer/raw_input/Elegant_Portrait_in_an_Embroidered_7c5a0d1a.jpg"
+      },
+      {
+        "asset_id": "IMG_527D6A04",
+        "asset_type": "image",
+        "file_path": "projects/sana_ai_influencer/raw_input/sana_insta.jpg"
+      },
+      {
+        "asset_id": "AUDIO_C9B3EDFF",
+        "asset_type": "audio",
+        "file_path": "projects/_shared/raw_input/music/absolutesound-no-copyright-background-music-559491.mp3"
+      },
+      {
+        "asset_id": "AUDIO_2E409E09",
+        "asset_type": "audio",
+        "file_path": "projects/_shared/raw_input/music/alex-morgan-no-copyright-music-578487.mp3"
+      }
+    ],
+    "can_be_generated": [
+      {
+        "item": "narration_audio",
+        "method": "ElevenLabs TTS / voice_sync_engine.py",
+        "language": "en"
+      },
+      {
+        "item": "synchronized_captions",
+        "method": "voice_sync_engine.py -> SRT + _sync.json + SyncedCaptions.tsx"
+      }
+    ],
+    "must_be_supplied_by_user": [],
+    "optional_enhancements": [
+      {
+        "item": "reference_video",
+        "reason": "No analyzed reference video for this project."
+      }
+    ]
+  },
+  "scene_timeline": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 3.0,
+      "duration_seconds": 3.0,
+      "creative_purpose": "Hook",
+      "source_asset_id": "VID_6EB32002",
+      "source_file_path": "projects/sana_ai_influencer/raw_input/Woman_drinking_coffee_in_café_21c4c93f_1080p.mp4",
+      "source_in_seconds": 0.0,
+      "source_out_seconds": 3.0,
+      "visual_treatment": "contain_9x16",
+      "on_screen_text": "Quick Walkthrough",
+      "narration": "Here is sana_ai_influencer in action.",
+      "music_cue": "AUDIO_C9B3EDFF",
+      "sfx_cue": "whoosh_in",
+      "transition": "cut",
+      "remotion_component": "HookBanner",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 3.0,
+      "end_seconds": 17.0,
+      "duration_seconds": 14.0,
+      "creative_purpose": "Core Demonstration",
+      "source_asset_id": "VID_6EB32002",
+      "source_file_path": "projects/sana_ai_influencer/raw_input/Woman_drinking_coffee_in_café_21c4c93f_1080p.mp4",
+      "source_in_seconds": 0.0,
+      "source_out_seconds": 14.0,
+      "visual_treatment": "contain_9x16",
+      "on_screen_text": "Authentic Workflow",
+      "narration": "Watch how smoothly the core workflow runs from start to finish.",
+      "music_cue": "AUDIO_C9B3EDFF",
+      "sfx_cue": null,
+      "transition": "cut",
+      "remotion_component": "SyncedCaptions",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "start_seconds": 17.0,
+      "end_seconds": 20.0,
+      "duration_seconds": 3.0,
+      "creative_purpose": "Closing CTA",
+      "source_asset_id": "VID_6EB32002",
+      "source_file_path": "projects/sana_ai_influencer/raw_input/Woman_drinking_coffee_in_café_21c4c93f_1080p.mp4",
+      "source_in_seconds": 0.0,
+      "source_out_seconds": 3.0,
+      "visual_treatment": "contain_9x16",
+      "on_screen_text": "Link in bio",
+      "narration": "Link in bio",
+      "music_cue": "AUDIO_C9B3EDFF",
+      "sfx_cue": null,
+      "transition": "fade_out",
+      "remotion_component": "OutroCard",
+      "validation_requirements": [
+        "no_blank_frames",
+        "caption_sync_verified"
+      ]
+    }
+  ],
+  "narration": {
+    "language": "en",
+    "full_script": "Here is sana_ai_influencer in action. Watch how smoothly the core workflow runs from start to finish. Link in bio",
+    "segments": [
+      {
+        "scene_number": 1,
+        "start_seconds": 0.0,
+        "end_seconds": 3.0,
+        "text": "Here is sana_ai_influencer in action."
+      },
+      {
+        "scene_number": 2,
+        "start_seconds": 3.0,
+        "end_seconds": 17.0,
+        "text": "Watch how smoothly the core workflow runs from start to finish."
+      },
+      {
+        "scene_number": 3,
+        "start_seconds": 17.0,
+        "end_seconds": 20.0,
+        "text": "Link in bio"
+      }
+    ]
+  },
+  "captions": [
+    {
+      "scene_number": 1,
+      "start_seconds": 0.0,
+      "end_seconds": 3.0,
+      "text": "Here is sana_ai_influencer in action."
+    },
+    {
+      "scene_number": 2,
+      "start_seconds": 3.0,
+      "end_seconds": 17.0,
+      "text": "Watch how smoothly the core workflow runs from start to finish."
+    },
+    {
+      "scene_number": 3,
+      "start_seconds": 17.0,
+      "end_seconds": 20.0,
+      "text": "Link in bio"
+    }
+  ],
+  "audio_cues": {
+    "bgm_asset_id": "AUDIO_C9B3EDFF",
+    "target_lufs": -14.0
+  },
+  "remotion": {
+    "target_composition": "SanaRainBooksBedReel",
+    "requested_composition": null,
+    "composition_exists": true,
+    "reusable_components": [
+      {
+        "component": "SyncedCaptions",
+        "path": "studio/remotion/src/shared/SyncedCaptions.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "HookBanner",
+        "path": "studio/remotion/src/components/HookBanner.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "OutroCard",
+        "path": "studio/remotion/src/components/OutroCard.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "TutorialHeader",
+        "path": "studio/remotion/src/tutorial/components/TutorialHeader.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "ChapterNavBar",
+        "path": "studio/remotion/src/tutorial/components/ChapterNavBar.tsx",
+        "status": "EXISTING"
+      },
+      {
+        "component": "SanaSubtitles",
+        "path": "studio/remotion/src/sana/SanaSubtitles.tsx",
+        "status": "EXISTING"
+      }
+    ],
+    "proposed_new_components": [],
+    "props": {
+      "project": "sana_ai_influencer",
+      "aspectRatio": "9:16",
+      "durationInSeconds": 20.0,
+      "ctaText": "Link in bio"
+    }
+  },
+  "assumptions": [
+    "Assumed platform='instagram_reels' (default vertical short-form).",
+    "Assumed language='en' (English).",
+    "Inferred target_audience='General short-form audience' from project/brief.",
+    "Assumed default CTA='Link in bio'."
+  ],
+  "validation": {
+    "status": "READY",
+    "render_allowed": true,
+    "human_approval_required_before_publish": true,
+    "errors": [],
+    "warnings": [],
+    "user_questions": []
+  },
+  "user_questions": []
+}

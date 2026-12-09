@@ -46,7 +46,6 @@ const S2_END = 210;         // 7.00s
 const S3_START = 210;       // 7.00s — Discover the Game ("JUST ONE QUICK PUZZLE...")
 const S3_SPLASH_START = 246;// 8.20s — Phone turns to show official Block Puzzle Burst splash
 const S3_SPLASH_END = 326;  // 10.87s — Cross-dissolve complete before 11.00s
-const S3_END = 330;         // 11.00s
 const S4_START = 330;       // 11.00s — Enjoy the Puzzle Break ("PLAY. PLACE. RELAX.")
 const S4_END = 540;         // 18.00s
 const S5_START = 540;       // 18.00s — Brand & CTA ("MAKE EVERY BREAK A LITTLE MORE FUN." / "PLAY BLOCK PUZZLE BURST")

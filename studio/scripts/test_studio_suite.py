@@ -11,7 +11,9 @@ import os
 import sys
 import subprocess
 
-WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from studio_paths import REPO_ROOT, SCRIPTS_DIR
+
+WORKSPACE_ROOT = REPO_ROOT
 
 
 def run_subtest(name: str, script_path: str):
@@ -26,7 +28,7 @@ def run_subtest(name: str, script_path: str):
 
 
 if __name__ == "__main__":
-    scripts_dir = os.path.join(WORKSPACE_ROOT, "scripts")
+    scripts_dir = SCRIPTS_DIR
     run_subtest("Test A — Block Puzzle Day 4 Reel", os.path.join(scripts_dir, "run_test_a_day4.py"))
     run_subtest("Test B — EziSales Tutorial with VO", os.path.join(scripts_dir, "run_test_b_ezisales.py"))
     run_subtest("Test D — Multiplatform Creative Adaptations", os.path.join(scripts_dir, "platform_adapter.py"))
