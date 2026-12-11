@@ -21,6 +21,7 @@ import {
   SanaRainBooksBedReel,
   SanaRainBooksBedReelClean,
 } from "./sana";
+import { FridayRevealCountdown } from "./FridayRevealCountdown";
 import { TutorialDemo60s } from "./tutorial/TutorialDemo60s";
 import { JwtAuthTutorialCompositions } from "./tutorial/compositions/JwtAuthTutorial";
 import { DbIndexingTutorialCompositions } from "./tutorial/compositions/DbIndexingTutorial";
@@ -49,6 +50,7 @@ export const RemotionRoot: React.FC = () => {
       <SanaFoundationTestReel />
       <SanaRainBooksBedReel />
       <SanaRainBooksBedReelClean />
+      <FridayRevealCountdown />
       <TutorialDemo60s />
       <JwtAuthTutorialCompositions />
       <DbIndexingTutorialCompositions />

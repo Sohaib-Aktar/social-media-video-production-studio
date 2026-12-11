@@ -111,7 +111,7 @@ def sync_to_drive(
             # Special handling for final/ and contact_sheet/ to avoid copying hundreds of temporary diagnostic frames
             if item == "final":
                 for f in os.listdir(src_item):
-                    if f.endswith((".mp4", ".txt", ".srt", ".md", ".json")):
+                    if f.endswith((".mp4", ".png", ".jpg", ".wav", ".mp3", ".txt", ".srt", ".md", ".json")):
                         shutil.copy2(os.path.join(src_item, f), os.path.join(dest_folder, f))
                         synced_files.append(f)
             elif item == "contact_sheet":
@@ -121,7 +121,7 @@ def sync_to_drive(
                     if os.path.isfile(p) and f.endswith((".png", ".jpg")):
                         shutil.copy2(p, os.path.join(dest_folder, f))
                         synced_files.append(f)
-            elif item not in ("intermediate", "temp", "cache"):
+            elif item not in ("intermediate", "temp", "cache", "work", "audio_work", "audio_work_v2"):
                 shutil.copytree(src_item, dst_item, dirs_exist_ok=True)
                 synced_files.append(f"{item}/ (folder)")
 
