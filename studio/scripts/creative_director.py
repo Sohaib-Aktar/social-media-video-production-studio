@@ -37,6 +37,7 @@ KNOWN_PROJECTS = (
     "expand-ezisales",
     "sana_ai_influencer",
     "tutorial_video_studio",
+    "jamaati",
 )
 
 PLATFORM_DEFAULTS: Dict[str, Dict[str, Any]] = {
@@ -99,6 +100,8 @@ def parse_production_brief(brief_input: Any) -> Dict[str, Any]:
             project = "expand-ezisales"
         elif "sana" in low:
             project = "sana_ai_influencer"
+        elif any(k in low for k in ("jamaati", "জামাতি", "tasbih", "তসবি", "dua", "দোয়া", "islamic", "jumu", "জুমা", "rajab", "রজব")):
+            project = "jamaati"
         elif "tutorial" in low or "jwt" in low or "cache" in low or "indexing" in low:
             project = "tutorial_video_studio"
         else:
@@ -144,8 +147,10 @@ def parse_production_brief(brief_input: Any) -> Dict[str, Any]:
     # 4. Language
     language = raw.get("language")
     if not language:
-        if "bengali" in low or "bangla" in low or "bn" in low.split():
+        if "bengali" in low or "bangla" in low or "bn" in low.split() or project == "jamaati":
             language = "bn"
+            if project == "jamaati" and "bengali" not in low and "bangla" not in low:
+                assumptions.append("Assumed language='bn' (Bengali default for Jamaati).")
         else:
             language = "en"
             assumptions.append("Assumed language='en' (English).")
@@ -154,20 +159,27 @@ def parse_production_brief(brief_input: Any) -> Dict[str, Any]:
     objective = raw.get("objective") or (
         "tutorial_explainer" if "tutorial" in low or project in ("tutorial_video_studio", "expand-ezisales")
         else "character_story" if project == "sana_ai_influencer"
+        else "islamic_content_and_app" if project == "jamaati"
         else "gameplay_showcase"
     )
     target_audience = raw.get("target_audience") or (
         "Developers and tech learners" if project == "tutorial_video_studio"
         else "B2B distributors and sales teams" if project == "expand-ezisales"
         else "Casual mobile puzzle gamers" if project == "block-puzzle-burst"
+        else "Bengali Muslim community and daily worshippers" if project == "jamaati"
         else "General short-form audience"
     )
     if not raw.get("target_audience"):
         assumptions.append(f"Inferred target_audience='{target_audience}' from project/brief.")
 
-    tone = raw.get("tone") or ("educational_clear" if "tutorial" in objective else "energetic_authentic")
+    tone = raw.get("tone") or (
+        "calm_respectful_personal" if project == "jamaati"
+        else "educational_clear" if "tutorial" in objective
+        else "energetic_authentic"
+    )
     cta = raw.get("cta") or (
         "Play Free Today" if project == "block-puzzle-burst"
+        else "দোয়ায় মনে রেখো · জামাতি" if project == "jamaati"
         else "Subscribe for more" if aspect_ratio == "16:9"
         else "Link in bio"
     )
@@ -180,6 +192,10 @@ def parse_production_brief(brief_input: Any) -> Dict[str, Any]:
         restrictions.setdefault("english_only_on_screen", True)
         restrictions.setdefault("authentic_gameplay_only", True)
         restrictions.setdefault("no_fake_game_ui", True)
+    elif project == "jamaati":
+        restrictions.setdefault("authentic_app_ui_only", True)
+        restrictions.setdefault("respectful_islamic_tone", True)
+        restrictions.setdefault("no_loud_music", True)
 
     return {
         "raw_input": brief_input,
@@ -333,6 +349,8 @@ def recommend_remotion_components(
         matched_comp = "SanaRainBooksBedReel" if "SanaRainBooksBedReel" in comps else None
     elif brief["project"] == "tutorial_video_studio":
         matched_comp = "TutorialDemo60s" if brief["aspect_ratio"] == "9:16" and "TutorialDemo60s" in comps else "JwtAuthTutorialHorizontal"
+    elif brief["project"] == "jamaati":
+        matched_comp = "FridayRevealCountdownBn" if "FridayRevealCountdownBn" in comps else None
 
     recommended_reusable: List[Dict[str, str]] = []
     for name in ("SyncedCaptions", "HookBanner", "OutroCard", "TutorialHeader", "ChapterNavBar", "SanaSubtitles"):

@@ -35,6 +35,13 @@ PROJECT_AUDIO_PROFILES = {
         "target_bpm_range": (110, 125),
         "instrumentation": ["clean electric guitar", "tech arpeggio", "steady electronic beat"],
         "banned_moods": ["silly", "chaotic", "melodramatic"]
+    },
+    "jamaati": {
+        "primary_moods": ["calm", "peaceful", "spiritual", "ambient", "warm"],
+        "preferred_energy": ["low", "medium"],
+        "target_bpm_range": (60, 90),
+        "instrumentation": ["soft ambient pad", "warm drone", "gentle piano"],
+        "banned_moods": ["aggressive", "hyped", "party", "chaotic", "loud_electronic"]
     }
 }
 

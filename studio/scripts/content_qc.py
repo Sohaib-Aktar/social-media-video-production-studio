@@ -29,6 +29,7 @@ REAL_AUDIO_PATH = os.path.join(WORKSPACE_ROOT, "data", "real_audio_inspection.js
 PROJECT_SIGNATURES = {
     "block-puzzle-burst": ["block puzzle burst", "pyapiras games", "block puzzle", "10x10 puzzle"],
     "expand-ezisales": ["ezisales", "expand ezisales", "field sales automation", "secondary sales sfa"],
+    "jamaati": ["jamaati", "জামাতি", "tasbih counter", "তসবি কাউন্টার"],
 }
 
 # Patterns that indicate quantitative / performance / guarantee marketing claims requiring knowledge verification
