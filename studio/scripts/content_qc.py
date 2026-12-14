@@ -43,7 +43,7 @@ CLAIM_PATTERNS = [
     r"\bzero\s+errors\b",
 ]
 
-CTA_KEYWORDS = ["play free", "download", "link in bio", "comment", "subscribe", "demo", "try it", "learn more", "schedule", "install", "free today", "play block puzzle", "play now"]
+CTA_KEYWORDS = ["play free", "download", "link in bio", "comment", "subscribe", "demo", "try it", "learn more", "schedule", "install", "free today", "play block puzzle", "play now", "google play", "find it on"]
 
 
 def _sha256_file(path: str) -> str:

@@ -11,6 +11,7 @@
     "render:day3": "npm --prefix studio/remotion exec remotion -- render src/index.ts MyDayThreeReel ../../projects/block-puzzle-burst/outputs/30-day-challenge/day-03-puzzle-challenge/final/instagram_reel.mp4",
     "render:solveit": "npm --prefix studio/remotion exec remotion -- render src/index.ts SolveItReel ../../projects/block-puzzle-burst/outputs/30-day-challenge/solve-it-reel/final/instagram_reel.mp4",
     "render:sana:rain": "npm --prefix studio/remotion exec remotion -- render src/index.ts SanaRainBooksBedReel ../../projects/sana_ai_influencer/outputs/reels/rain_books_and_cozy_bed/Sana_Rain_Books_Cozy_Bed_Reel_1080x1920.mp4",
+    "render:jamaati:day01": "npm --prefix studio/remotion exec remotion -- render src/index.ts JamaatiPostLaunchDay01Reel ../../projects/jamaati/outputs/post-launch/day-01/final/instagram_reel.mp4",
     "render:all": "npm run render:day2 && npm run render:day3 && npm run render:solveit",
     "inspect": "python studio/scripts/inspect_footage.py"
   },

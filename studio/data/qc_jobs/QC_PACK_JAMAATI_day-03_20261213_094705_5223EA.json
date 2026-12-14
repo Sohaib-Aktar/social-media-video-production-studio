@@ -1,0 +1,17 @@
+{
+  "qc_job_id": "QC_PACK_JAMAATI_day-03_20261213_094705_5223EA",
+  "workflow_state": "AWAITING_HUMAN_APPROVAL",
+  "overall_result": "REVIEW_REQUIRED",
+  "content_id": "day-03",
+  "project_id": "jamaati",
+  "platform_destination": "instagram_reels, facebook_reels",
+  "qc_dir": "C:\\Users\\aktar\\.gemini\\antigravity\\brain\\728959e4-20b6-4866-8000-88e50abf2265\\scratch\\day03\\platform_exports\\qc",
+  "report_files": {
+    "qc_report_json": "C:\\Users\\aktar\\.gemini\\antigravity\\brain\\728959e4-20b6-4866-8000-88e50abf2265\\scratch\\day03\\platform_exports\\qc\\qc_report.json",
+    "issue_timeline_json": "C:\\Users\\aktar\\.gemini\\antigravity\\brain\\728959e4-20b6-4866-8000-88e50abf2265\\scratch\\day03\\platform_exports\\qc\\issue_timeline.json",
+    "qc_summary_md": "C:\\Users\\aktar\\.gemini\\antigravity\\brain\\728959e4-20b6-4866-8000-88e50abf2265\\scratch\\day03\\platform_exports\\qc\\qc_summary.md"
+  },
+  "human_decision": null,
+  "created_at": "2026-12-13T09:47:24.735459",
+  "updated_at": "2026-12-13T09:47:24.735459"
+}

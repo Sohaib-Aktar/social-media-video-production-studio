@@ -22,6 +22,11 @@ import {
   SanaRainBooksBedReelClean,
 } from "./sana";
 import { FridayRevealCountdown } from "./FridayRevealCountdown";
+import { JamaatiPostLaunchDay01Compositions } from "./jamaati/JamaatiPostLaunchDay01";
+import { JamaatiPostLaunchDay02Compositions } from "./jamaati/JamaatiPostLaunchDay02";
+import { JamaatiPostLaunchDay03Compositions } from "./jamaati/JamaatiPostLaunchDay03";
+import { JamaatiPostLaunchDay03V2Compositions } from "./jamaati/JamaatiPostLaunchDay03V2";
+import { JamaatiPostLaunchDay08Compositions } from "./jamaati/JamaatiPostLaunchDay08";
 import { TutorialDemo60s } from "./tutorial/TutorialDemo60s";
 import { JwtAuthTutorialCompositions } from "./tutorial/compositions/JwtAuthTutorial";
 import { DbIndexingTutorialCompositions } from "./tutorial/compositions/DbIndexingTutorial";
@@ -51,6 +56,11 @@ export const RemotionRoot: React.FC = () => {
       <SanaRainBooksBedReel />
       <SanaRainBooksBedReelClean />
       <FridayRevealCountdown />
+      <JamaatiPostLaunchDay01Compositions />
+      <JamaatiPostLaunchDay02Compositions />
+      <JamaatiPostLaunchDay03Compositions />
+      <JamaatiPostLaunchDay03V2Compositions />
+      <JamaatiPostLaunchDay08Compositions />
       <TutorialDemo60s />
       <JwtAuthTutorialCompositions />
       <DbIndexingTutorialCompositions />

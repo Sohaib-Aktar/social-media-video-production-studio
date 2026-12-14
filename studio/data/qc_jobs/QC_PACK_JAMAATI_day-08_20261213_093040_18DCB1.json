@@ -1,0 +1,17 @@
+{
+  "qc_job_id": "QC_PACK_JAMAATI_day-08_20261213_093040_18DCB1",
+  "workflow_state": "AWAITING_HUMAN_APPROVAL",
+  "overall_result": "REVIEW_REQUIRED",
+  "content_id": "day-08",
+  "project_id": "jamaati",
+  "platform_destination": "instagram_reels, facebook_reels",
+  "qc_dir": "D:\\GitHub\\Pyapiras-reels\\projects\\jamaati\\outputs\\post-launch\\day-08\\platform_exports\\qc",
+  "report_files": {
+    "qc_report_json": "D:\\GitHub\\Pyapiras-reels\\projects\\jamaati\\outputs\\post-launch\\day-08\\platform_exports\\qc\\qc_report.json",
+    "issue_timeline_json": "D:\\GitHub\\Pyapiras-reels\\projects\\jamaati\\outputs\\post-launch\\day-08\\platform_exports\\qc\\issue_timeline.json",
+    "qc_summary_md": "D:\\GitHub\\Pyapiras-reels\\projects\\jamaati\\outputs\\post-launch\\day-08\\platform_exports\\qc\\qc_summary.md"
+  },
+  "human_decision": null,
+  "created_at": "2026-12-13T09:30:49.888433",
+  "updated_at": "2026-12-13T09:30:49.888433"
+}

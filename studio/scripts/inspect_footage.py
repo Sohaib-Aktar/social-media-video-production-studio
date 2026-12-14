@@ -19,14 +19,22 @@ import sys
 import os
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MY_VIDEO_DIR = os.path.join(WORKSPACE_ROOT, "my-video")
+MY_VIDEO_DIR = os.path.join(WORKSPACE_ROOT, "remotion")
 
 def get_ffprobe_cmd():
     # 1. System ffprobe on PATH
     import shutil
     if shutil.which("ffprobe"):
         return ["ffprobe"]
-    # 2. Bundled inside my-video via npx remotion ffprobe
+    # 2. Direct bundled Remotion compositor binary
+    remotion_dir = os.path.join(MY_VIDEO_DIR, "node_modules", "@remotion")
+    if os.path.exists(remotion_dir):
+        for entry in os.listdir(remotion_dir):
+            if entry.startswith("compositor-"):
+                candidate = os.path.join(remotion_dir, entry, "ffprobe.exe" if os.name == "nt" else "ffprobe")
+                if os.path.exists(candidate):
+                    return [candidate]
+    # 3. Fallback to bundled inside studio/remotion via npx remotion ffprobe
     return ["cmd", "/c", "npx", "remotion", "ffprobe"]
 
 
