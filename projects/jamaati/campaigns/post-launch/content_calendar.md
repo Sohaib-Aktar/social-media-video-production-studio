@@ -1,11 +1,32 @@
-# Post-Launch 7-Day Content Calendar — Jamaati (`post-launch`)
+# Jamaati post-launch content calendar | 19 December 2026–2 January 2027
 
-**Project:** Jamaati (`in.pyapiras.jamaati`)  
-**Play Store URL:** https://play.google.com/store/apps/details?id=in.pyapiras.jamaati  
-**Timezone:** IST (`Asia/Kolkata`)  
-**Relative Schedule:** `Day 01` – `Day 07` (pending owner start date; align `Day 01` to Saturday so `Day 07` lands on Friday)
+Publish both scheduled posts on the Jamaati Facebook Page and Instagram each day. The 15-day schedule contains 30 core creatives and 60 Facebook and Instagram placements. All times are IST (Asia/Kolkata). The [campaign plan](Jamaati_Post_Launch_Campaign_Dec19_to_Jan02.md) includes production direction and approval notes.
 
-| Day | Recommended IST Time | Format | Concept & Storytelling Angle | Hook | Primary CTA | Status & Notes | Brief |
+## Publishing schedule
+
+| Date | Campaign day | Post 1 time (IST) | Post 1 | Post 2 time (IST) | Post 2 |
+|---|---|---|---|---|---|
+| Sat 19 Dec | 03 | 7:00 PM | **Carousel · Save.** “৩৩–৩৩–৩৪ কেন?” Cover, one slide per dhikr/count, reference on final slide. [Brief](briefs/dec19-pm-fatimi-carousel.md) | 9:15 PM | **Reel · Install.** Studio Day 03 v2 Tasbih-e-Fatimi story and real app demo after review. Hook “Why 33, 33, 34?” [Brief](briefs/dec19-night-fatimi-story.md) |
+| Sun 20 Dec | 04 | 12:30 PM | **Image · Save.** Studio Day 04 SubhanAllahi wa bihamdihi, Bengali meaning in caption and source. [Brief](briefs/dec20-midday-daily-dhikr.md) | 8:30 PM | **Reel · Install.** “Choose your dhikr.” Show the real preset selector → Alhamdulillah → two or three actual taps. 12–15s. [Brief](briefs/dec20-evening-select-dhikr.md) |
+| Mon 21 Dec | 05 | 12:30 PM | **Text on branded card · Comment.** “ফোনে জিকির গুনলে কোনটা সহজ লাগে—ট্যাপ, না সোয়াইপ?” Use the same question in the FB text/IG caption. [Brief](briefs/dec21-midday-tap-swipe-question.md) | 8:30 PM | **Reel · Share.** Studio Day 08 Alhamdulillah ×3 voice-only version. Keep the pause and silent end card. 14s. [Brief](briefs/dec21-evening-alhamdulillah-pause.md) |
+| Tue 22 Dec | 06 | 12:30 PM | **Carousel · Save.** Tap and Swipe in three steps using real screens. [Brief](briefs/dec22-midday-counter-modes-guide.md) | 8:30 PM | **Reel · Install.** “Tap or swipe?” Show one clean increment per mode on the same preset. Sync the audio cue to each real change. 12–16s. [Brief](briefs/dec22-evening-tap-swipe-demo.md) |
+| Wed 23 Dec | 07 | 12:30 PM | **Text on branded card · Share.** A short Bengali reminder to pause for Istighfar. [Brief](briefs/dec23-midday-istighfar-reminder.md) | 8:30 PM | **Reel · Install.** Studio Day 05 adaptation: select Astaghfirullah, count three, then open History. Hook “Where does your count go?” 18–22s. [Brief](briefs/dec23-evening-istighfar-history.md) |
+| Thu 24 Dec | 08 | 12:30 PM | **Image · Share.** Studio Day 06, Ar-Ra’d 13:28 with clear reference and reviewed Bengali meaning. [Brief](briefs/dec24-midday-ar-rad-1328.md) | 8:30 PM | **Long Reel · Share.** The words we take to sleep. Bedtime hook, Tasbih-e-Fatimi story and why Muslims practice this dhikr. 2–3 min. [Brief](briefs/dec24-evening-bedtime-dhikr-story.md) |
+| Fri 25 Dec | 09 | 11:30 AM | **Reel · Share.** Studio Day 07 Jumu’ah reminder. Calm narration, cleared scenery or the existing forest-green fallback. 20–25s. [Brief](briefs/dec25-midday-jumuah-hour.md) | 8:30 PM | **Image · Save.** “আজকের দোয়ায় প্রিয় মানুষদের মনে রাখুন।” Original logo small. [Brief](briefs/dec25-evening-dua-for-loved-ones.md) |
+| Sat 26 Dec | 10 | 12:30 PM | **Carousel · Save.** Green, Gold, Light and Dark with one frame for each. [Brief](briefs/dec26-midday-theme-comparison.md) | 8:30 PM | **Reel · Install.** “Choose your theme.” Show real Settings → Appearance → Theme and end on the counter. 12–15s. [Brief](briefs/dec26-evening-change-theme.md) |
+| Sun 27 Dec | 11 | 12:30 PM | **Image · Save.** Screenshot card pointing to the actual Undo control. [Brief](briefs/dec27-midday-undo-guide.md) | 8:30 PM | **Reel · Install.** “One extra tap?” Capture a real single extra tap and Undo visibly returning to the previous count. 10–13s. [Brief](briefs/dec27-evening-undo-demo.md) |
+| Mon 28 Dec | 12 | 12:30 PM | **Text on branded card · Share.** “আজকের একটি নিয়ামতের জন্য বলি, আলহামদুলিল্লাহ।” [Brief](briefs/dec28-midday-gratitude-reminder.md) | 8:30 PM | **Reel · Install.** Alhamdulillah ×3 and the actual displayed count advancing three times. Use the Day 08 voice timing as the editorial reference. 14–16s. [Brief](briefs/dec28-evening-alhamdulillah-count.md) |
+| Tue 29 Dec | 13 | 12:30 PM | **Carousel · Save.** Real Settings screenshots explaining Sound and Vibration toggles. [Brief](briefs/dec29-midday-feedback-guide.md) | 8:30 PM | **Reel · Install.** “Count your way.” Show one toggle and an actual increment. Capture genuine click sound if supported. Vibration can be explained visually. 12–15s. [Brief](briefs/dec29-evening-feedback-demo.md) |
+| Wed 30 Dec | 14 | 12:30 PM | **Text on branded card · Comment.** “Jamaati ব্যবহার করে কী ভালো লেগেছে? কী সহজ করলে আরও কাজে লাগবে?” [Brief](briefs/dec30-midday-feedback-question.md) | 8:30 PM | **Reel · Install.** “Start in three steps.” Open → pick a verified preset → count. Use a fresh recording and put the first count in the opening seconds. 12–15s. [Brief](briefs/dec30-evening-three-step-start.md) |
+| Thu 31 Dec | 15 | 12:30 PM | **Carousel · Save.** December recap in four real screenshots: counter, modes, History, themes. [Brief](briefs/dec31-midday-december-recap.md) | 8:30 PM | **Reel · Install.** “Jamaati in 20 seconds.” Three real interactions, one each from preset selection, counting and History, followed by one clean Google Play card. [Brief](briefs/dec31-evening-app-in-20-seconds.md) |
+| Fri 1 Jan | 16 | 12:30 PM | **Image · Share.** A general Friday dua reminder with the forest-green treatment. [Brief](briefs/jan01-midday-friday-dua.md) | 8:30 PM | **Reel · Comment.** Founder clip about why Jamaati was built and one sincere invitation for feedback. 15–20s. [Brief](briefs/jan01-evening-founder-note.md) |
+| Sat 2 Jan | 17 | 12:30 PM | **Carousel · Save.** Quick start with real app screens and one action per slide. [Brief](briefs/jan02-midday-quick-start.md) | 8:30 PM | **Reel · Install.** Feature with the strongest engagement and installs in December. Capture a new opening and use a different example. Tap → count → Undo is the fallback. [Brief](briefs/jan02-evening-feature-follow-up.md) |
+
+## Existing studio briefs and production status
+
+These studio IDs and original times are retained for asset lookup. Use the dated publishing schedule above for live posting times. Campaign day numbers and studio brief IDs can differ.
+
+| Studio brief ID | Original IST Time | Format | Concept & Storytelling Angle | Hook | Primary CTA | Status & Notes | Brief |
 |---|---|---|---|---|---|---|---|
 | **Day 01** | `7:30 PM IST` | Reel (`9:16`, 16s) + WA Cut (12s) | One swipe. One count. | `Tasbih on your phone` | Find `Jamaati` on Google Play | **PRODUCED** — `final/instagram_reel.mp4`, `final/whatsapp_status.mp4`, `final/cover.jpg`, `captions/` | [day-01.md](briefs/day-01.md) |
 | **Day 02** | `7:30 PM IST` | Static Post (`4:5` Feed + `9:16` Status) | Gentle Bengali Forest reminder to make time for dhikr | `একটু থামুন — ব্যস্ত দিনের মাঝেও এক মিনিট জিকির হোক।` | Share with family & friends | **PRODUCED (CLEAN 3-FILE OUTPUT)** — `day-02_feed_post.png`, `day-02_whatsapp_status.png`, `captions.txt` | [day-02.md](briefs/day-02.md) |

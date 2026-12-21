@@ -50,6 +50,8 @@ Keep `projects/jamaati/outputs/post-launch/<day-id>/` clean with **only the file
 
 ---
 
-## 5. Scheduling Rules (`Asia/Kolkata` / IST)
-- One core creative per day scheduled in **IST**, using relative day labels **`Day 01` through `Day 07`** until the owner assigns the exact launch date (align `Day 01` with Saturday so `Day 07` lands on Friday).
-- **Recommended IST Windows:** Days 01–06 at `7:30 PM IST`; Day 07 (Jumu'ah) at `11:30 AM IST`.
+## 5. Scheduling Rules (Asia/Kolkata / IST)
+
+- Publish two distinct posts daily on both Facebook and Instagram from 19 December 2026 through 2 January 2027. Follow the dates, times, and creative assignments in the [content calendar](content_calendar.md).
+- The default times are 12:30 PM and 8:30 PM IST. On 19 December use 7:00 PM and 9:15 PM. On 25 December publish the Jumu’ah Reel at 11:30 AM and the second post at 8:30 PM.
+- Use unique date-and-slot IDs for new briefs and outputs. Refer to existing studio briefs and assets by their original IDs.
