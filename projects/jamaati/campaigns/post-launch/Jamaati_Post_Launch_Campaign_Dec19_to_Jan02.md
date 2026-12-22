@@ -1,5 +1,7 @@
 # Jamaati post-launch campaign | 19 December 2026–2 January 2027
 
+From 25 December, use the [audience growth plan](audience-growth-plan.md) for post concepts, calls to action and production priorities. It supersedes the install-led concepts and scripts shown below for 25 December through 2 January.
+
 ## December 14 editorial special
 
 [The Mihrab of Isfahan](briefs/dec14-mihrab-of-isfahan.md) is a standalone Bengali mini-documentary on Islamic architecture, tilework, calligraphy and the direction of prayer.

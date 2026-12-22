@@ -1,5 +1,7 @@
 # Jamaati post-launch campaign — Antigravity production prompt
 
+From 25 December, use the [audience growth plan](audience-growth-plan.md) for post concepts, calls to action and production priorities. It supersedes the install-led concepts and scripts shown below for 25 December through 2 January.
+
 Work in the Pyapiras-reels workspace. Produce the two posts scheduled each day from 19 December 2026 through 2 January 2027 for Jamaati's Facebook Page and Instagram. Use the dates, IST times and post assignments in [content_calendar.md](content_calendar.md), and open the linked brief for each post. This is a 15-day campaign with 30 distinct creatives. Prepare files for manual approval and publishing.
 
 ## First task — repair the Dec 20 evening Reel

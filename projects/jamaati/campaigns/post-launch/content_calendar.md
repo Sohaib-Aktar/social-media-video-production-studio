@@ -1,5 +1,7 @@
 # Jamaati post-launch content calendar | 19 December 2026–2 January 2027
 
+From 25 December, use the [audience growth plan](audience-growth-plan.md) for post concepts, calls to action and production priorities. It supersedes the install-led concepts and scripts shown below for 25 December through 2 January.
+
 Publish both scheduled posts on the Jamaati Facebook Page and Instagram each day. The 15-day schedule contains 30 core creatives and 60 Facebook and Instagram placements. All times are IST (Asia/Kolkata). The [campaign plan](Jamaati_Post_Launch_Campaign_Dec19_to_Jan02.md) includes production direction and approval notes.
 
 ## Publishing schedule
